@@ -4,6 +4,7 @@ Mini-projet BD NoSQL – 2ème SDIA – IIT – AU 2026
 
 Équipe : Sarra · Jamila · Dhekra
 
+
  Description
 
 EduHub est une plateforme e-learning (étudiants, enseignants, cours, notes, sessions, événements d'activité, relations sociales).
