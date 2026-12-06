@@ -1,0 +1,7 @@
+Faker==33.1.0
+streamlit
+pandas
+pymongo
+redis
+cassandra-driver
+neo4j

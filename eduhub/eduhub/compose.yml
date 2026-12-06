@@ -1,0 +1,80 @@
+services:
+
+  redis:
+    image: redis:8.8.2
+    container_name: eduhub-redis
+    ports:
+      - "6379:6379"
+    volumes:
+      - redis-data:/data
+      - ./imports/redis:/imports:ro
+    networks:
+      - eduhub-net
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+
+  mongo:
+    image: mongo:8.0.32
+    container_name: eduhub-mongo
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongo-data:/data/db
+      - ./imports/mongo:/imports:ro
+    networks:
+      - eduhub-net
+    healthcheck:
+      test: ["CMD", "mongosh", "--quiet", "--eval", "db.runCommand({ ping: 1 })"]
+      interval: 5s
+      timeout: 5s
+      retries: 30
+
+  cassandra:
+    image: cassandra:5.0.9
+    container_name: eduhub-cassandra
+    ports:
+      - "9042:9042"
+    volumes:
+      - cassandra-data:/var/lib/cassandra
+      - ./imports/cassandra:/imports:ro
+    networks:
+      - eduhub-net
+    healthcheck:
+      test: ["CMD-SHELL", "nodetool status | grep -q '^UN'"]
+      interval: 15s
+      timeout: 10s
+      retries: 40
+      start_period: 40s
+
+  neo4j:
+    image: neo4j:5.26.31-community
+    container_name: eduhub-neo4j
+    ports:
+      - "7474:7474"
+      - "7687:7687"
+    environment:
+      NEO4J_AUTH: neo4j/password
+    volumes:
+      - neo4j-data:/data
+      - ./imports/neo4j:/import:ro
+    networks:
+      - eduhub-net
+    healthcheck:
+      test: ["CMD-SHELL", "cypher-shell -u neo4j -p password 'RETURN 1'"]
+      interval: 10s
+      timeout: 10s
+      retries: 30
+      start_period: 20s
+
+volumes:
+  redis-data:
+  mongo-data:
+  cassandra-data:
+  neo4j-data:
+
+networks:
+  eduhub-net:
+    driver: bridge
