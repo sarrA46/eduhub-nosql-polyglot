@@ -1,0 +1,790 @@
+review_id,user_id,course_id,rating,comment,created_at
+1,27,37,3,"Cours moyen, certaines parties dépassées.",2026-11-16T05:33:44
+2,28,16,5,"Excellent cours, très clair !",2026-10-12T01:14:39
+3,28,22,4,"Très bon cours, quelques passages un peu rapides.",2026-07-28T17:49:18
+4,30,1,5,"Excellent cours, très clair !",2026-06-06T20:39:15
+5,30,25,4,Contenu riche et bien structuré.,2025-07-20T06:23:48
+6,32,8,3,Correct mais manque d'exercices pratiques.,2026-08-15T15:29:50
+7,32,19,4,"Très bon cours, quelques passages un peu rapides.",2026-07-11T14:27:21
+8,32,40,5,Parfait pour progresser rapidement.,2026-06-17T22:32:06
+9,33,13,4,Contenu riche et bien structuré.,2026-08-20T11:50:23
+10,34,2,3,Correct mais manque d'exercices pratiques.,2026-03-31T00:27:21
+11,34,21,4,Contenu riche et bien structuré.,2026-02-17T00:28:19
+12,36,18,4,"Très bon cours, quelques passages un peu rapides.",2026-11-30T23:59:59
+13,36,34,5,Je recommande vivement.,2026-11-30T23:59:59
+14,36,38,3,"Cours moyen, certaines parties dépassées.",2026-11-30T23:59:59
+15,38,1,4,Contenu riche et bien structuré.,2026-10-22T01:26:57
+16,38,13,3,Correct mais manque d'exercices pratiques.,2026-10-26T03:13:25
+17,38,19,3,"Cours moyen, certaines parties dépassées.",2026-10-30T20:13:48
+18,38,26,5,Parfait pour progresser rapidement.,2026-10-05T21:08:59
+19,39,40,5,"Excellent cours, très clair !",2026-07-12T09:15:21
+20,41,24,2,"Trop théorique, peu d'exemples.",2025-07-29T01:37:07
+21,41,40,4,Contenu riche et bien structuré.,2026-10-18T14:13:30
+22,44,5,5,Parfait pour progresser rapidement.,2026-11-30T23:59:59
+23,46,11,3,"Cours moyen, certaines parties dépassées.",2026-07-16T03:35:08
+24,46,40,5,Je recommande vivement.,2026-08-20T08:31:24
+25,47,24,1,Je ne recommande pas.,2026-10-22T08:53:12
+26,47,37,4,Contenu riche et bien structuré.,2026-03-06T13:47:29
+27,48,2,3,"Cours moyen, certaines parties dépassées.",2026-02-25T00:58:51
+28,48,29,5,"Excellent cours, très clair !",2026-07-09T02:13:29
+29,49,8,2,"Trop théorique, peu d'exemples.",2026-09-02T14:48:23
+30,49,16,5,"Excellent cours, très clair !",2026-06-26T20:57:39
+31,49,21,5,Parfait pour progresser rapidement.,2026-11-30T23:59:59
+32,50,8,4,"Très bon cours, quelques passages un peu rapides.",2026-11-26T12:45:36
+33,50,21,5,"Excellent cours, très clair !",2026-10-30T02:56:10
+34,51,21,5,"Excellent cours, très clair !",2026-11-29T11:56:22
+35,51,25,5,Parfait pour progresser rapidement.,2026-11-27T02:42:45
+36,52,25,5,"Excellent cours, très clair !",2026-05-31T23:44:12
+37,53,8,3,Correct mais manque d'exercices pratiques.,2026-06-01T21:38:18
+38,53,37,3,"Cours moyen, certaines parties dépassées.",2026-11-12T19:32:33
+39,54,1,4,Contenu riche et bien structuré.,2026-11-10T23:52:16
+40,54,33,5,"Excellent cours, très clair !",2026-08-23T18:07:24
+41,54,40,4,"Très bon cours, quelques passages un peu rapides.",2026-04-11T14:22:32
+42,55,11,4,"Très bon cours, quelques passages un peu rapides.",2025-08-11T03:09:56
+43,56,28,4,"Très bon cours, quelques passages un peu rapides.",2025-06-24T22:13:54
+44,56,37,5,Je recommande vivement.,2025-06-09T14:27:44
+45,57,37,4,Contenu riche et bien structuré.,2025-12-20T12:40:12
+46,59,8,5,Parfait pour progresser rapidement.,2026-09-19T07:20:11
+47,59,37,4,"Très bon cours, quelques passages un peu rapides.",2025-12-18T12:39:18
+48,60,21,4,Contenu riche et bien structuré.,2026-02-27T07:18:50
+49,60,29,4,"Très bon cours, quelques passages un peu rapides.",2026-05-25T00:10:51
+50,61,16,4,Contenu riche et bien structuré.,2026-02-18T11:54:54
+51,61,19,5,Parfait pour progresser rapidement.,2026-08-24T12:34:25
+52,61,24,3,Correct mais manque d'exercices pratiques.,2026-02-22T12:42:48
+53,62,2,1,Contenu insuffisant par rapport au prix.,2026-06-09T11:26:53
+54,64,30,4,Contenu riche et bien structuré.,2025-11-17T02:44:06
+55,65,2,3,"Cours moyen, certaines parties dépassées.",2026-06-26T11:19:23
+56,65,37,3,Correct mais manque d'exercices pratiques.,2026-05-16T19:38:53
+57,66,11,4,Contenu riche et bien structuré.,2026-11-29T05:37:20
+58,66,13,5,Parfait pour progresser rapidement.,2026-11-30T23:59:59
+59,67,2,5,Je recommande vivement.,2026-04-29T16:38:46
+60,67,24,3,"Cours moyen, certaines parties dépassées.",2026-09-06T04:40:21
+61,68,2,4,"Très bon cours, quelques passages un peu rapides.",2026-03-08T16:32:40
+62,68,16,4,Contenu riche et bien structuré.,2025-11-06T08:21:07
+63,68,25,4,Contenu riche et bien structuré.,2026-09-09T07:22:35
+64,68,28,4,"Très bon cours, quelques passages un peu rapides.",2026-04-29T00:23:44
+65,68,30,5,Je recommande vivement.,2026-03-24T18:33:41
+66,69,30,4,Contenu riche et bien structuré.,2026-08-12T07:07:53
+67,70,8,2,Qualité audio décevante.,2026-06-27T11:41:27
+68,71,29,5,Parfait pour progresser rapidement.,2026-11-30T23:59:59
+69,74,30,4,"Très bon cours, quelques passages un peu rapides.",2026-08-27T09:10:34
+70,75,13,4,"Très bon cours, quelques passages un peu rapides.",2025-07-27T06:36:26
+71,75,30,5,Je recommande vivement.,2025-12-04T22:54:48
+72,77,21,4,Contenu riche et bien structuré.,2026-11-04T08:40:35
+73,77,25,5,"Excellent cours, très clair !",2026-09-12T15:34:12
+74,78,26,5,Je recommande vivement.,2026-08-26T06:03:15
+75,78,28,4,"Très bon cours, quelques passages un peu rapides.",2025-03-25T08:06:11
+76,78,30,5,Je recommande vivement.,2025-08-07T02:33:58
+77,79,18,4,"Très bon cours, quelques passages un peu rapides.",2026-03-02T16:51:11
+78,80,7,5,Je recommande vivement.,2026-08-09T18:06:30
+79,80,18,4,Contenu riche et bien structuré.,2026-03-03T17:51:05
+80,80,21,4,Contenu riche et bien structuré.,2026-10-04T00:40:01
+81,80,33,5,Je recommande vivement.,2026-11-30T23:59:59
+82,80,40,4,Contenu riche et bien structuré.,2026-05-18T10:14:15
+83,81,9,5,"Excellent cours, très clair !",2026-11-17T13:56:20
+84,81,33,4,Contenu riche et bien structuré.,2026-10-31T13:22:37
+85,83,8,5,Je recommande vivement.,2026-08-08T06:57:07
+86,83,29,4,Contenu riche et bien structuré.,2026-11-30T23:59:59
+87,84,35,2,"Trop théorique, peu d'exemples.",2026-06-14T04:11:19
+88,85,16,4,Contenu riche et bien structuré.,2026-11-30T23:59:59
+89,88,2,3,Correct mais manque d'exercices pratiques.,2026-08-26T09:28:09
+90,88,12,5,"Excellent cours, très clair !",2026-05-10T17:28:37
+91,88,40,5,Parfait pour progresser rapidement.,2026-09-19T23:08:28
+92,89,2,3,Correct mais manque d'exercices pratiques.,2025-10-04T12:02:15
+93,89,28,4,"Très bon cours, quelques passages un peu rapides.",2026-09-05T18:03:44
+94,92,8,3,"Cours moyen, certaines parties dépassées.",2026-11-07T23:55:09
+95,92,26,5,Parfait pour progresser rapidement.,2026-11-30T23:59:59
+96,92,30,4,Contenu riche et bien structuré.,2026-09-25T22:32:24
+97,93,37,5,Parfait pour progresser rapidement.,2026-05-18T09:24:40
+98,95,12,5,Je recommande vivement.,2026-07-16T01:17:40
+99,95,28,2,Qualité audio décevante.,2026-11-25T02:24:29
+100,95,35,3,"Cours moyen, certaines parties dépassées.",2026-09-19T11:39:27
+101,96,1,5,Parfait pour progresser rapidement.,2026-09-05T02:19:28
+102,96,26,5,"Excellent cours, très clair !",2026-03-02T16:13:04
+103,97,1,5,Parfait pour progresser rapidement.,2026-03-09T09:21:44
+104,97,23,4,"Très bon cours, quelques passages un peu rapides.",2026-06-12T11:26:57
+105,97,26,5,"Excellent cours, très clair !",2025-09-16T11:44:53
+106,99,26,3,"Cours moyen, certaines parties dépassées.",2026-07-05T13:27:11
+107,100,8,4,Contenu riche et bien structuré.,2026-02-02T04:39:51
+108,100,30,4,"Très bon cours, quelques passages un peu rapides.",2026-08-17T17:05:17
+109,100,38,4,Contenu riche et bien structuré.,2026-09-12T14:57:19
+110,101,12,4,"Très bon cours, quelques passages un peu rapides.",2026-10-13T16:14:40
+111,101,13,5,Parfait pour progresser rapidement.,2026-11-07T05:35:42
+112,101,25,5,"Excellent cours, très clair !",2026-08-08T10:20:41
+113,101,30,4,"Très bon cours, quelques passages un peu rapides.",2026-11-23T14:48:21
+114,101,37,4,Contenu riche et bien structuré.,2026-11-30T23:59:59
+115,104,6,4,"Très bon cours, quelques passages un peu rapides.",2025-06-23T21:54:02
+116,104,13,4,Contenu riche et bien structuré.,2025-06-04T20:04:26
+117,104,36,5,Parfait pour progresser rapidement.,2026-06-08T08:19:38
+118,104,37,4,"Très bon cours, quelques passages un peu rapides.",2026-11-30T23:59:59
+119,105,15,4,"Très bon cours, quelques passages un peu rapides.",2026-11-20T07:17:20
+120,108,8,3,Correct mais manque d'exercices pratiques.,2026-08-31T11:34:02
+121,109,26,5,Parfait pour progresser rapidement.,2026-08-31T06:22:27
+122,110,10,5,"Excellent cours, très clair !",2026-11-21T07:14:38
+123,111,11,4,"Très bon cours, quelques passages un peu rapides.",2026-06-20T21:07:46
+124,111,21,5,Je recommande vivement.,2026-08-20T05:14:09
+125,113,38,4,"Très bon cours, quelques passages un peu rapides.",2026-07-18T03:42:17
+126,114,1,5,Parfait pour progresser rapidement.,2026-11-22T19:11:37
+127,114,24,3,Correct mais manque d'exercices pratiques.,2026-11-15T12:53:34
+128,114,30,4,Contenu riche et bien structuré.,2026-10-17T12:47:49
+129,115,2,4,Contenu riche et bien structuré.,2026-09-30T19:16:57
+130,115,8,4,Contenu riche et bien structuré.,2026-09-21T10:24:09
+131,115,14,4,"Très bon cours, quelques passages un peu rapides.",2026-09-04T16:37:35
+132,117,9,4,"Très bon cours, quelques passages un peu rapides.",2026-11-09T05:47:07
+133,117,10,5,Je recommande vivement.,2026-10-18T03:06:54
+134,117,17,3,Correct mais manque d'exercices pratiques.,2026-09-09T20:02:14
+135,118,38,4,"Très bon cours, quelques passages un peu rapides.",2025-05-04T00:34:08
+136,120,18,5,Parfait pour progresser rapidement.,2025-06-28T07:39:43
+137,122,8,3,"Cours moyen, certaines parties dépassées.",2026-02-13T16:09:53
+138,122,29,3,Correct mais manque d'exercices pratiques.,2026-01-18T19:58:42
+139,124,10,4,"Très bon cours, quelques passages un peu rapides.",2026-09-26T01:06:47
+140,124,24,5,Parfait pour progresser rapidement.,2026-06-11T22:24:10
+141,124,25,5,Parfait pour progresser rapidement.,2026-08-30T11:07:56
+142,125,30,4,"Très bon cours, quelques passages un peu rapides.",2026-11-12T08:07:57
+143,126,8,3,"Cours moyen, certaines parties dépassées.",2025-12-09T21:22:57
+144,129,12,5,Je recommande vivement.,2025-12-22T22:34:29
+145,130,9,4,"Très bon cours, quelques passages un peu rapides.",2025-09-27T22:20:51
+146,131,29,3,Correct mais manque d'exercices pratiques.,2026-07-23T20:48:26
+147,133,2,4,"Très bon cours, quelques passages un peu rapides.",2026-06-14T00:32:21
+148,133,25,5,"Excellent cours, très clair !",2026-02-18T07:27:59
+149,134,19,2,"Trop théorique, peu d'exemples.",2026-11-30T23:59:59
+150,136,26,4,"Très bon cours, quelques passages un peu rapides.",2026-09-14T08:58:50
+151,137,14,4,Contenu riche et bien structuré.,2026-01-03T20:06:17
+152,139,25,5,"Excellent cours, très clair !",2026-07-16T10:24:59
+153,139,28,4,"Très bon cours, quelques passages un peu rapides.",2026-09-30T05:02:56
+154,139,29,3,"Cours moyen, certaines parties dépassées.",2026-07-05T12:26:17
+155,139,37,4,Contenu riche et bien structuré.,2026-10-15T08:24:01
+156,140,34,3,Correct mais manque d'exercices pratiques.,2026-07-31T21:57:31
+157,141,1,4,Contenu riche et bien structuré.,2026-08-09T22:21:20
+158,141,4,5,Parfait pour progresser rapidement.,2026-11-20T15:23:11
+159,141,21,5,"Excellent cours, très clair !",2026-09-29T04:00:41
+160,141,35,4,"Très bon cours, quelques passages un peu rapides.",2026-11-30T23:59:59
+161,142,1,4,"Très bon cours, quelques passages un peu rapides.",2026-09-21T08:03:06
+162,142,3,2,"Trop théorique, peu d'exemples.",2026-10-14T04:21:34
+163,142,26,4,"Très bon cours, quelques passages un peu rapides.",2026-05-11T16:06:31
+164,142,35,3,Correct mais manque d'exercices pratiques.,2026-04-10T21:11:11
+165,144,35,3,Correct mais manque d'exercices pratiques.,2026-04-08T19:37:40
+166,145,26,4,"Très bon cours, quelques passages un peu rapides.",2025-04-28T05:10:57
+167,145,27,3,"Cours moyen, certaines parties dépassées.",2025-03-27T23:59:31
+168,145,33,5,"Excellent cours, très clair !",2025-08-03T07:52:41
+169,145,37,3,Correct mais manque d'exercices pratiques.,2026-11-12T10:49:48
+170,149,9,4,Contenu riche et bien structuré.,2025-07-12T15:49:17
+171,150,25,4,Contenu riche et bien structuré.,2026-11-30T23:59:59
+172,150,37,4,"Très bon cours, quelques passages un peu rapides.",2026-11-07T11:56:06
+173,151,28,3,"Cours moyen, certaines parties dépassées.",2026-09-08T05:10:54
+174,151,40,5,Parfait pour progresser rapidement.,2026-05-29T07:19:13
+175,152,13,4,"Très bon cours, quelques passages un peu rapides.",2026-06-02T18:46:58
+176,152,15,3,Correct mais manque d'exercices pratiques.,2025-10-16T04:01:12
+177,153,2,5,Parfait pour progresser rapidement.,2025-12-15T18:55:24
+178,153,21,5,Parfait pour progresser rapidement.,2026-08-23T08:28:26
+179,153,25,4,Contenu riche et bien structuré.,2026-06-12T22:37:15
+180,153,28,3,Correct mais manque d'exercices pratiques.,2026-05-01T14:02:15
+181,156,1,5,"Excellent cours, très clair !",2026-08-12T22:51:28
+182,156,26,4,"Très bon cours, quelques passages un peu rapides.",2025-11-04T18:47:04
+183,157,29,3,"Cours moyen, certaines parties dépassées.",2026-03-24T06:37:13
+184,157,37,2,"Trop théorique, peu d'exemples.",2025-07-16T05:50:18
+185,157,40,4,"Très bon cours, quelques passages un peu rapides.",2025-05-07T12:47:10
+186,158,2,3,Correct mais manque d'exercices pratiques.,2026-11-30T23:59:59
+187,158,37,4,Contenu riche et bien structuré.,2026-09-10T05:10:54
+188,162,9,3,Correct mais manque d'exercices pratiques.,2026-11-17T23:37:01
+189,163,12,5,Parfait pour progresser rapidement.,2026-04-17T18:22:25
+190,163,25,5,Je recommande vivement.,2026-02-03T21:43:15
+191,163,28,4,"Très bon cours, quelques passages un peu rapides.",2026-06-15T01:31:24
+192,163,33,5,"Excellent cours, très clair !",2025-12-07T10:17:34
+193,165,28,4,"Très bon cours, quelques passages un peu rapides.",2026-11-14T03:06:19
+194,166,2,4,"Très bon cours, quelques passages un peu rapides.",2026-11-11T14:08:49
+195,166,8,3,"Cours moyen, certaines parties dépassées.",2026-11-14T09:01:34
+196,166,15,5,Je recommande vivement.,2026-11-30T23:59:59
+197,166,17,3,Correct mais manque d'exercices pratiques.,2026-11-23T18:19:37
+198,167,1,5,"Excellent cours, très clair !",2025-02-16T15:38:02
+199,167,2,4,"Très bon cours, quelques passages un peu rapides.",2026-06-26T10:32:51
+200,170,24,4,"Très bon cours, quelques passages un peu rapides.",2025-12-24T12:29:32
+201,170,30,5,Parfait pour progresser rapidement.,2026-09-24T21:42:32
+202,171,16,4,"Très bon cours, quelques passages un peu rapides.",2026-08-09T15:22:45
+203,172,29,4,"Très bon cours, quelques passages un peu rapides.",2026-04-26T16:54:39
+204,173,1,5,Parfait pour progresser rapidement.,2026-05-12T09:54:19
+205,175,26,5,Parfait pour progresser rapidement.,2026-10-25T18:02:38
+206,175,35,1,Contenu insuffisant par rapport au prix.,2026-09-04T10:31:01
+207,176,4,4,"Très bon cours, quelques passages un peu rapides.",2026-07-19T05:28:48
+208,176,8,3,Correct mais manque d'exercices pratiques.,2026-06-18T04:26:23
+209,176,15,4,Contenu riche et bien structuré.,2026-04-26T09:16:31
+210,177,1,4,Contenu riche et bien structuré.,2026-08-30T05:27:17
+211,177,2,5,Parfait pour progresser rapidement.,2026-07-02T10:10:32
+212,177,8,4,Contenu riche et bien structuré.,2025-08-30T06:58:23
+213,177,28,4,Contenu riche et bien structuré.,2025-06-15T19:47:38
+214,177,30,4,Contenu riche et bien structuré.,2025-03-06T00:09:06
+215,179,9,4,Contenu riche et bien structuré.,2026-11-30T23:59:59
+216,180,21,4,"Très bon cours, quelques passages un peu rapides.",2026-11-30T23:59:59
+217,180,28,3,Correct mais manque d'exercices pratiques.,2026-10-29T23:13:47
+218,181,22,4,Contenu riche et bien structuré.,2026-05-31T13:27:59
+219,182,5,4,"Très bon cours, quelques passages un peu rapides.",2026-05-25T19:30:55
+220,182,7,5,"Excellent cours, très clair !",2026-11-09T18:17:49
+221,182,26,4,Contenu riche et bien structuré.,2026-11-30T23:59:59
+222,183,8,3,Correct mais manque d'exercices pratiques.,2026-11-29T03:39:06
+223,183,37,4,Contenu riche et bien structuré.,2026-01-21T10:19:20
+224,185,16,4,"Très bon cours, quelques passages un peu rapides.",2026-07-21T11:01:06
+225,186,37,3,Correct mais manque d'exercices pratiques.,2026-10-31T18:50:40
+226,188,21,4,Contenu riche et bien structuré.,2026-01-14T00:52:13
+227,188,24,4,"Très bon cours, quelques passages un peu rapides.",2026-11-26T11:16:58
+228,189,21,4,"Très bon cours, quelques passages un peu rapides.",2025-08-23T03:21:25
+229,190,21,5,"Excellent cours, très clair !",2026-10-08T22:09:32
+230,193,13,5,Je recommande vivement.,2026-10-31T11:47:59
+231,193,19,3,Correct mais manque d'exercices pratiques.,2026-06-27T19:58:06
+232,193,38,4,"Très bon cours, quelques passages un peu rapides.",2026-08-06T17:00:54
+233,194,10,5,"Excellent cours, très clair !",2026-11-28T05:00:43
+234,194,25,5,Parfait pour progresser rapidement.,2026-11-04T18:50:59
+235,195,13,4,Contenu riche et bien structuré.,2026-01-24T20:17:18
+236,198,35,4,Contenu riche et bien structuré.,2026-09-30T23:18:49
+237,199,29,3,"Cours moyen, certaines parties dépassées.",2026-10-20T09:38:52
+238,200,16,3,"Cours moyen, certaines parties dépassées.",2026-09-27T16:47:14
+239,200,24,4,Contenu riche et bien structuré.,2026-11-13T06:20:59
+240,201,8,3,Correct mais manque d'exercices pratiques.,2026-11-30T23:59:59
+241,203,30,3,"Cours moyen, certaines parties dépassées.",2026-11-09T15:27:07
+242,205,30,4,"Très bon cours, quelques passages un peu rapides.",2026-09-24T14:00:42
+243,206,16,2,"Trop théorique, peu d'exemples.",2026-06-13T23:50:11
+244,206,35,3,Correct mais manque d'exercices pratiques.,2026-06-16T03:04:18
+245,207,29,5,Parfait pour progresser rapidement.,2026-07-01T11:48:12
+246,208,4,4,"Très bon cours, quelques passages un peu rapides.",2026-05-13T16:07:27
+247,208,30,5,"Excellent cours, très clair !",2026-08-02T06:18:11
+248,209,24,3,"Cours moyen, certaines parties dépassées.",2026-11-30T23:59:59
+249,211,25,5,Parfait pour progresser rapidement.,2026-11-09T19:02:51
+250,211,30,4,"Très bon cours, quelques passages un peu rapides.",2026-09-06T08:12:34
+251,211,33,5,Je recommande vivement.,2026-07-28T19:13:50
+252,212,2,3,Correct mais manque d'exercices pratiques.,2026-11-07T16:45:25
+253,212,40,5,"Excellent cours, très clair !",2026-11-09T23:49:48
+254,213,22,3,"Cours moyen, certaines parties dépassées.",2025-12-10T00:01:43
+255,213,35,3,Correct mais manque d'exercices pratiques.,2025-06-07T19:06:33
+256,214,1,5,"Excellent cours, très clair !",2026-05-02T15:31:18
+257,214,21,3,Correct mais manque d'exercices pratiques.,2026-05-25T12:44:26
+258,214,23,4,"Très bon cours, quelques passages un peu rapides.",2026-08-23T10:43:50
+259,215,26,5,Parfait pour progresser rapidement.,2026-03-28T10:32:52
+260,216,8,3,Correct mais manque d'exercices pratiques.,2026-11-30T23:59:59
+261,218,9,3,Correct mais manque d'exercices pratiques.,2025-11-13T01:57:51
+262,221,16,5,Parfait pour progresser rapidement.,2026-11-30T23:59:59
+263,222,10,3,"Cours moyen, certaines parties dépassées.",2026-11-30T23:59:59
+264,224,21,3,"Cours moyen, certaines parties dépassées.",2026-04-14T18:28:36
+265,224,33,3,Correct mais manque d'exercices pratiques.,2026-11-30T23:59:59
+266,225,3,5,"Excellent cours, très clair !",2026-11-30T00:37:16
+267,225,29,3,Correct mais manque d'exercices pratiques.,2026-08-26T17:12:59
+268,226,10,4,"Très bon cours, quelques passages un peu rapides.",2026-09-30T20:07:06
+269,227,1,3,Correct mais manque d'exercices pratiques.,2026-11-21T20:02:05
+270,227,6,3,"Cours moyen, certaines parties dépassées.",2026-11-19T10:07:13
+271,227,11,4,"Très bon cours, quelques passages un peu rapides.",2026-11-30T23:59:59
+272,227,14,5,Parfait pour progresser rapidement.,2026-11-28T18:19:20
+273,227,30,5,Parfait pour progresser rapidement.,2026-11-30T23:59:59
+274,228,13,4,Contenu riche et bien structuré.,2026-10-16T21:49:27
+275,228,40,5,Parfait pour progresser rapidement.,2026-10-24T00:20:52
+276,229,21,4,Contenu riche et bien structuré.,2026-10-01T01:40:47
+277,229,22,4,"Très bon cours, quelques passages un peu rapides.",2026-11-07T18:53:26
+278,229,38,4,"Très bon cours, quelques passages un peu rapides.",2026-11-30T23:59:59
+279,230,22,4,"Très bon cours, quelques passages un peu rapides.",2026-02-12T15:39:22
+280,232,1,4,Contenu riche et bien structuré.,2026-06-29T14:04:57
+281,232,10,3,Correct mais manque d'exercices pratiques.,2026-09-28T03:16:47
+282,234,2,4,"Très bon cours, quelques passages un peu rapides.",2026-10-18T07:53:32
+283,234,9,2,"Trop théorique, peu d'exemples.",2025-11-19T08:16:45
+284,235,28,3,Correct mais manque d'exercices pratiques.,2026-11-23T15:15:13
+285,237,21,5,"Excellent cours, très clair !",2026-04-27T04:50:21
+286,238,15,4,Contenu riche et bien structuré.,2026-03-11T06:22:37
+287,238,21,4,"Très bon cours, quelques passages un peu rapides.",2026-11-05T23:18:31
+288,239,21,4,"Très bon cours, quelques passages un peu rapides.",2026-11-30T23:59:59
+289,240,15,5,"Excellent cours, très clair !",2025-08-13T07:43:19
+290,241,8,3,Correct mais manque d'exercices pratiques.,2026-10-17T14:58:31
+291,242,1,4,"Très bon cours, quelques passages un peu rapides.",2026-11-30T23:59:59
+292,242,9,4,Contenu riche et bien structuré.,2026-11-30T23:59:59
+293,242,13,4,Contenu riche et bien structuré.,2026-11-12T02:08:53
+294,242,19,3,"Cours moyen, certaines parties dépassées.",2026-11-17T21:53:57
+295,244,8,4,Contenu riche et bien structuré.,2026-11-20T22:02:40
+296,244,21,4,Contenu riche et bien structuré.,2026-11-30T23:59:59
+297,245,26,4,Contenu riche et bien structuré.,2026-11-30T23:59:59
+298,246,1,4,Contenu riche et bien structuré.,2026-05-21T06:25:33
+299,247,18,4,Contenu riche et bien structuré.,2026-08-25T13:42:59
+300,247,29,4,Contenu riche et bien structuré.,2026-08-26T08:45:24
+301,247,37,5,Je recommande vivement.,2026-03-27T01:34:26
+302,248,35,5,Je recommande vivement.,2026-11-30T23:12:44
+303,249,13,5,"Excellent cours, très clair !",2026-11-29T23:51:31
+304,249,30,4,"Très bon cours, quelques passages un peu rapides.",2026-11-28T21:07:43
+305,250,2,4,Contenu riche et bien structuré.,2026-10-27T19:54:58
+306,250,25,5,Parfait pour progresser rapidement.,2026-07-30T20:50:48
+307,251,3,4,Contenu riche et bien structuré.,2026-03-10T05:29:36
+308,251,13,5,"Excellent cours, très clair !",2026-11-10T08:25:04
+309,252,24,4,"Très bon cours, quelques passages un peu rapides.",2026-08-11T13:43:59
+310,252,30,5,Je recommande vivement.,2026-11-08T17:30:14
+311,253,36,5,"Excellent cours, très clair !",2026-11-30T23:59:59
+312,254,29,5,"Excellent cours, très clair !",2026-03-11T07:36:47
+313,255,30,2,"Trop théorique, peu d'exemples.",2026-08-14T14:11:01
+314,260,22,4,"Très bon cours, quelques passages un peu rapides.",2026-06-18T13:47:32
+315,261,19,2,Qualité audio décevante.,2026-11-30T23:59:59
+316,264,24,3,"Cours moyen, certaines parties dépassées.",2026-02-18T22:38:22
+317,266,18,4,"Très bon cours, quelques passages un peu rapides.",2026-11-28T07:00:21
+318,266,22,4,Contenu riche et bien structuré.,2026-11-22T14:05:25
+319,266,29,4,Contenu riche et bien structuré.,2026-11-30T23:59:59
+320,267,10,3,Correct mais manque d'exercices pratiques.,2026-10-23T12:04:36
+321,267,40,5,"Excellent cours, très clair !",2026-11-30T23:59:59
+322,269,1,4,"Très bon cours, quelques passages un peu rapides.",2026-01-18T00:51:17
+323,269,28,4,Contenu riche et bien structuré.,2026-10-14T13:19:43
+324,271,2,3,"Cours moyen, certaines parties dépassées.",2026-11-30T15:43:05
+325,272,39,4,Contenu riche et bien structuré.,2026-03-23T19:07:21
+326,274,28,2,"Trop théorique, peu d'exemples.",2026-11-30T23:59:59
+327,275,21,3,Correct mais manque d'exercices pratiques.,2026-07-09T04:38:44
+328,276,21,2,Qualité audio décevante.,2026-05-14T19:48:10
+329,278,39,4,"Très bon cours, quelques passages un peu rapides.",2026-10-18T08:44:01
+330,279,8,3,Correct mais manque d'exercices pratiques.,2026-05-26T21:35:01
+331,279,15,5,Parfait pour progresser rapidement.,2026-04-21T02:52:55
+332,281,37,4,"Très bon cours, quelques passages un peu rapides.",2026-08-22T22:25:29
+333,282,8,4,"Très bon cours, quelques passages un peu rapides.",2026-11-16T08:59:15
+334,282,10,3,"Cours moyen, certaines parties dépassées.",2026-10-21T18:45:05
+335,283,8,4,"Très bon cours, quelques passages un peu rapides.",2026-10-13T00:14:23
+336,283,17,4,Contenu riche et bien structuré.,2026-06-19T00:36:57
+337,283,23,4,"Très bon cours, quelques passages un peu rapides.",2026-08-31T15:32:21
+338,283,30,3,"Cours moyen, certaines parties dépassées.",2026-08-23T20:44:04
+339,283,32,4,Contenu riche et bien structuré.,2026-07-08T17:26:52
+340,284,15,4,"Très bon cours, quelques passages un peu rapides.",2026-11-30T23:59:59
+341,286,9,4,"Très bon cours, quelques passages un peu rapides.",2026-10-16T05:47:32
+342,286,29,3,"Cours moyen, certaines parties dépassées.",2025-11-27T05:49:56
+343,287,25,5,"Excellent cours, très clair !",2026-09-01T07:54:12
+344,287,38,5,Je recommande vivement.,2026-11-30T23:59:59
+345,288,15,5,Je recommande vivement.,2026-03-24T13:40:22
+346,289,8,3,"Cours moyen, certaines parties dépassées.",2026-11-30T23:59:59
+347,290,10,3,Correct mais manque d'exercices pratiques.,2026-01-13T22:28:04
+348,290,28,3,Correct mais manque d'exercices pratiques.,2026-07-13T15:56:19
+349,291,1,4,Contenu riche et bien structuré.,2026-11-30T23:59:59
+350,291,18,4,"Très bon cours, quelques passages un peu rapides.",2026-11-30T23:59:59
+351,294,26,5,Parfait pour progresser rapidement.,2026-02-12T22:43:24
+352,295,1,4,"Très bon cours, quelques passages un peu rapides.",2026-05-07T05:08:51
+353,295,8,3,"Cours moyen, certaines parties dépassées.",2026-06-27T14:07:55
+354,295,21,3,"Cours moyen, certaines parties dépassées.",2026-09-20T05:36:37
+355,295,29,3,Correct mais manque d'exercices pratiques.,2026-11-07T10:23:49
+356,297,8,3,"Cours moyen, certaines parties dépassées.",2026-11-11T05:27:30
+357,297,19,5,Parfait pour progresser rapidement.,2026-11-30T23:59:59
+358,298,2,3,"Cours moyen, certaines parties dépassées.",2026-09-30T18:02:14
+359,299,23,4,Contenu riche et bien structuré.,2026-10-27T14:11:40
+360,300,30,5,Je recommande vivement.,2025-12-28T21:53:23
+361,301,14,4,"Très bon cours, quelques passages un peu rapides.",2026-11-30T23:59:59
+362,301,17,5,Je recommande vivement.,2026-11-30T23:59:59
+363,301,26,5,Parfait pour progresser rapidement.,2026-11-30T23:59:59
+364,303,8,4,"Très bon cours, quelques passages un peu rapides.",2026-09-30T08:34:11
+365,303,21,4,Contenu riche et bien structuré.,2026-11-16T20:30:33
+366,303,26,5,Je recommande vivement.,2026-10-17T16:29:00
+367,303,38,4,"Très bon cours, quelques passages un peu rapides.",2026-11-30T23:59:59
+368,304,13,3,Correct mais manque d'exercices pratiques.,2026-06-13T04:19:20
+369,304,30,4,Contenu riche et bien structuré.,2026-11-30T23:59:59
+370,304,37,4,"Très bon cours, quelques passages un peu rapides.",2025-11-04T03:54:07
+371,305,38,3,Correct mais manque d'exercices pratiques.,2026-11-05T03:28:32
+372,306,37,5,"Excellent cours, très clair !",2025-04-28T19:00:05
+373,308,8,3,Correct mais manque d'exercices pratiques.,2026-09-20T09:41:44
+374,309,1,5,"Excellent cours, très clair !",2026-10-18T18:59:01
+375,309,15,4,Contenu riche et bien structuré.,2026-10-21T12:29:25
+376,309,16,5,Je recommande vivement.,2026-05-10T00:27:51
+377,310,20,3,Correct mais manque d'exercices pratiques.,2026-11-22T07:15:52
+378,310,26,5,Je recommande vivement.,2026-07-07T03:26:48
+379,311,8,4,Contenu riche et bien structuré.,2026-06-25T00:31:44
+380,311,29,3,"Cours moyen, certaines parties dépassées.",2026-03-30T08:09:57
+381,312,10,3,Correct mais manque d'exercices pratiques.,2026-09-22T19:37:54
+382,313,16,4,"Très bon cours, quelques passages un peu rapides.",2026-09-08T11:49:32
+383,313,24,4,"Très bon cours, quelques passages un peu rapides.",2026-07-07T13:49:46
+384,313,33,5,"Excellent cours, très clair !",2026-10-19T12:54:02
+385,315,1,4,"Très bon cours, quelques passages un peu rapides.",2025-11-08T21:59:13
+386,315,13,5,Je recommande vivement.,2025-12-26T00:56:23
+387,315,36,4,Contenu riche et bien structuré.,2026-08-16T03:20:57
+388,316,10,2,Qualité audio décevante.,2026-05-04T04:30:39
+389,316,26,3,Correct mais manque d'exercices pratiques.,2026-08-14T08:02:03
+390,316,29,4,Contenu riche et bien structuré.,2026-10-21T10:47:25
+391,317,29,5,Parfait pour progresser rapidement.,2026-11-30T23:59:59
+392,318,24,3,Correct mais manque d'exercices pratiques.,2026-06-14T21:47:13
+393,318,28,4,"Très bon cours, quelques passages un peu rapides.",2026-03-18T08:19:13
+394,318,30,3,Correct mais manque d'exercices pratiques.,2026-03-15T18:20:24
+395,318,35,4,"Très bon cours, quelques passages un peu rapides.",2026-07-20T08:44:16
+396,319,13,5,"Excellent cours, très clair !",2026-10-29T17:22:44
+397,319,26,5,"Excellent cours, très clair !",2026-11-19T13:15:03
+398,319,37,4,"Très bon cours, quelques passages un peu rapides.",2026-11-06T12:19:58
+399,320,26,5,Je recommande vivement.,2026-11-30T23:59:59
+400,321,40,4,Contenu riche et bien structuré.,2026-03-31T23:39:56
+401,324,36,4,Contenu riche et bien structuré.,2025-07-09T10:48:57
+402,326,38,5,Je recommande vivement.,2026-03-26T15:16:13
+403,327,15,4,Contenu riche et bien structuré.,2025-12-23T15:56:04
+404,329,1,4,"Très bon cours, quelques passages un peu rapides.",2026-01-14T12:00:19
+405,329,11,4,"Très bon cours, quelques passages un peu rapides.",2026-04-16T16:30:19
+406,329,24,4,"Très bon cours, quelques passages un peu rapides.",2026-11-19T21:44:16
+407,330,18,5,Parfait pour progresser rapidement.,2026-06-04T05:03:59
+408,330,28,4,Contenu riche et bien structuré.,2026-11-30T23:59:59
+409,330,39,5,Je recommande vivement.,2026-04-13T00:37:02
+410,331,11,4,Contenu riche et bien structuré.,2025-09-25T08:25:19
+411,331,36,5,Je recommande vivement.,2026-01-01T13:35:58
+412,333,23,3,"Cours moyen, certaines parties dépassées.",2025-07-07T06:19:53
+413,333,27,3,"Cours moyen, certaines parties dépassées.",2025-07-07T19:36:05
+414,334,12,4,Contenu riche et bien structuré.,2026-11-29T07:54:17
+415,334,13,5,Je recommande vivement.,2026-10-04T14:06:19
+416,335,10,4,Contenu riche et bien structuré.,2026-11-30T04:42:46
+417,336,15,5,"Excellent cours, très clair !",2025-12-12T19:13:10
+418,336,25,5,"Excellent cours, très clair !",2026-09-05T00:59:21
+419,336,37,3,Correct mais manque d'exercices pratiques.,2026-11-29T08:26:53
+420,337,28,3,"Cours moyen, certaines parties dépassées.",2025-12-09T07:02:47
+421,339,8,5,"Excellent cours, très clair !",2026-05-03T12:54:40
+422,339,29,5,Parfait pour progresser rapidement.,2026-09-29T04:56:26
+423,340,37,4,"Très bon cours, quelques passages un peu rapides.",2026-08-24T07:30:54
+424,342,2,4,Contenu riche et bien structuré.,2026-08-27T06:11:12
+425,342,30,4,Contenu riche et bien structuré.,2026-11-30T23:59:59
+426,343,8,3,"Cours moyen, certaines parties dépassées.",2026-11-04T19:05:26
+427,344,33,5,"Excellent cours, très clair !",2026-11-30T23:59:59
+428,346,2,4,"Très bon cours, quelques passages un peu rapides.",2026-05-23T08:17:09
+429,346,10,4,"Très bon cours, quelques passages un peu rapides.",2026-07-28T04:17:15
+430,346,37,5,Parfait pour progresser rapidement.,2026-08-20T16:31:30
+431,348,16,5,Parfait pour progresser rapidement.,2026-10-07T11:20:25
+432,348,25,5,Parfait pour progresser rapidement.,2026-11-03T03:23:50
+433,348,38,5,Je recommande vivement.,2026-06-07T09:00:30
+434,349,1,5,Parfait pour progresser rapidement.,2026-10-04T04:08:55
+435,349,13,5,"Excellent cours, très clair !",2026-06-08T05:05:48
+436,349,35,3,Correct mais manque d'exercices pratiques.,2026-03-21T03:52:32
+437,349,36,5,Parfait pour progresser rapidement.,2026-10-18T15:34:50
+438,349,38,5,Parfait pour progresser rapidement.,2026-06-30T20:06:55
+439,349,39,3,Correct mais manque d'exercices pratiques.,2026-03-09T22:05:35
+440,350,8,3,"Cours moyen, certaines parties dépassées.",2026-08-26T05:59:08
+441,350,15,5,Parfait pour progresser rapidement.,2026-03-22T06:04:05
+442,351,25,5,Parfait pour progresser rapidement.,2026-11-30T23:59:59
+443,352,16,3,Correct mais manque d'exercices pratiques.,2025-12-28T23:46:29
+444,353,12,3,"Cours moyen, certaines parties dépassées.",2026-09-24T20:15:57
+445,354,8,5,Parfait pour progresser rapidement.,2026-03-01T22:35:50
+446,354,19,3,"Cours moyen, certaines parties dépassées.",2026-09-07T04:27:53
+447,355,1,4,Contenu riche et bien structuré.,2026-06-16T19:04:54
+448,356,12,5,"Excellent cours, très clair !",2026-11-13T13:34:26
+449,356,16,5,"Excellent cours, très clair !",2026-09-05T17:18:48
+450,358,15,5,Je recommande vivement.,2026-10-05T05:11:19
+451,359,1,5,Parfait pour progresser rapidement.,2026-04-16T11:17:54
+452,359,10,3,"Cours moyen, certaines parties dépassées.",2026-06-07T10:51:27
+453,359,20,5,"Excellent cours, très clair !",2026-10-12T16:07:21
+454,359,32,5,Je recommande vivement.,2026-02-11T22:47:21
+455,360,8,4,"Très bon cours, quelques passages un peu rapides.",2026-10-11T06:23:03
+456,360,29,4,Contenu riche et bien structuré.,2026-08-16T17:26:51
+457,360,30,4,"Très bon cours, quelques passages un peu rapides.",2026-10-05T05:51:39
+458,361,9,4,"Très bon cours, quelques passages un peu rapides.",2025-10-02T12:05:16
+459,362,19,3,"Cours moyen, certaines parties dépassées.",2026-11-08T20:13:29
+460,363,17,3,Correct mais manque d'exercices pratiques.,2026-02-06T14:04:47
+461,363,21,4,"Très bon cours, quelques passages un peu rapides.",2026-03-23T02:13:09
+462,364,1,5,"Excellent cours, très clair !",2026-01-12T18:37:49
+463,364,32,4,"Très bon cours, quelques passages un peu rapides.",2026-11-30T23:59:59
+464,364,37,3,Correct mais manque d'exercices pratiques.,2026-02-15T19:31:39
+465,365,26,5,Parfait pour progresser rapidement.,2026-09-12T19:47:46
+466,367,1,3,"Cours moyen, certaines parties dépassées.",2026-06-06T04:28:39
+467,367,8,3,"Cours moyen, certaines parties dépassées.",2026-03-07T00:52:30
+468,367,10,4,"Très bon cours, quelques passages un peu rapides.",2026-04-03T18:34:11
+469,367,26,5,Je recommande vivement.,2026-04-02T02:28:40
+470,367,28,3,Correct mais manque d'exercices pratiques.,2026-03-13T14:02:29
+471,372,37,5,Je recommande vivement.,2026-09-19T15:13:32
+472,373,15,5,Je recommande vivement.,2026-11-30T23:59:59
+473,373,24,4,Contenu riche et bien structuré.,2026-05-28T06:01:32
+474,374,29,4,"Très bon cours, quelques passages un peu rapides.",2026-11-30T23:59:59
+475,375,2,3,Correct mais manque d'exercices pratiques.,2025-12-19T15:22:26
+476,375,13,3,"Cours moyen, certaines parties dépassées.",2026-11-30T23:59:59
+477,376,1,5,Je recommande vivement.,2026-10-28T01:26:06
+478,376,8,4,"Très bon cours, quelques passages un peu rapides.",2026-11-07T22:57:05
+479,376,13,5,Je recommande vivement.,2026-09-22T09:55:09
+480,377,15,4,"Très bon cours, quelques passages un peu rapides.",2026-08-04T05:29:14
+481,377,17,5,"Excellent cours, très clair !",2026-09-06T15:48:09
+482,377,19,4,Contenu riche et bien structuré.,2026-02-18T02:41:14
+483,377,40,4,Contenu riche et bien structuré.,2026-11-06T14:56:20
+484,378,21,3,Correct mais manque d'exercices pratiques.,2026-04-25T11:18:36
+485,378,29,3,Correct mais manque d'exercices pratiques.,2026-11-30T23:59:59
+486,378,35,2,Qualité audio décevante.,2026-06-03T09:45:43
+487,379,7,5,"Excellent cours, très clair !",2026-04-05T04:24:28
+488,379,8,4,"Très bon cours, quelques passages un peu rapides.",2026-03-18T01:38:06
+489,379,21,5,Je recommande vivement.,2025-09-06T07:15:00
+490,379,30,4,Contenu riche et bien structuré.,2026-05-06T04:54:57
+491,381,30,3,Correct mais manque d'exercices pratiques.,2026-06-21T14:34:49
+492,381,36,4,Contenu riche et bien structuré.,2026-11-30T23:59:59
+493,382,2,3,"Cours moyen, certaines parties dépassées.",2026-09-20T09:27:25
+494,382,21,3,Correct mais manque d'exercices pratiques.,2026-11-30T23:59:59
+495,383,8,4,"Très bon cours, quelques passages un peu rapides.",2026-07-14T05:03:26
+496,385,2,3,"Cours moyen, certaines parties dépassées.",2026-08-08T16:24:50
+497,387,21,3,"Cours moyen, certaines parties dépassées.",2026-06-24T01:17:55
+498,387,30,3,"Cours moyen, certaines parties dépassées.",2026-07-20T20:45:58
+499,388,11,1,Je ne recommande pas.,2026-02-10T21:15:42
+500,390,12,4,"Très bon cours, quelques passages un peu rapides.",2026-11-24T06:42:59
+501,390,15,5,Parfait pour progresser rapidement.,2026-05-24T23:18:36
+502,390,37,5,Parfait pour progresser rapidement.,2026-03-06T10:54:53
+503,391,13,5,Je recommande vivement.,2026-10-06T21:32:01
+504,392,8,4,"Très bon cours, quelques passages un peu rapides.",2026-10-17T15:05:00
+505,392,29,2,"Trop théorique, peu d'exemples.",2025-07-22T00:46:23
+506,393,8,4,"Très bon cours, quelques passages un peu rapides.",2026-03-02T17:24:00
+507,393,18,4,Contenu riche et bien structuré.,2026-10-17T06:55:29
+508,393,38,4,Contenu riche et bien structuré.,2026-06-23T11:42:32
+509,398,35,3,"Cours moyen, certaines parties dépassées.",2025-12-30T03:33:40
+510,400,28,3,Correct mais manque d'exercices pratiques.,2025-11-15T17:26:20
+511,400,36,5,Parfait pour progresser rapidement.,2026-10-17T14:18:02
+512,402,16,4,Contenu riche et bien structuré.,2026-05-26T12:50:38
+513,402,38,5,Je recommande vivement.,2025-08-29T06:17:48
+514,403,15,5,Parfait pour progresser rapidement.,2026-11-21T01:24:30
+515,404,10,4,Contenu riche et bien structuré.,2026-03-29T16:23:05
+516,404,11,4,"Très bon cours, quelques passages un peu rapides.",2026-05-19T01:01:14
+517,404,37,4,"Très bon cours, quelques passages un peu rapides.",2026-10-07T12:21:15
+518,407,21,3,"Cours moyen, certaines parties dépassées.",2026-10-04T17:34:32
+519,410,10,4,"Très bon cours, quelques passages un peu rapides.",2026-06-02T18:11:07
+520,412,5,4,Contenu riche et bien structuré.,2025-06-09T20:14:01
+521,413,18,5,Parfait pour progresser rapidement.,2026-06-16T06:05:22
+522,413,28,4,Contenu riche et bien structuré.,2026-04-17T16:13:49
+523,414,16,4,Contenu riche et bien structuré.,2026-11-30T23:59:59
+524,415,28,4,Contenu riche et bien structuré.,2026-11-30T23:59:59
+525,416,30,3,"Cours moyen, certaines parties dépassées.",2026-11-30T23:59:59
+526,416,37,4,"Très bon cours, quelques passages un peu rapides.",2026-10-23T02:29:59
+527,417,2,3,"Cours moyen, certaines parties dépassées.",2026-06-01T19:00:45
+528,417,11,3,Correct mais manque d'exercices pratiques.,2026-02-20T00:55:36
+529,417,24,3,Correct mais manque d'exercices pratiques.,2025-07-17T21:07:51
+530,417,38,4,"Très bon cours, quelques passages un peu rapides.",2026-01-05T03:53:44
+531,418,24,3,Correct mais manque d'exercices pratiques.,2025-12-12T08:29:07
+532,420,35,3,"Cours moyen, certaines parties dépassées.",2026-06-28T09:42:03
+533,421,39,5,Je recommande vivement.,2026-11-28T19:46:49
+534,423,25,5,Parfait pour progresser rapidement.,2026-11-30T23:59:59
+535,423,33,5,"Excellent cours, très clair !",2026-09-22T16:31:05
+536,424,11,4,"Très bon cours, quelques passages un peu rapides.",2026-11-02T08:12:07
+537,424,38,4,"Très bon cours, quelques passages un peu rapides.",2026-11-30T23:59:59
+538,424,40,5,"Excellent cours, très clair !",2026-08-28T01:15:14
+539,426,19,3,Correct mais manque d'exercices pratiques.,2025-10-28T18:13:17
+540,426,26,5,Je recommande vivement.,2026-05-25T16:51:47
+541,426,29,4,"Très bon cours, quelques passages un peu rapides.",2025-04-10T02:32:36
+542,426,37,4,"Très bon cours, quelques passages un peu rapides.",2026-09-18T11:13:33
+543,427,8,4,Contenu riche et bien structuré.,2026-07-20T02:19:47
+544,427,22,5,Parfait pour progresser rapidement.,2026-10-09T01:27:04
+545,428,8,2,"Trop théorique, peu d'exemples.",2026-08-01T21:08:07
+546,428,26,5,Je recommande vivement.,2026-06-21T16:55:45
+547,429,40,4,Contenu riche et bien structuré.,2026-08-06T20:08:27
+548,430,28,4,"Très bon cours, quelques passages un peu rapides.",2026-09-30T18:19:38
+549,430,30,4,Contenu riche et bien structuré.,2026-06-15T02:19:33
+550,432,10,4,Contenu riche et bien structuré.,2026-05-09T11:41:15
+551,432,24,4,Contenu riche et bien structuré.,2026-05-12T01:13:42
+552,432,37,4,Contenu riche et bien structuré.,2026-09-13T13:33:28
+553,433,10,3,Correct mais manque d'exercices pratiques.,2026-06-12T18:54:06
+554,434,38,5,Parfait pour progresser rapidement.,2026-06-12T19:54:50
+555,435,16,4,Contenu riche et bien structuré.,2026-11-18T03:59:54
+556,436,10,5,"Excellent cours, très clair !",2026-09-30T20:21:17
+557,436,11,3,"Cours moyen, certaines parties dépassées.",2026-08-02T23:02:40
+558,436,12,4,"Très bon cours, quelques passages un peu rapides.",2026-11-15T00:50:44
+559,437,36,4,"Très bon cours, quelques passages un peu rapides.",2026-05-12T06:10:14
+560,438,1,4,"Très bon cours, quelques passages un peu rapides.",2026-07-26T17:32:42
+561,438,37,5,Parfait pour progresser rapidement.,2026-11-18T14:36:02
+562,439,25,5,Je recommande vivement.,2026-09-14T13:32:29
+563,441,23,5,Parfait pour progresser rapidement.,2026-02-06T02:33:54
+564,441,29,3,"Cours moyen, certaines parties dépassées.",2025-05-24T15:38:41
+565,441,36,4,Contenu riche et bien structuré.,2025-12-24T23:27:09
+566,442,25,5,Je recommande vivement.,2026-10-03T23:53:04
+567,444,8,5,Je recommande vivement.,2026-06-17T14:43:23
+568,444,9,3,Correct mais manque d'exercices pratiques.,2026-11-30T23:59:59
+569,444,38,5,Je recommande vivement.,2025-09-01T08:41:35
+570,446,21,5,Je recommande vivement.,2026-09-14T10:19:41
+571,447,15,4,Contenu riche et bien structuré.,2026-10-26T06:21:12
+572,448,1,5,Parfait pour progresser rapidement.,2026-11-19T01:13:50
+573,448,12,4,Contenu riche et bien structuré.,2026-02-24T18:24:15
+574,449,1,5,Je recommande vivement.,2026-08-04T05:06:37
+575,450,1,5,"Excellent cours, très clair !",2026-10-06T00:23:19
+576,450,2,4,"Très bon cours, quelques passages un peu rapides.",2026-05-22T03:26:35
+577,450,13,5,Parfait pour progresser rapidement.,2026-11-18T05:21:48
+578,450,40,4,"Très bon cours, quelques passages un peu rapides.",2026-09-21T14:32:35
+579,451,29,3,"Cours moyen, certaines parties dépassées.",2026-08-21T17:44:52
+580,452,30,4,"Très bon cours, quelques passages un peu rapides.",2026-04-11T10:35:13
+581,453,35,5,Je recommande vivement.,2026-08-01T03:09:39
+582,455,1,4,Contenu riche et bien structuré.,2026-03-13T22:44:46
+583,455,8,4,"Très bon cours, quelques passages un peu rapides.",2025-11-14T23:57:02
+584,455,25,5,Parfait pour progresser rapidement.,2026-01-01T21:58:00
+585,456,23,4,"Très bon cours, quelques passages un peu rapides.",2026-10-16T22:39:07
+586,456,38,3,"Cours moyen, certaines parties dépassées.",2026-10-07T20:48:54
+587,458,2,1,Contenu insuffisant par rapport au prix.,2026-09-23T22:04:51
+588,459,28,3,Correct mais manque d'exercices pratiques.,2026-03-17T22:04:36
+589,459,38,4,Contenu riche et bien structuré.,2026-03-16T02:23:31
+590,460,1,5,Je recommande vivement.,2026-06-18T08:43:59
+591,460,22,4,Contenu riche et bien structuré.,2025-10-21T02:25:48
+592,461,2,4,"Très bon cours, quelques passages un peu rapides.",2026-06-01T09:16:31
+593,461,15,5,Parfait pour progresser rapidement.,2026-05-06T03:20:56
+594,461,18,4,Contenu riche et bien structuré.,2026-10-19T15:28:55
+595,462,20,5,"Excellent cours, très clair !",2026-11-29T23:31:35
+596,463,8,3,Correct mais manque d'exercices pratiques.,2025-09-25T23:37:10
+597,463,15,5,Parfait pour progresser rapidement.,2025-06-07T07:50:32
+598,464,34,4,"Très bon cours, quelques passages un peu rapides.",2026-08-21T19:44:46
+599,466,10,4,"Très bon cours, quelques passages un peu rapides.",2026-10-28T10:32:04
+600,466,29,2,"Trop théorique, peu d'exemples.",2026-03-23T04:25:47
+601,468,2,5,Je recommande vivement.,2026-10-02T04:30:27
+602,468,26,5,"Excellent cours, très clair !",2026-11-06T03:05:17
+603,470,16,5,Parfait pour progresser rapidement.,2025-06-14T10:25:41
+604,470,21,3,Correct mais manque d'exercices pratiques.,2025-07-20T02:14:57
+605,470,25,4,"Très bon cours, quelques passages un peu rapides.",2025-10-29T02:46:43
+606,470,26,5,"Excellent cours, très clair !",2025-05-11T13:20:00
+607,470,40,5,Je recommande vivement.,2025-12-19T02:43:31
+608,471,8,3,Correct mais manque d'exercices pratiques.,2026-10-22T17:00:43
+609,471,22,5,"Excellent cours, très clair !",2026-03-26T10:16:40
+610,472,1,5,Parfait pour progresser rapidement.,2026-03-13T10:44:49
+611,473,21,4,Contenu riche et bien structuré.,2026-11-30T23:59:59
+612,474,30,4,Contenu riche et bien structuré.,2026-11-30T23:59:59
+613,478,22,5,Parfait pour progresser rapidement.,2026-07-15T07:03:25
+614,479,3,3,"Cours moyen, certaines parties dépassées.",2026-11-30T23:59:59
+615,479,8,4,"Très bon cours, quelques passages un peu rapides.",2026-07-03T12:11:00
+616,482,24,3,"Cours moyen, certaines parties dépassées.",2025-10-22T11:05:15
+617,482,30,5,Parfait pour progresser rapidement.,2025-11-02T11:41:01
+618,484,12,3,Correct mais manque d'exercices pratiques.,2026-09-21T02:26:21
+619,485,2,5,Parfait pour progresser rapidement.,2026-09-22T12:34:25
+620,485,9,3,"Cours moyen, certaines parties dépassées.",2026-07-22T21:26:50
+621,486,8,4,"Très bon cours, quelques passages un peu rapides.",2026-11-30T23:59:59
+622,487,38,3,Correct mais manque d'exercices pratiques.,2026-04-05T07:53:09
+623,488,9,4,"Très bon cours, quelques passages un peu rapides.",2026-06-26T22:04:15
+624,488,12,4,"Très bon cours, quelques passages un peu rapides.",2026-08-05T08:49:02
+625,488,34,5,"Excellent cours, très clair !",2026-09-25T14:56:23
+626,490,8,4,"Très bon cours, quelques passages un peu rapides.",2026-11-30T23:59:59
+627,490,29,3,"Cours moyen, certaines parties dépassées.",2026-04-06T23:57:51
+628,490,39,5,Parfait pour progresser rapidement.,2026-09-04T01:57:11
+629,491,22,4,Contenu riche et bien structuré.,2025-08-15T20:18:16
+630,491,23,4,"Très bon cours, quelques passages un peu rapides.",2026-06-18T10:34:12
+631,491,24,1,Je ne recommande pas.,2026-10-12T10:02:26
+632,492,21,5,"Excellent cours, très clair !",2026-09-08T08:06:06
+633,493,30,4,"Très bon cours, quelques passages un peu rapides.",2026-09-09T02:13:05
+634,494,1,3,"Cours moyen, certaines parties dépassées.",2026-11-30T23:59:59
+635,494,35,4,"Très bon cours, quelques passages un peu rapides.",2026-11-14T18:09:39
+636,495,1,5,Parfait pour progresser rapidement.,2026-10-29T02:36:08
+637,495,2,3,"Cours moyen, certaines parties dépassées.",2026-07-30T20:13:19
+638,495,16,4,"Très bon cours, quelques passages un peu rapides.",2026-05-27T11:38:43
+639,495,28,5,"Excellent cours, très clair !",2026-07-25T05:47:11
+640,495,38,2,Qualité audio décevante.,2026-11-30T23:59:59
+641,496,16,3,"Cours moyen, certaines parties dépassées.",2026-11-30T23:59:59
+642,496,28,4,"Très bon cours, quelques passages un peu rapides.",2026-09-29T21:43:31
+643,497,15,4,"Très bon cours, quelques passages un peu rapides.",2026-10-06T15:01:22
+644,499,15,4,Contenu riche et bien structuré.,2025-09-29T19:48:55
+645,501,8,4,"Très bon cours, quelques passages un peu rapides.",2026-08-23T11:06:58
+646,502,24,4,"Très bon cours, quelques passages un peu rapides.",2026-11-14T06:00:49
+647,502,37,3,"Cours moyen, certaines parties dépassées.",2026-11-30T23:59:59
+648,503,9,5,Parfait pour progresser rapidement.,2026-11-30T23:59:59
+649,503,18,5,Je recommande vivement.,2026-11-30T23:59:59
+650,503,38,4,"Très bon cours, quelques passages un peu rapides.",2026-11-11T02:27:19
+651,504,1,5,"Excellent cours, très clair !",2026-11-30T23:59:59
+652,504,24,3,Correct mais manque d'exercices pratiques.,2026-11-21T23:54:16
+653,505,40,2,"Trop théorique, peu d'exemples.",2026-09-16T23:20:42
+654,506,4,4,Contenu riche et bien structuré.,2026-08-14T01:50:30
+655,506,12,4,Contenu riche et bien structuré.,2026-08-31T01:58:18
+656,506,37,3,Correct mais manque d'exercices pratiques.,2026-06-29T08:48:27
+657,507,37,5,Je recommande vivement.,2025-07-28T02:54:16
+658,508,15,5,"Excellent cours, très clair !",2026-08-05T10:17:21
+659,508,26,5,Parfait pour progresser rapidement.,2026-05-02T09:47:10
+660,508,28,3,"Cours moyen, certaines parties dépassées.",2026-11-30T23:59:59
+661,509,1,5,Je recommande vivement.,2026-10-01T12:13:13
+662,509,25,5,Je recommande vivement.,2026-11-30T23:59:59
+663,509,40,4,"Très bon cours, quelques passages un peu rapides.",2026-08-23T17:56:44
+664,510,15,4,"Très bon cours, quelques passages un peu rapides.",2026-06-02T17:56:04
+665,511,25,4,Contenu riche et bien structuré.,2025-12-04T21:54:07
+666,511,29,4,"Très bon cours, quelques passages un peu rapides.",2026-08-20T05:20:47
+667,511,30,4,Contenu riche et bien structuré.,2026-06-13T03:28:48
+668,513,25,4,"Très bon cours, quelques passages un peu rapides.",2026-02-14T22:13:17
+669,513,37,3,Correct mais manque d'exercices pratiques.,2026-04-30T10:04:54
+670,514,8,2,"Trop théorique, peu d'exemples.",2026-11-30T23:59:59
+671,514,21,5,Je recommande vivement.,2026-11-11T14:17:47
+672,514,25,4,"Très bon cours, quelques passages un peu rapides.",2026-11-30T23:59:59
+673,514,36,3,Correct mais manque d'exercices pratiques.,2026-10-28T17:03:38
+674,515,1,4,Contenu riche et bien structuré.,2026-07-26T11:22:35
+675,515,40,5,"Excellent cours, très clair !",2026-01-20T17:14:26
+676,516,16,4,"Très bon cours, quelques passages un peu rapides.",2026-09-29T17:17:52
+677,516,29,5,Je recommande vivement.,2026-11-08T16:25:41
+678,518,1,4,"Très bon cours, quelques passages un peu rapides.",2026-09-17T21:24:23
+679,518,25,5,Parfait pour progresser rapidement.,2026-07-08T12:51:33
+680,518,34,4,Contenu riche et bien structuré.,2026-08-24T00:26:20
+681,519,38,3,Correct mais manque d'exercices pratiques.,2026-08-10T17:52:38
+682,520,26,4,"Très bon cours, quelques passages un peu rapides.",2026-10-14T13:54:56
+683,521,28,3,"Cours moyen, certaines parties dépassées.",2025-11-07T15:15:24
+684,522,1,4,"Très bon cours, quelques passages un peu rapides.",2026-06-30T14:02:39
+685,525,12,3,Correct mais manque d'exercices pratiques.,2026-01-23T03:21:17
+686,525,25,5,Je recommande vivement.,2026-11-18T04:10:56
+687,525,29,3,"Cours moyen, certaines parties dépassées.",2026-08-04T10:23:50
+688,526,2,4,Contenu riche et bien structuré.,2025-10-12T23:09:19
+689,529,10,2,"Trop théorique, peu d'exemples.",2026-07-25T17:32:31
+690,530,25,4,"Très bon cours, quelques passages un peu rapides.",2026-08-10T04:39:28
+691,531,30,4,"Très bon cours, quelques passages un peu rapides.",2026-06-19T03:34:53
+692,534,21,3,Correct mais manque d'exercices pratiques.,2026-08-18T00:40:02
+693,536,8,4,Contenu riche et bien structuré.,2026-10-03T17:16:34
+694,536,29,4,Contenu riche et bien structuré.,2026-04-01T12:18:08
+695,537,30,3,Correct mais manque d'exercices pratiques.,2025-04-05T13:36:36
+696,539,13,4,"Très bon cours, quelques passages un peu rapides.",2026-07-05T03:51:51
+697,541,16,4,Contenu riche et bien structuré.,2026-11-30T23:59:59
+698,545,1,4,"Très bon cours, quelques passages un peu rapides.",2026-11-07T11:19:23
+699,545,2,3,Correct mais manque d'exercices pratiques.,2026-10-21T08:25:34
+700,545,21,4,Contenu riche et bien structuré.,2026-11-30T23:59:59
+701,546,35,3,Correct mais manque d'exercices pratiques.,2026-05-17T21:40:32
+702,547,15,4,"Très bon cours, quelques passages un peu rapides.",2026-11-30T23:59:59
+703,549,19,4,"Très bon cours, quelques passages un peu rapides.",2026-11-30T23:59:59
+704,549,29,4,Contenu riche et bien structuré.,2026-11-22T01:43:24
+705,549,30,4,"Très bon cours, quelques passages un peu rapides.",2026-11-27T09:40:16
+706,550,8,3,"Cours moyen, certaines parties dépassées.",2026-07-28T06:17:28
+707,552,1,5,Parfait pour progresser rapidement.,2026-05-07T01:13:42
+708,552,5,5,Parfait pour progresser rapidement.,2026-03-01T05:12:45
+709,552,20,3,Correct mais manque d'exercices pratiques.,2026-04-21T04:48:41
+710,553,11,3,"Cours moyen, certaines parties dépassées.",2026-05-15T01:43:53
+711,554,10,2,Qualité audio décevante.,2026-06-25T12:11:26
+712,555,13,4,"Très bon cours, quelques passages un peu rapides.",2026-06-01T22:53:54
+713,555,32,5,Parfait pour progresser rapidement.,2026-08-03T12:33:54
+714,555,33,5,Je recommande vivement.,2026-09-17T14:27:14
+715,556,5,4,Contenu riche et bien structuré.,2025-05-23T09:38:42
+716,556,12,4,"Très bon cours, quelques passages un peu rapides.",2025-11-14T20:49:12
+717,556,21,5,Je recommande vivement.,2026-05-06T11:51:30
+718,556,30,4,Contenu riche et bien structuré.,2026-03-24T18:06:57
+719,557,7,5,Parfait pour progresser rapidement.,2026-06-28T07:20:46
+720,558,32,5,"Excellent cours, très clair !",2026-08-03T01:11:07
+721,559,28,4,"Très bon cours, quelques passages un peu rapides.",2026-04-04T20:06:14
+722,560,8,4,Contenu riche et bien structuré.,2026-07-16T10:36:52
+723,560,23,5,Parfait pour progresser rapidement.,2026-11-03T22:32:55
+724,560,25,5,Je recommande vivement.,2026-02-08T22:34:08
+725,561,16,4,"Très bon cours, quelques passages un peu rapides.",2026-03-20T20:36:32
+726,561,37,5,"Excellent cours, très clair !",2026-06-16T15:02:57
+727,562,13,5,Parfait pour progresser rapidement.,2026-05-19T16:47:32
+728,562,35,3,"Cours moyen, certaines parties dépassées.",2026-01-29T02:59:25
+729,563,11,3,"Cours moyen, certaines parties dépassées.",2026-11-20T17:45:58
+730,563,13,3,Correct mais manque d'exercices pratiques.,2026-10-08T02:36:07
+731,564,1,5,Je recommande vivement.,2026-11-30T23:59:59
+732,564,2,3,"Cours moyen, certaines parties dépassées.",2026-04-23T12:20:12
+733,564,8,3,Correct mais manque d'exercices pratiques.,2026-08-08T02:19:07
+734,564,25,5,Parfait pour progresser rapidement.,2026-02-24T20:35:33
+735,566,2,3,Correct mais manque d'exercices pratiques.,2026-02-21T09:06:36
+736,566,16,5,"Excellent cours, très clair !",2026-11-30T07:40:55
+737,566,29,5,Parfait pour progresser rapidement.,2026-01-04T08:36:27
+738,566,30,4,"Très bon cours, quelques passages un peu rapides.",2026-03-23T02:58:08
+739,567,35,4,"Très bon cours, quelques passages un peu rapides.",2026-04-21T00:55:51
+740,568,16,5,"Excellent cours, très clair !",2026-11-30T23:59:59
+741,568,22,5,Parfait pour progresser rapidement.,2026-11-24T04:18:31
+742,568,38,3,"Cours moyen, certaines parties dépassées.",2026-08-04T04:00:50
+743,569,30,3,"Cours moyen, certaines parties dépassées.",2026-11-10T06:12:06
+744,570,1,4,"Très bon cours, quelques passages un peu rapides.",2026-11-30T23:59:59
+745,570,16,4,"Très bon cours, quelques passages un peu rapides.",2026-11-22T20:41:44
+746,571,21,3,"Cours moyen, certaines parties dépassées.",2026-11-30T23:59:59
+747,572,1,4,"Très bon cours, quelques passages un peu rapides.",2026-03-07T07:01:33
+748,572,10,5,Je recommande vivement.,2026-07-10T20:08:42
+749,572,13,4,"Très bon cours, quelques passages un peu rapides.",2025-05-24T11:45:06
+750,572,19,4,"Très bon cours, quelques passages un peu rapides.",2025-10-02T23:25:37
+751,573,17,5,"Excellent cours, très clair !",2026-10-12T02:10:42
+752,575,2,3,Correct mais manque d'exercices pratiques.,2025-11-24T06:21:26
+753,575,29,4,"Très bon cours, quelques passages un peu rapides.",2026-08-23T02:32:34
+754,575,33,5,Parfait pour progresser rapidement.,2025-08-09T16:33:58
+755,576,1,3,"Cours moyen, certaines parties dépassées.",2026-10-03T15:08:48
+756,577,19,3,Correct mais manque d'exercices pratiques.,2025-07-25T13:25:05
+757,577,25,5,Je recommande vivement.,2025-06-24T08:58:52
+758,577,28,4,"Très bon cours, quelques passages un peu rapides.",2025-06-14T03:05:48
+759,578,21,5,Parfait pour progresser rapidement.,2026-10-27T13:33:54
+760,579,10,3,"Cours moyen, certaines parties dépassées.",2026-10-28T16:47:18
+761,579,11,4,"Très bon cours, quelques passages un peu rapides.",2026-11-30T23:59:59
+762,579,25,5,"Excellent cours, très clair !",2026-11-21T01:16:03
+763,581,25,4,Contenu riche et bien structuré.,2025-12-12T06:48:17
+764,582,10,3,"Cours moyen, certaines parties dépassées.",2026-07-14T04:01:44
+765,584,12,5,Parfait pour progresser rapidement.,2026-08-14T03:02:52
+766,586,5,4,"Très bon cours, quelques passages un peu rapides.",2026-05-13T10:41:14
+767,586,24,3,Correct mais manque d'exercices pratiques.,2026-11-15T10:19:52
+768,588,9,3,Correct mais manque d'exercices pratiques.,2026-05-22T13:27:39
+769,588,26,5,"Excellent cours, très clair !",2025-05-21T02:41:58
+770,588,30,4,Contenu riche et bien structuré.,2026-09-04T20:51:51
+771,588,40,4,"Très bon cours, quelques passages un peu rapides.",2025-07-11T08:10:27
+772,589,22,5,Je recommande vivement.,2026-01-05T06:07:00
+773,590,25,4,"Très bon cours, quelques passages un peu rapides.",2025-10-20T03:56:59
+774,592,36,4,"Très bon cours, quelques passages un peu rapides.",2026-10-24T11:48:46
+775,592,38,4,"Très bon cours, quelques passages un peu rapides.",2026-08-20T21:19:36
+776,596,8,4,"Très bon cours, quelques passages un peu rapides.",2026-10-17T13:53:23
+777,596,21,5,Je recommande vivement.,2026-06-09T03:33:24
+778,596,29,4,"Très bon cours, quelques passages un peu rapides.",2026-11-30T23:59:59
+779,597,9,5,Je recommande vivement.,2026-03-18T01:07:40
+780,597,19,2,"Trop théorique, peu d'exemples.",2026-05-14T09:25:36
+781,597,22,5,Je recommande vivement.,2025-09-07T18:50:26
+782,598,13,3,Correct mais manque d'exercices pratiques.,2026-10-30T00:58:02
+783,598,28,3,"Cours moyen, certaines parties dépassées.",2026-09-21T06:18:48
+784,599,1,5,Je recommande vivement.,2026-01-24T00:19:48
+785,599,38,4,"Très bon cours, quelques passages un peu rapides.",2026-05-23T23:42:11
+786,600,21,3,Correct mais manque d'exercices pratiques.,2026-11-30T23:59:59
+787,600,23,4,Contenu riche et bien structuré.,2026-10-22T18:39:10
+788,600,37,3,"Cours moyen, certaines parties dépassées.",2026-10-27T02:50:02
+789,600,38,4,"Très bon cours, quelques passages un peu rapides.",2026-11-08T04:11:38

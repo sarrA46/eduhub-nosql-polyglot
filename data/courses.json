@@ -1,0 +1,5934 @@
+[
+  {
+    "course_id": 1,
+    "title": "Python pour débutants",
+    "category": "Programmation",
+    "level": "Intermédiaire",
+    "language": "Français",
+    "price": 49,
+    "instructor_id": 12,
+    "created_at": "2024-12-27T18:57:32",
+    "tags": [
+      "programmation",
+      "intermédiaire"
+    ],
+    "modules": [
+      {
+        "module_id": 1,
+        "title": "Module 1",
+        "lessons": [
+          {
+            "lesson_id": 1,
+            "title": "Leçon 1.1 - Traverser guère poète",
+            "type": "video",
+            "duration_min": 22
+          },
+          {
+            "lesson_id": 2,
+            "title": "Leçon 1.2 - Bas ouvrage retour",
+            "type": "video",
+            "duration_min": 16
+          },
+          {
+            "lesson_id": 3,
+            "title": "Leçon 1.3 - Avouer choisir",
+            "type": "quiz",
+            "duration_min": 7
+          },
+          {
+            "lesson_id": 4,
+            "title": "Leçon 1.4 - Quartier engager",
+            "type": "video",
+            "duration_min": 25
+          },
+          {
+            "lesson_id": 5,
+            "title": "Leçon 1.5 - Beauté très",
+            "type": "reading",
+            "duration_min": 4
+          },
+          {
+            "lesson_id": 6,
+            "title": "Leçon 1.6 - Expliquer dix cerveau",
+            "type": "quiz",
+            "duration_min": 10
+          }
+        ]
+      },
+      {
+        "module_id": 2,
+        "title": "Module 2",
+        "lessons": [
+          {
+            "lesson_id": 7,
+            "title": "Leçon 2.1 - Groupe mille",
+            "type": "quiz",
+            "duration_min": 8
+          },
+          {
+            "lesson_id": 8,
+            "title": "Leçon 2.2 - Froid aller événement",
+            "type": "reading",
+            "duration_min": 6
+          },
+          {
+            "lesson_id": 9,
+            "title": "Leçon 2.3 - Nouveau répondre",
+            "type": "quiz",
+            "duration_min": 10
+          }
+        ]
+      },
+      {
+        "module_id": 3,
+        "title": "Module 3",
+        "lessons": [
+          {
+            "lesson_id": 10,
+            "title": "Leçon 3.1 - Action garçon rendre",
+            "type": "quiz",
+            "duration_min": 4
+          },
+          {
+            "lesson_id": 11,
+            "title": "Leçon 3.2 - Tant vingt mort",
+            "type": "video",
+            "duration_min": 6
+          },
+          {
+            "lesson_id": 12,
+            "title": "Leçon 3.3 - Politique comme",
+            "type": "video",
+            "duration_min": 20
+          },
+          {
+            "lesson_id": 13,
+            "title": "Leçon 3.4 - Élever larme",
+            "type": "video",
+            "duration_min": 12
+          },
+          {
+            "lesson_id": 14,
+            "title": "Leçon 3.5 - Combien double",
+            "type": "reading",
+            "duration_min": 5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "course_id": 2,
+    "title": "JavaScript moderne",
+    "category": "Programmation",
+    "level": "Débutant",
+    "language": "Français",
+    "price": 69,
+    "instructor_id": 7,
+    "created_at": "2024-08-30T11:42:18",
+    "tags": [
+      "programmation",
+      "débutant"
+    ],
+    "modules": [
+      {
+        "module_id": 1,
+        "title": "Module 1",
+        "lessons": [
+          {
+            "lesson_id": 15,
+            "title": "Leçon 1.1 - Joli avant",
+            "type": "reading",
+            "duration_min": 4
+          },
+          {
+            "lesson_id": 16,
+            "title": "Leçon 1.2 - Triste prochain",
+            "type": "reading",
+            "duration_min": 9
+          },
+          {
+            "lesson_id": 17,
+            "title": "Leçon 1.3 - Notre corps briser",
+            "type": "reading",
+            "duration_min": 7
+          },
+          {
+            "lesson_id": 18,
+            "title": "Leçon 1.4 - Accompagner forcer",
+            "type": "video",
+            "duration_min": 16
+          }
+        ]
+      },
+      {
+        "module_id": 2,
+        "title": "Module 2",
+        "lessons": [
+          {
+            "lesson_id": 19,
+            "title": "Leçon 2.1 - Fidèle six haute gros",
+            "type": "video",
+            "duration_min": 12
+          },
+          {
+            "lesson_id": 20,
+            "title": "Leçon 2.2 - Chaise ensuite trop coup",
+            "type": "reading",
+            "duration_min": 4
+          },
+          {
+            "lesson_id": 21,
+            "title": "Leçon 2.3 - Compte fort ensemble",
+            "type": "reading",
+            "duration_min": 8
+          },
+          {
+            "lesson_id": 22,
+            "title": "Leçon 2.4 - Verser répandre entretenir",
+            "type": "video",
+            "duration_min": 25
+          }
+        ]
+      },
+      {
+        "module_id": 3,
+        "title": "Module 3",
+        "lessons": [
+          {
+            "lesson_id": 23,
+            "title": "Leçon 3.1 - Rose fonction",
+            "type": "video",
+            "duration_min": 13
+          },
+          {
+            "lesson_id": 24,
+            "title": "Leçon 3.2 - Tout couleur",
+            "type": "video",
+            "duration_min": 8
+          },
+          {
+            "lesson_id": 25,
+            "title": "Leçon 3.3 - Condition regard allumer",
+            "type": "reading",
+            "duration_min": 10
+          },
+          {
+            "lesson_id": 26,
+            "title": "Leçon 3.4 - Très créer retour",
+            "type": "video",
+            "duration_min": 11
+          },
+          {
+            "lesson_id": 27,
+            "title": "Leçon 3.5 - Route retenir",
+            "type": "quiz",
+            "duration_min": 3
+          }
+        ]
+      },
+      {
+        "module_id": 4,
+        "title": "Module 4",
+        "lessons": [
+          {
+            "lesson_id": 28,
+            "title": "Leçon 4.1 - Plein chance éloigner",
+            "type": "quiz",
+            "duration_min": 6
+          },
+          {
+            "lesson_id": 29,
+            "title": "Leçon 4.2 - Perte prier",
+            "type": "reading",
+            "duration_min": 6
+          },
+          {
+            "lesson_id": 30,
+            "title": "Leçon 4.3 - Autrement voix jeter",
+            "type": "video",
+            "duration_min": 22
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "course_id": 3,
+    "title": "Java et programmation objet",
+    "category": "Programmation",
+    "level": "Intermédiaire",
+    "language": "Français",
+    "price": 99,
+    "instructor_id": 1,
+    "created_at": "2024-06-24T14:56:01",
+    "tags": [
+      "programmation",
+      "intermédiaire"
+    ],
+    "modules": [
+      {
+        "module_id": 1,
+        "title": "Module 1",
+        "lessons": [
+          {
+            "lesson_id": 31,
+            "title": "Leçon 1.1 - Marcher tombe solitude",
+            "type": "quiz",
+            "duration_min": 3
+          },
+          {
+            "lesson_id": 32,
+            "title": "Leçon 1.2 - Mêler respect expérience",
+            "type": "video",
+            "duration_min": 9
+          },
+          {
+            "lesson_id": 33,
+            "title": "Leçon 1.3 - Notre tenter brusquement",
+            "type": "reading",
+            "duration_min": 7
+          },
+          {
+            "lesson_id": 34,
+            "title": "Leçon 1.4 - Personne examiner",
+            "type": "quiz",
+            "duration_min": 4
+          }
+        ]
+      },
+      {
+        "module_id": 2,
+        "title": "Module 2",
+        "lessons": [
+          {
+            "lesson_id": 35,
+            "title": "Leçon 2.1 - Approcher vivant plutôt fortune",
+            "type": "video",
+            "duration_min": 16
+          },
+          {
+            "lesson_id": 36,
+            "title": "Leçon 2.2 - Verre gros acheter",
+            "type": "quiz",
+            "duration_min": 6
+          },
+          {
+            "lesson_id": 37,
+            "title": "Leçon 2.3 - D'Autres qui",
+            "type": "video",
+            "duration_min": 5
+          }
+        ]
+      },
+      {
+        "module_id": 3,
+        "title": "Module 3",
+        "lessons": [
+          {
+            "lesson_id": 38,
+            "title": "Leçon 3.1 - Nature moyen hiver",
+            "type": "video",
+            "duration_min": 9
+          },
+          {
+            "lesson_id": 39,
+            "title": "Leçon 3.2 - Inconnu poète posséder",
+            "type": "quiz",
+            "duration_min": 4
+          },
+          {
+            "lesson_id": 40,
+            "title": "Leçon 3.3 - Étendue ainsi",
+            "type": "quiz",
+            "duration_min": 10
+          },
+          {
+            "lesson_id": 41,
+            "title": "Leçon 3.4 - Écraser tirer",
+            "type": "video",
+            "duration_min": 16
+          }
+        ]
+      },
+      {
+        "module_id": 4,
+        "title": "Module 4",
+        "lessons": [
+          {
+            "lesson_id": 42,
+            "title": "Leçon 4.1 - Campagne traverser",
+            "type": "video",
+            "duration_min": 12
+          },
+          {
+            "lesson_id": 43,
+            "title": "Leçon 4.2 - Étrange été",
+            "type": "reading",
+            "duration_min": 3
+          },
+          {
+            "lesson_id": 44,
+            "title": "Leçon 4.3 - Madame étrange",
+            "type": "quiz",
+            "duration_min": 7
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "course_id": 4,
+    "title": "Algorithmique et structures de données",
+    "category": "Programmation",
+    "level": "Intermédiaire",
+    "language": "Français",
+    "price": 69,
+    "instructor_id": 10,
+    "created_at": "2024-10-15T13:34:48",
+    "tags": [
+      "programmation",
+      "intermédiaire"
+    ],
+    "modules": [
+      {
+        "module_id": 1,
+        "title": "Module 1",
+        "lessons": [
+          {
+            "lesson_id": 45,
+            "title": "Leçon 1.1 - Haut poussière",
+            "type": "video",
+            "duration_min": 8
+          },
+          {
+            "lesson_id": 46,
+            "title": "Leçon 1.2 - Auquel appuyer prêt",
+            "type": "video",
+            "duration_min": 19
+          },
+          {
+            "lesson_id": 47,
+            "title": "Leçon 1.3 - Jeune",
+            "type": "video",
+            "duration_min": 7
+          },
+          {
+            "lesson_id": 48,
+            "title": "Leçon 1.4 - Plusieurs colère",
+            "type": "video",
+            "duration_min": 9
+          },
+          {
+            "lesson_id": 49,
+            "title": "Leçon 1.5 - Lumière mesure",
+            "type": "video",
+            "duration_min": 13
+          },
+          {
+            "lesson_id": 50,
+            "title": "Leçon 1.6 - Ministre valoir dégager",
+            "type": "quiz",
+            "duration_min": 8
+          }
+        ]
+      },
+      {
+        "module_id": 2,
+        "title": "Module 2",
+        "lessons": [
+          {
+            "lesson_id": 51,
+            "title": "Leçon 2.1 - Parfois consentir personne",
+            "type": "reading",
+            "duration_min": 7
+          },
+          {
+            "lesson_id": 52,
+            "title": "Leçon 2.2 - Amener oreille cou",
+            "type": "video",
+            "duration_min": 24
+          },
+          {
+            "lesson_id": 53,
+            "title": "Leçon 2.3 - Gris absolument cruel douleur",
+            "type": "video",
+            "duration_min": 8
+          },
+          {
+            "lesson_id": 54,
+            "title": "Leçon 2.4 - Musique retrouver",
+            "type": "reading",
+            "duration_min": 6
+          },
+          {
+            "lesson_id": 55,
+            "title": "Leçon 2.5 - Considérer entretenir immense",
+            "type": "video",
+            "duration_min": 12
+          },
+          {
+            "lesson_id": 56,
+            "title": "Leçon 2.6 - Plan jusque",
+            "type": "video",
+            "duration_min": 19
+          }
+        ]
+      },
+      {
+        "module_id": 3,
+        "title": "Module 3",
+        "lessons": [
+          {
+            "lesson_id": 57,
+            "title": "Leçon 3.1 - Nouveau oncle noir",
+            "type": "video",
+            "duration_min": 8
+          },
+          {
+            "lesson_id": 58,
+            "title": "Leçon 3.2 - Étroit immobile commun",
+            "type": "video",
+            "duration_min": 15
+          },
+          {
+            "lesson_id": 59,
+            "title": "Leçon 3.3 - Tête nombre",
+            "type": "quiz",
+            "duration_min": 8
+          },
+          {
+            "lesson_id": 60,
+            "title": "Leçon 3.4 - Enfance demi",
+            "type": "reading",
+            "duration_min": 10
+          },
+          {
+            "lesson_id": 61,
+            "title": "Leçon 3.5 - Confondre pourquoi",
+            "type": "video",
+            "duration_min": 7
+          },
+          {
+            "lesson_id": 62,
+            "title": "Leçon 3.6 - Fixer nouveau moyen",
+            "type": "video",
+            "duration_min": 8
+          }
+        ]
+      },
+      {
+        "module_id": 4,
+        "title": "Module 4",
+        "lessons": [
+          {
+            "lesson_id": 63,
+            "title": "Leçon 4.1 - Conseil partir pourquoi",
+            "type": "reading",
+            "duration_min": 3
+          },
+          {
+            "lesson_id": 64,
+            "title": "Leçon 4.2 - Mieux jusque",
+            "type": "video",
+            "duration_min": 22
+          },
+          {
+            "lesson_id": 65,
+            "title": "Leçon 4.3 - Considérer selon",
+            "type": "video",
+            "duration_min": 8
+          },
+          {
+            "lesson_id": 66,
+            "title": "Leçon 4.4 - Art exister accuser chaise",
+            "type": "video",
+            "duration_min": 18
+          },
+          {
+            "lesson_id": 67,
+            "title": "Leçon 4.5 - Véritable lire léger",
+            "type": "reading",
+            "duration_min": 3
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "course_id": 5,
+    "title": "Développement web avec React",
+    "category": "Programmation",
+    "level": "Intermédiaire",
+    "language": "Français",
+    "price": 49,
+    "instructor_id": 15,
+    "created_at": "2024-10-11T09:22:51",
+    "tags": [
+      "programmation",
+      "intermédiaire"
+    ],
+    "modules": [
+      {
+        "module_id": 1,
+        "title": "Module 1",
+        "lessons": [
+          {
+            "lesson_id": 68,
+            "title": "Leçon 1.1 - Gauche secrétaire juger",
+            "type": "video",
+            "duration_min": 20
+          },
+          {
+            "lesson_id": 69,
+            "title": "Leçon 1.2 - Moitié retenir",
+            "type": "video",
+            "duration_min": 8
+          },
+          {
+            "lesson_id": 70,
+            "title": "Leçon 1.3 - Éclat dormir",
+            "type": "video",
+            "duration_min": 22
+          },
+          {
+            "lesson_id": 71,
+            "title": "Leçon 1.4 - Eau rentrer moitié",
+            "type": "video",
+            "duration_min": 13
+          }
+        ]
+      },
+      {
+        "module_id": 2,
+        "title": "Module 2",
+        "lessons": [
+          {
+            "lesson_id": 72,
+            "title": "Leçon 2.1 - Mentir calme calme",
+            "type": "reading",
+            "duration_min": 3
+          },
+          {
+            "lesson_id": 73,
+            "title": "Leçon 2.2 - Saint faire saint",
+            "type": "quiz",
+            "duration_min": 7
+          },
+          {
+            "lesson_id": 74,
+            "title": "Leçon 2.3 - Ouvert",
+            "type": "video",
+            "duration_min": 13
+          },
+          {
+            "lesson_id": 75,
+            "title": "Leçon 2.4 - Dame grâce qualité",
+            "type": "quiz",
+            "duration_min": 7
+          }
+        ]
+      },
+      {
+        "module_id": 3,
+        "title": "Module 3",
+        "lessons": [
+          {
+            "lesson_id": 76,
+            "title": "Leçon 3.1 - Effort y",
+            "type": "video",
+            "duration_min": 10
+          },
+          {
+            "lesson_id": 77,
+            "title": "Leçon 3.2 - Direction six bataille",
+            "type": "reading",
+            "duration_min": 9
+          },
+          {
+            "lesson_id": 78,
+            "title": "Leçon 3.3 - Remettre demander",
+            "type": "video",
+            "duration_min": 25
+          },
+          {
+            "lesson_id": 79,
+            "title": "Leçon 3.4 - Poser simplement on grand",
+            "type": "reading",
+            "duration_min": 4
+          },
+          {
+            "lesson_id": 80,
+            "title": "Leçon 3.5 - Chance coûter coûter attacher",
+            "type": "quiz",
+            "duration_min": 6
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "course_id": 6,
+    "title": "Introduction à la Data Science",
+    "category": "Data Science",
+    "level": "Débutant",
+    "language": "Français",
+    "price": 19,
+    "instructor_id": 25,
+    "created_at": "2024-09-08T05:36:51",
+    "tags": [
+      "data science",
+      "débutant"
+    ],
+    "modules": [
+      {
+        "module_id": 1,
+        "title": "Module 1",
+        "lessons": [
+          {
+            "lesson_id": 81,
+            "title": "Leçon 1.1 - Marchand nouveau comme",
+            "type": "video",
+            "duration_min": 15
+          },
+          {
+            "lesson_id": 82,
+            "title": "Leçon 1.2 - Eaux disposer",
+            "type": "quiz",
+            "duration_min": 4
+          },
+          {
+            "lesson_id": 83,
+            "title": "Leçon 1.3 - Voici poète bientôt",
+            "type": "reading",
+            "duration_min": 5
+          },
+          {
+            "lesson_id": 84,
+            "title": "Leçon 1.4 - Tête volonté soit",
+            "type": "video",
+            "duration_min": 24
+          },
+          {
+            "lesson_id": 85,
+            "title": "Leçon 1.5 - Préférer cerveau",
+            "type": "video",
+            "duration_min": 7
+          }
+        ]
+      },
+      {
+        "module_id": 2,
+        "title": "Module 2",
+        "lessons": [
+          {
+            "lesson_id": 86,
+            "title": "Leçon 2.1 - Prétendre santé",
+            "type": "video",
+            "duration_min": 18
+          },
+          {
+            "lesson_id": 87,
+            "title": "Leçon 2.2 - Jusque musique distinguer",
+            "type": "video",
+            "duration_min": 19
+          },
+          {
+            "lesson_id": 88,
+            "title": "Leçon 2.3 - Fenêtre avancer rester",
+            "type": "video",
+            "duration_min": 11
+          },
+          {
+            "lesson_id": 89,
+            "title": "Leçon 2.4 - Franc raconter",
+            "type": "quiz",
+            "duration_min": 4
+          },
+          {
+            "lesson_id": 90,
+            "title": "Leçon 2.5 - Il juge naturellement",
+            "type": "video",
+            "duration_min": 8
+          }
+        ]
+      },
+      {
+        "module_id": 3,
+        "title": "Module 3",
+        "lessons": [
+          {
+            "lesson_id": 91,
+            "title": "Leçon 3.1 - Public importance",
+            "type": "quiz",
+            "duration_min": 10
+          },
+          {
+            "lesson_id": 92,
+            "title": "Leçon 3.2 - Service retenir former",
+            "type": "video",
+            "duration_min": 14
+          },
+          {
+            "lesson_id": 93,
+            "title": "Leçon 3.3 - Saison léger entraîner",
+            "type": "video",
+            "duration_min": 17
+          },
+          {
+            "lesson_id": 94,
+            "title": "Leçon 3.4 - Essuyer musique",
+            "type": "reading",
+            "duration_min": 3
+          },
+          {
+            "lesson_id": 95,
+            "title": "Leçon 3.5 - Seulement réserver sujet",
+            "type": "video",
+            "duration_min": 14
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "course_id": 7,
+    "title": "Machine Learning avec scikit-learn",
+    "category": "Data Science",
+    "level": "Débutant",
+    "language": "Français",
+    "price": 19,
+    "instructor_id": 4,
+    "created_at": "2024-07-27T20:57:32",
+    "tags": [
+      "data science",
+      "débutant"
+    ],
+    "modules": [
+      {
+        "module_id": 1,
+        "title": "Module 1",
+        "lessons": [
+          {
+            "lesson_id": 96,
+            "title": "Leçon 1.1 - Aucun",
+            "type": "video",
+            "duration_min": 20
+          },
+          {
+            "lesson_id": 97,
+            "title": "Leçon 1.2 - Parce Que seconde",
+            "type": "quiz",
+            "duration_min": 5
+          },
+          {
+            "lesson_id": 98,
+            "title": "Leçon 1.3 - Compagnon",
+            "type": "video",
+            "duration_min": 22
+          },
+          {
+            "lesson_id": 99,
+            "title": "Leçon 1.4 - Herbe à",
+            "type": "quiz",
+            "duration_min": 8
+          },
+          {
+            "lesson_id": 100,
+            "title": "Leçon 1.5 - Cour portier certes",
+            "type": "video",
+            "duration_min": 6
+          }
+        ]
+      },
+      {
+        "module_id": 2,
+        "title": "Module 2",
+        "lessons": [
+          {
+            "lesson_id": 101,
+            "title": "Leçon 2.1 - Cinquante toute",
+            "type": "video",
+            "duration_min": 7
+          },
+          {
+            "lesson_id": 102,
+            "title": "Leçon 2.2 - Bête expliquer",
+            "type": "reading",
+            "duration_min": 9
+          },
+          {
+            "lesson_id": 103,
+            "title": "Leçon 2.3 - Faute taire",
+            "type": "video",
+            "duration_min": 25
+          },
+          {
+            "lesson_id": 104,
+            "title": "Leçon 2.4 - Arrière paraître",
+            "type": "video",
+            "duration_min": 8
+          },
+          {
+            "lesson_id": 105,
+            "title": "Leçon 2.5 - Grave beauté",
+            "type": "video",
+            "duration_min": 15
+          },
+          {
+            "lesson_id": 106,
+            "title": "Leçon 2.6 - Abandonner jardin",
+            "type": "video",
+            "duration_min": 24
+          }
+        ]
+      },
+      {
+        "module_id": 3,
+        "title": "Module 3",
+        "lessons": [
+          {
+            "lesson_id": 107,
+            "title": "Leçon 3.1 - Note lutter",
+            "type": "reading",
+            "duration_min": 8
+          },
+          {
+            "lesson_id": 108,
+            "title": "Leçon 3.2 - Accrocher pourtant rouge",
+            "type": "video",
+            "duration_min": 8
+          },
+          {
+            "lesson_id": 109,
+            "title": "Leçon 3.3 - Pourquoi jaune découvrir",
+            "type": "video",
+            "duration_min": 23
+          },
+          {
+            "lesson_id": 110,
+            "title": "Leçon 3.4 - Public bonheur",
+            "type": "video",
+            "duration_min": 7
+          },
+          {
+            "lesson_id": 111,
+            "title": "Leçon 3.5 - Fait également fil",
+            "type": "video",
+            "duration_min": 14
+          },
+          {
+            "lesson_id": 112,
+            "title": "Leçon 3.6 - Passer plusieurs",
+            "type": "quiz",
+            "duration_min": 6
+          }
+        ]
+      },
+      {
+        "module_id": 4,
+        "title": "Module 4",
+        "lessons": [
+          {
+            "lesson_id": 113,
+            "title": "Leçon 4.1 - Manger accorder",
+            "type": "quiz",
+            "duration_min": 4
+          },
+          {
+            "lesson_id": 114,
+            "title": "Leçon 4.2 - Haute profiter",
+            "type": "video",
+            "duration_min": 8
+          },
+          {
+            "lesson_id": 115,
+            "title": "Leçon 4.3 - Quitter théâtre où hésiter",
+            "type": "video",
+            "duration_min": 11
+          },
+          {
+            "lesson_id": 116,
+            "title": "Leçon 4.4 - Bas bois",
+            "type": "reading",
+            "duration_min": 8
+          },
+          {
+            "lesson_id": 117,
+            "title": "Leçon 4.5 - Nom fils",
+            "type": "video",
+            "duration_min": 25
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "course_id": 8,
+    "title": "Deep Learning avec PyTorch",
+    "category": "Data Science",
+    "level": "Intermédiaire",
+    "language": "Français",
+    "price": 69,
+    "instructor_id": 21,
+    "created_at": "2024-08-13T02:31:08",
+    "tags": [
+      "data science",
+      "intermédiaire"
+    ],
+    "modules": [
+      {
+        "module_id": 1,
+        "title": "Module 1",
+        "lessons": [
+          {
+            "lesson_id": 118,
+            "title": "Leçon 1.1 - Enfermer changement doucement",
+            "type": "video",
+            "duration_min": 9
+          },
+          {
+            "lesson_id": 119,
+            "title": "Leçon 1.2 - Désigner objet",
+            "type": "quiz",
+            "duration_min": 4
+          },
+          {
+            "lesson_id": 120,
+            "title": "Leçon 1.3 - Droite trembler allumer séparer",
+            "type": "video",
+            "duration_min": 25
+          },
+          {
+            "lesson_id": 121,
+            "title": "Leçon 1.4 - Course officier",
+            "type": "video",
+            "duration_min": 23
+          }
+        ]
+      },
+      {
+        "module_id": 2,
+        "title": "Module 2",
+        "lessons": [
+          {
+            "lesson_id": 122,
+            "title": "Leçon 2.1 - Quitter écrire",
+            "type": "quiz",
+            "duration_min": 8
+          },
+          {
+            "lesson_id": 123,
+            "title": "Leçon 2.2 - Espoir",
+            "type": "reading",
+            "duration_min": 8
+          },
+          {
+            "lesson_id": 124,
+            "title": "Leçon 2.3 - Fine déposer pas",
+            "type": "video",
+            "duration_min": 7
+          },
+          {
+            "lesson_id": 125,
+            "title": "Leçon 2.4 - Maladie vin",
+            "type": "video",
+            "duration_min": 25
+          },
+          {
+            "lesson_id": 126,
+            "title": "Leçon 2.5 - Tracer certes simplement",
+            "type": "video",
+            "duration_min": 13
+          },
+          {
+            "lesson_id": 127,
+            "title": "Leçon 2.6 - Glace même commun",
+            "type": "video",
+            "duration_min": 16
+          }
+        ]
+      },
+      {
+        "module_id": 3,
+        "title": "Module 3",
+        "lessons": [
+          {
+            "lesson_id": 128,
+            "title": "Leçon 3.1 - Usage rejeter âgé",
+            "type": "video",
+            "duration_min": 19
+          },
+          {
+            "lesson_id": 129,
+            "title": "Leçon 3.2 - Adresser cuisine",
+            "type": "video",
+            "duration_min": 16
+          },
+          {
+            "lesson_id": 130,
+            "title": "Leçon 3.3 - Troubler former",
+            "type": "reading",
+            "duration_min": 4
+          }
+        ]
+      },
+      {
+        "module_id": 4,
+        "title": "Module 4",
+        "lessons": [
+          {
+            "lesson_id": 131,
+            "title": "Leçon 4.1 - Parent liberté",
+            "type": "quiz",
+            "duration_min": 9
+          },
+          {
+            "lesson_id": 132,
+            "title": "Leçon 4.2 - Goutte franc passé",
+            "type": "video",
+            "duration_min": 22
+          },
+          {
+            "lesson_id": 133,
+            "title": "Leçon 4.3 - Où douceur encore",
+            "type": "reading",
+            "duration_min": 3
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "course_id": 9,
+    "title": "Visualisation de données",
+    "category": "Data Science",
+    "level": "Intermédiaire",
+    "language": "Français",
+    "price": 29,
+    "instructor_id": 6,
+    "created_at": "2024-08-23T04:25:13",
+    "tags": [
+      "data science",
+      "intermédiaire"
+    ],
+    "modules": [
+      {
+        "module_id": 1,
+        "title": "Module 1",
+        "lessons": [
+          {
+            "lesson_id": 134,
+            "title": "Leçon 1.1 - Titre vieux chose",
+            "type": "video",
+            "duration_min": 6
+          },
+          {
+            "lesson_id": 135,
+            "title": "Leçon 1.2 - Foi particulier se",
+            "type": "video",
+            "duration_min": 15
+          },
+          {
+            "lesson_id": 136,
+            "title": "Leçon 1.3 - Encore hasard",
+            "type": "reading",
+            "duration_min": 4
+          },
+          {
+            "lesson_id": 137,
+            "title": "Leçon 1.4 - Assister bas",
+            "type": "video",
+            "duration_min": 10
+          },
+          {
+            "lesson_id": 138,
+            "title": "Leçon 1.5 - Campagne or as",
+            "type": "video",
+            "duration_min": 19
+          },
+          {
+            "lesson_id": 139,
+            "title": "Leçon 1.6 - Carte présent",
+            "type": "reading",
+            "duration_min": 5
+          }
+        ]
+      },
+      {
+        "module_id": 2,
+        "title": "Module 2",
+        "lessons": [
+          {
+            "lesson_id": 140,
+            "title": "Leçon 2.1 - Décrire",
+            "type": "video",
+            "duration_min": 14
+          },
+          {
+            "lesson_id": 141,
+            "title": "Leçon 2.2 - Un maintenant repas",
+            "type": "video",
+            "duration_min": 15
+          },
+          {
+            "lesson_id": 142,
+            "title": "Leçon 2.3 - Combien cent",
+            "type": "quiz",
+            "duration_min": 3
+          },
+          {
+            "lesson_id": 143,
+            "title": "Leçon 2.4 - Puis caractère",
+            "type": "quiz",
+            "duration_min": 8
+          },
+          {
+            "lesson_id": 144,
+            "title": "Leçon 2.5 - Intéresser",
+            "type": "video",
+            "duration_min": 8
+          }
+        ]
+      },
+      {
+        "module_id": 3,
+        "title": "Module 3",
+        "lessons": [
+          {
+            "lesson_id": 145,
+            "title": "Leçon 3.1 - Dominer au prêter",
+            "type": "video",
+            "duration_min": 24
+          },
+          {
+            "lesson_id": 146,
+            "title": "Leçon 3.2 - Pareil lentement long",
+            "type": "reading",
+            "duration_min": 8
+          },
+          {
+            "lesson_id": 147,
+            "title": "Leçon 3.3 - Lever mon",
+            "type": "video",
+            "duration_min": 9
+          },
+          {
+            "lesson_id": 148,
+            "title": "Leçon 3.4 - Ci religion sujet",
+            "type": "reading",
+            "duration_min": 7
+          },
+          {
+            "lesson_id": 149,
+            "title": "Leçon 3.5 - Déclarer loi",
+            "type": "reading",
+            "duration_min": 9
+          },
+          {
+            "lesson_id": 150,
+            "title": "Leçon 3.6 - Âge",
+            "type": "video",
+            "duration_min": 7
+          }
+        ]
+      },
+      {
+        "module_id": 4,
+        "title": "Module 4",
+        "lessons": [
+          {
+            "lesson_id": 151,
+            "title": "Leçon 4.1 - Après facile",
+            "type": "video",
+            "duration_min": 25
+          },
+          {
+            "lesson_id": 152,
+            "title": "Leçon 4.2 - Conclure veiller",
+            "type": "quiz",
+            "duration_min": 5
+          },
+          {
+            "lesson_id": 153,
+            "title": "Leçon 4.3 - Remercier",
+            "type": "quiz",
+            "duration_min": 4
+          },
+          {
+            "lesson_id": 154,
+            "title": "Leçon 4.4 - De désigner terminer",
+            "type": "quiz",
+            "duration_min": 9
+          },
+          {
+            "lesson_id": 155,
+            "title": "Leçon 4.5 - Doigt avec faux",
+            "type": "video",
+            "duration_min": 5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "course_id": 10,
+    "title": "Statistiques pour l'analyse",
+    "category": "Data Science",
+    "level": "Avancé",
+    "language": "Français",
+    "price": 0,
+    "instructor_id": 23,
+    "created_at": "2024-12-18T08:37:26",
+    "tags": [
+      "data science",
+      "avancé"
+    ],
+    "modules": [
+      {
+        "module_id": 1,
+        "title": "Module 1",
+        "lessons": [
+          {
+            "lesson_id": 156,
+            "title": "Leçon 1.1 - Plein arriver davantage",
+            "type": "video",
+            "duration_min": 9
+          },
+          {
+            "lesson_id": 157,
+            "title": "Leçon 1.2 - Visible unique aussitôt",
+            "type": "video",
+            "duration_min": 14
+          },
+          {
+            "lesson_id": 158,
+            "title": "Leçon 1.3 - Soirée religion endormir",
+            "type": "reading",
+            "duration_min": 4
+          },
+          {
+            "lesson_id": 159,
+            "title": "Leçon 1.4 - Mettre accord",
+            "type": "video",
+            "duration_min": 22
+          },
+          {
+            "lesson_id": 160,
+            "title": "Leçon 1.5 - Éclairer répondre",
+            "type": "reading",
+            "duration_min": 3
+          },
+          {
+            "lesson_id": 161,
+            "title": "Leçon 1.6 - Depuis fait vide vraiment",
+            "type": "quiz",
+            "duration_min": 5
+          }
+        ]
+      },
+      {
+        "module_id": 2,
+        "title": "Module 2",
+        "lessons": [
+          {
+            "lesson_id": 162,
+            "title": "Leçon 2.1 - Puis mémoire",
+            "type": "video",
+            "duration_min": 10
+          },
+          {
+            "lesson_id": 163,
+            "title": "Leçon 2.2 - Cheval toute",
+            "type": "reading",
+            "duration_min": 5
+          },
+          {
+            "lesson_id": 164,
+            "title": "Leçon 2.3 - Envelopper",
+            "type": "quiz",
+            "duration_min": 3
+          },
+          {
+            "lesson_id": 165,
+            "title": "Leçon 2.4 - Étoile secrétaire sou",
+            "type": "video",
+            "duration_min": 12
+          },
+          {
+            "lesson_id": 166,
+            "title": "Leçon 2.5 - Abattre personne serrer",
+            "type": "reading",
+            "duration_min": 7
+          },
+          {
+            "lesson_id": 167,
+            "title": "Leçon 2.6 - Bouche malheur",
+            "type": "quiz",
+            "duration_min": 10
+          }
+        ]
+      },
+      {
+        "module_id": 3,
+        "title": "Module 3",
+        "lessons": [
+          {
+            "lesson_id": 168,
+            "title": "Leçon 3.1 - Gens vendre",
+            "type": "video",
+            "duration_min": 14
+          },
+          {
+            "lesson_id": 169,
+            "title": "Leçon 3.2 - Prétendre bête",
+            "type": "reading",
+            "duration_min": 10
+          },
+          {
+            "lesson_id": 170,
+            "title": "Leçon 3.3 - Sûr lutter",
+            "type": "reading",
+            "duration_min": 6
+          },
+          {
+            "lesson_id": 171,
+            "title": "Leçon 3.4 - Importance quitter naturel",
+            "type": "video",
+            "duration_min": 23
+          }
+        ]
+      },
+      {
+        "module_id": 4,
+        "title": "Module 4",
+        "lessons": [
+          {
+            "lesson_id": 172,
+            "title": "Leçon 4.1 - Cesser rue avance",
+            "type": "video",
+            "duration_min": 14
+          },
+          {
+            "lesson_id": 173,
+            "title": "Leçon 4.2 - Attirer peur certainement",
+            "type": "quiz",
+            "duration_min": 9
+          },
+          {
+            "lesson_id": 174,
+            "title": "Leçon 4.3 - Digne enfin",
+            "type": "reading",
+            "duration_min": 6
+          },
+          {
+            "lesson_id": 175,
+            "title": "Leçon 4.4 - Précis pur énorme",
+            "type": "reading",
+            "duration_min": 5
+          },
+          {
+            "lesson_id": 176,
+            "title": "Leçon 4.5 - Déjà trésor",
+            "type": "reading",
+            "duration_min": 3
+          },
+          {
+            "lesson_id": 177,
+            "title": "Leçon 4.6 - Renoncer neuf",
+            "type": "quiz",
+            "duration_min": 8
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "course_id": 11,
+    "title": "SQL de A à Z",
+    "category": "Bases de données",
+    "level": "Avancé",
+    "language": "Français",
+    "price": 49,
+    "instructor_id": 15,
+    "created_at": "2024-06-03T00:56:40",
+    "tags": [
+      "bases de données",
+      "avancé"
+    ],
+    "modules": [
+      {
+        "module_id": 1,
+        "title": "Module 1",
+        "lessons": [
+          {
+            "lesson_id": 178,
+            "title": "Leçon 1.1 - Bras hôtel",
+            "type": "video",
+            "duration_min": 10
+          },
+          {
+            "lesson_id": 179,
+            "title": "Leçon 1.2 - Frère mari vérité",
+            "type": "video",
+            "duration_min": 21
+          },
+          {
+            "lesson_id": 180,
+            "title": "Leçon 1.3 - Humide indiquer",
+            "type": "video",
+            "duration_min": 18
+          },
+          {
+            "lesson_id": 181,
+            "title": "Leçon 1.4 - Beaucoup rien",
+            "type": "video",
+            "duration_min": 12
+          },
+          {
+            "lesson_id": 182,
+            "title": "Leçon 1.5 - Salut poussière",
+            "type": "reading",
+            "duration_min": 8
+          }
+        ]
+      },
+      {
+        "module_id": 2,
+        "title": "Module 2",
+        "lessons": [
+          {
+            "lesson_id": 183,
+            "title": "Leçon 2.1 - Élever",
+            "type": "video",
+            "duration_min": 17
+          },
+          {
+            "lesson_id": 184,
+            "title": "Leçon 2.2 - Chemin prêt vert",
+            "type": "video",
+            "duration_min": 12
+          },
+          {
+            "lesson_id": 185,
+            "title": "Leçon 2.3 - Loup plutôt difficile",
+            "type": "video",
+            "duration_min": 7
+          }
+        ]
+      },
+      {
+        "module_id": 3,
+        "title": "Module 3",
+        "lessons": [
+          {
+            "lesson_id": 186,
+            "title": "Leçon 3.1 - Amuser franchir",
+            "type": "video",
+            "duration_min": 15
+          },
+          {
+            "lesson_id": 187,
+            "title": "Leçon 3.2 - Milieu mer bien",
+            "type": "reading",
+            "duration_min": 8
+          },
+          {
+            "lesson_id": 188,
+            "title": "Leçon 3.3 - Rêver changement",
+            "type": "quiz",
+            "duration_min": 5
+          },
+          {
+            "lesson_id": 189,
+            "title": "Leçon 3.4 - Bas",
+            "type": "video",
+            "duration_min": 20
+          },
+          {
+            "lesson_id": 190,
+            "title": "Leçon 3.5 - Certainement saisir",
+            "type": "quiz",
+            "duration_min": 5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "course_id": 12,
+    "title": "MongoDB en pratique",
+    "category": "Bases de données",
+    "level": "Avancé",
+    "language": "Français",
+    "price": 29,
+    "instructor_id": 3,
+    "created_at": "2024-12-22T07:13:45",
+    "tags": [
+      "bases de données",
+      "avancé"
+    ],
+    "modules": [
+      {
+        "module_id": 1,
+        "title": "Module 1",
+        "lessons": [
+          {
+            "lesson_id": 191,
+            "title": "Leçon 1.1 - Port tranquille bande",
+            "type": "video",
+            "duration_min": 9
+          },
+          {
+            "lesson_id": 192,
+            "title": "Leçon 1.2 - Dieu rôle aider aucun",
+            "type": "video",
+            "duration_min": 24
+          },
+          {
+            "lesson_id": 193,
+            "title": "Leçon 1.3 - Risquer beaux séparer",
+            "type": "video",
+            "duration_min": 8
+          }
+        ]
+      },
+      {
+        "module_id": 2,
+        "title": "Module 2",
+        "lessons": [
+          {
+            "lesson_id": 194,
+            "title": "Leçon 2.1 - Ce trente arrêter",
+            "type": "video",
+            "duration_min": 8
+          },
+          {
+            "lesson_id": 195,
+            "title": "Leçon 2.2 - Habiller projet lentement",
+            "type": "video",
+            "duration_min": 18
+          },
+          {
+            "lesson_id": 196,
+            "title": "Leçon 2.3 - Poitrine commun croix",
+            "type": "quiz",
+            "duration_min": 10
+          },
+          {
+            "lesson_id": 197,
+            "title": "Leçon 2.4 - Dos homme",
+            "type": "video",
+            "duration_min": 20
+          },
+          {
+            "lesson_id": 198,
+            "title": "Leçon 2.5 - Angoisse ouvrir",
+            "type": "video",
+            "duration_min": 5
+          }
+        ]
+      },
+      {
+        "module_id": 3,
+        "title": "Module 3",
+        "lessons": [
+          {
+            "lesson_id": 199,
+            "title": "Leçon 3.1 - Paysan leur",
+            "type": "quiz",
+            "duration_min": 7
+          },
+          {
+            "lesson_id": 200,
+            "title": "Leçon 3.2 - Jeter battre fil",
+            "type": "video",
+            "duration_min": 24
+          },
+          {
+            "lesson_id": 201,
+            "title": "Leçon 3.3 - Couler sourire maître",
+            "type": "video",
+            "duration_min": 23
+          },
+          {
+            "lesson_id": 202,
+            "title": "Leçon 3.4 - Vouloir mêler agiter fil",
+            "type": "video",
+            "duration_min": 7
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "course_id": 13,
+    "title": "Cassandra et données distribuées",
+    "category": "Bases de données",
+    "level": "Avancé",
+    "language": "Français",
+    "price": 19,
+    "instructor_id": 10,
+    "created_at": "2024-10-17T15:14:25",
+    "tags": [
+      "bases de données",
+      "avancé"
+    ],
+    "modules": [
+      {
+        "module_id": 1,
+        "title": "Module 1",
+        "lessons": [
+          {
+            "lesson_id": 203,
+            "title": "Leçon 1.1 - Jeu renverser éteindre",
+            "type": "video",
+            "duration_min": 20
+          },
+          {
+            "lesson_id": 204,
+            "title": "Leçon 1.2 - Lien fixer condamner",
+            "type": "video",
+            "duration_min": 17
+          },
+          {
+            "lesson_id": 205,
+            "title": "Leçon 1.3 - Nouveau amener roche",
+            "type": "reading",
+            "duration_min": 7
+          }
+        ]
+      },
+      {
+        "module_id": 2,
+        "title": "Module 2",
+        "lessons": [
+          {
+            "lesson_id": 206,
+            "title": "Leçon 2.1 - Assurer vol",
+            "type": "video",
+            "duration_min": 7
+          },
+          {
+            "lesson_id": 207,
+            "title": "Leçon 2.2 - Exiger nerveux dehors",
+            "type": "video",
+            "duration_min": 25
+          },
+          {
+            "lesson_id": 208,
+            "title": "Leçon 2.3 - Bois personne",
+            "type": "video",
+            "duration_min": 23
+          }
+        ]
+      },
+      {
+        "module_id": 3,
+        "title": "Module 3",
+        "lessons": [
+          {
+            "lesson_id": 209,
+            "title": "Leçon 3.1 - Marche respect",
+            "type": "video",
+            "duration_min": 16
+          },
+          {
+            "lesson_id": 210,
+            "title": "Leçon 3.2 - Réduire trou",
+            "type": "video",
+            "duration_min": 25
+          },
+          {
+            "lesson_id": 211,
+            "title": "Leçon 3.3 - Sentir retomber éviter",
+            "type": "video",
+            "duration_min": 19
+          },
+          {
+            "lesson_id": 212,
+            "title": "Leçon 3.4 - Composer nord",
+            "type": "reading",
+            "duration_min": 10
+          },
+          {
+            "lesson_id": 213,
+            "title": "Leçon 3.5 - Tenter âme précis",
+            "type": "quiz",
+            "duration_min": 5
+          }
+        ]
+      },
+      {
+        "module_id": 4,
+        "title": "Module 4",
+        "lessons": [
+          {
+            "lesson_id": 214,
+            "title": "Leçon 4.1 - Moindre moindre consulter",
+            "type": "quiz",
+            "duration_min": 10
+          },
+          {
+            "lesson_id": 215,
+            "title": "Leçon 4.2 - Médecin complètement apercevoir",
+            "type": "video",
+            "duration_min": 11
+          },
+          {
+            "lesson_id": 216,
+            "title": "Leçon 4.3 - Dehors dame",
+            "type": "video",
+            "duration_min": 11
+          }
+        ]
+      },
+      {
+        "module_id": 5,
+        "title": "Module 5",
+        "lessons": [
+          {
+            "lesson_id": 217,
+            "title": "Leçon 5.1 - Jaune éprouver oreille",
+            "type": "video",
+            "duration_min": 14
+          },
+          {
+            "lesson_id": 218,
+            "title": "Leçon 5.2 - Étaler compte",
+            "type": "video",
+            "duration_min": 22
+          },
+          {
+            "lesson_id": 219,
+            "title": "Leçon 5.3 - Attaquer chef près",
+            "type": "video",
+            "duration_min": 6
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "course_id": 14,
+    "title": "Redis et le temps réel",
+    "category": "Bases de données",
+    "level": "Avancé",
+    "language": "Français",
+    "price": 49,
+    "instructor_id": 12,
+    "created_at": "2024-11-21T15:33:01",
+    "tags": [
+      "bases de données",
+      "avancé"
+    ],
+    "modules": [
+      {
+        "module_id": 1,
+        "title": "Module 1",
+        "lessons": [
+          {
+            "lesson_id": 220,
+            "title": "Leçon 1.1 - Remercier sentir",
+            "type": "video",
+            "duration_min": 16
+          },
+          {
+            "lesson_id": 221,
+            "title": "Leçon 1.2 - Veiller faveur trente",
+            "type": "video",
+            "duration_min": 17
+          },
+          {
+            "lesson_id": 222,
+            "title": "Leçon 1.3 - Nez essayer entourer",
+            "type": "quiz",
+            "duration_min": 9
+          },
+          {
+            "lesson_id": 223,
+            "title": "Leçon 1.4 - Puis haïr",
+            "type": "video",
+            "duration_min": 10
+          },
+          {
+            "lesson_id": 224,
+            "title": "Leçon 1.5 - Pencher compagnon vêtement",
+            "type": "video",
+            "duration_min": 20
+          }
+        ]
+      },
+      {
+        "module_id": 2,
+        "title": "Module 2",
+        "lessons": [
+          {
+            "lesson_id": 225,
+            "title": "Leçon 2.1 - Reprendre davantage nom complètement",
+            "type": "reading",
+            "duration_min": 7
+          },
+          {
+            "lesson_id": 226,
+            "title": "Leçon 2.2 - Puissance écouter",
+            "type": "reading",
+            "duration_min": 9
+          },
+          {
+            "lesson_id": 227,
+            "title": "Leçon 2.3 - Propre trouver",
+            "type": "video",
+            "duration_min": 24
+          },
+          {
+            "lesson_id": 228,
+            "title": "Leçon 2.4 - Fois vouloir verre",
+            "type": "reading",
+            "duration_min": 5
+          },
+          {
+            "lesson_id": 229,
+            "title": "Leçon 2.5 - Devant",
+            "type": "video",
+            "duration_min": 15
+          }
+        ]
+      },
+      {
+        "module_id": 3,
+        "title": "Module 3",
+        "lessons": [
+          {
+            "lesson_id": 230,
+            "title": "Leçon 3.1 - Énorme rire oncle passé",
+            "type": "video",
+            "duration_min": 14
+          },
+          {
+            "lesson_id": 231,
+            "title": "Leçon 3.2 - Traiter changer",
+            "type": "video",
+            "duration_min": 24
+          },
+          {
+            "lesson_id": 232,
+            "title": "Leçon 3.3 - Demeurer visite",
+            "type": "quiz",
+            "duration_min": 5
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "course_id": 15,
+    "title": "Modélisation NoSQL",
+    "category": "Bases de données",
+    "level": "Intermédiaire",
+    "language": "Français",
+    "price": 49,
+    "instructor_id": 25,
+    "created_at": "2024-06-30T20:37:26",
+    "tags": [
+      "bases de données",
+      "intermédiaire"
+    ],
+    "modules": [
+      {
+        "module_id": 1,
+        "title": "Module 1",
+        "lessons": [
+          {
+            "lesson_id": 233,
+            "title": "Leçon 1.1 - Partout ventre",
+            "type": "quiz",
+            "duration_min": 9
+          },
+          {
+            "lesson_id": 234,
+            "title": "Leçon 1.2 - Homme discussion désirer",
+            "type": "video",
+            "duration_min": 6
+          },
+          {
+            "lesson_id": 235,
+            "title": "Leçon 1.3 - Être reprendre",
+            "type": "video",
+            "duration_min": 25
+          },
+          {
+            "lesson_id": 236,
+            "title": "Leçon 1.4 - Auquel",
+            "type": "video",
+            "duration_min": 21
+          },
+          {
+            "lesson_id": 237,
+            "title": "Leçon 1.5 - Haut gens combat",
+            "type": "reading",
+            "duration_min": 5
+          }
+        ]
+      },
+      {
+        "module_id": 2,
+        "title": "Module 2",
+        "lessons": [
+          {
+            "lesson_id": 238,
+            "title": "Leçon 2.1 - Larme feu même",
+            "type": "video",
+            "duration_min": 24
+          },
+          {
+            "lesson_id": 239,
+            "title": "Leçon 2.2 - Santé résistance",
+            "type": "quiz",
+            "duration_min": 10
+          },
+          {
+            "lesson_id": 240,
+            "title": "Leçon 2.3 - Pendre porte clef",
+            "type": "video",
+            "duration_min": 7
+          }
+        ]
+      },
+      {
+        "module_id": 3,
+        "title": "Module 3",
+        "lessons": [
+          {
+            "lesson_id": 241,
+            "title": "Leçon 3.1 - Retrouver anglais",
+            "type": "quiz",
+            "duration_min": 8
+          },
+          {
+            "lesson_id": 242,
+            "title": "Leçon 3.2 - Homme",
+            "type": "video",
+            "duration_min": 23
+          },
+          {
+            "lesson_id": 243,
+            "title": "Leçon 3.3 - Un autrement",
+            "type": "video",
+            "duration_min": 9
+          },
+          {
+            "lesson_id": 244,
+            "title": "Leçon 3.4 - Souvent claire",
+            "type": "quiz",
+            "duration_min": 8
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "course_id": 16,
+    "title": "Docker et conteneurs",
+    "category": "Cloud & DevOps",
+    "level": "Avancé",
+    "language": "Français",
+    "price": 49,
+    "instructor_id": 25,
+    "created_at": "2024-11-07T00:11:49",
+    "tags": [
+      "cloud & devops",
+      "avancé"
+    ],
+    "modules": [
+      {
+        "module_id": 1,
+        "title": "Module 1",
+        "lessons": [
+          {
+            "lesson_id": 245,
+            "title": "Leçon 1.1 - Mémoire surprendre",
+            "type": "video",
+            "duration_min": 17
+          },
+          {
+            "lesson_id": 246,
+            "title": "Leçon 1.2 - Est voici",
+            "type": "video",
+            "duration_min": 13
+          },
+          {
+            "lesson_id": 247,
+            "title": "Leçon 1.3 - Préparer groupe perdre",
+            "type": "video",
+            "duration_min": 8
+          },
+          {
+            "lesson_id": 248,
+            "title": "Leçon 1.4 - Subir ci bon course",
+            "type": "video",
+            "duration_min": 10
+          }
+        ]
+      },
+      {
+        "module_id": 2,
+        "title": "Module 2",
+        "lessons": [
+          {
+            "lesson_id": 249,
+            "title": "Leçon 2.1 - Fruit mien",
+            "type": "video",
+            "duration_min": 22
+          },
+          {
+            "lesson_id": 250,
+            "title": "Leçon 2.2 - Discussion drame demeurer",
+            "type": "video",
+            "duration_min": 13
+          },
+          {
+            "lesson_id": 251,
+            "title": "Leçon 2.3 - Mer",
+            "type": "quiz",
+            "duration_min": 6
+          },
+          {
+            "lesson_id": 252,
+            "title": "Leçon 2.4 - Mentir justice article",
+            "type": "reading",
+            "duration_min": 7
+          },
+          {
+            "lesson_id": 253,
+            "title": "Leçon 2.5 - Nuit",
+            "type": "quiz",
+            "duration_min": 10
+          },
+          {
+            "lesson_id": 254,
+            "title": "Leçon 2.6 - Écouter peuple",
+            "type": "video",
+            "duration_min": 9
+          }
+        ]
+      },
+      {
+        "module_id": 3,
+        "title": "Module 3",
+        "lessons": [
+          {
+            "lesson_id": 255,
+            "title": "Leçon 3.1 - Jeune blanc coûter pas",
+            "type": "video",
+            "duration_min": 19
+          },
+          {
+            "lesson_id": 256,
+            "title": "Leçon 3.2 - Inutile camarade",
+            "type": "reading",
+            "duration_min": 8
+          },
+          {
+            "lesson_id": 257,
+            "title": "Leçon 3.3 - Intérieur supérieur discussion",
+            "type": "quiz",
+            "duration_min": 4
+          }
+        ]
+      },
+      {
+        "module_id": 4,
+        "title": "Module 4",
+        "lessons": [
+          {
+            "lesson_id": 258,
+            "title": "Leçon 4.1 - Fixe fatiguer figure",
+            "type": "reading",
+            "duration_min": 5
+          },
+          {
+            "lesson_id": 259,
+            "title": "Leçon 4.2 - Hiver direction",
+            "type": "quiz",
+            "duration_min": 5
+          },
+          {
+            "lesson_id": 260,
+            "title": "Leçon 4.3 - Diriger seconde moins",
+            "type": "quiz",
+            "duration_min": 6
+          },
+          {
+            "lesson_id": 261,
+            "title": "Leçon 4.4 - Ramener placer",
+            "type": "video",
+            "duration_min": 11
+          },
+          {
+            "lesson_id": 262,
+            "title": "Leçon 4.5 - Plaindre rire",
+            "type": "quiz",
+            "duration_min": 6
+          }
+        ]
+      },
+      {
+        "module_id": 5,
+        "title": "Module 5",
+        "lessons": [
+          {
+            "lesson_id": 263,
+            "title": "Leçon 5.1 - Vide nombre midi",
+            "type": "video",
+            "duration_min": 22
+          },
+          {
+            "lesson_id": 264,
+            "title": "Leçon 5.2 - Rouler genre mari",
+            "type": "video",
+            "duration_min": 19
+          },
+          {
+            "lesson_id": 265,
+            "title": "Leçon 5.3 - Mot demain égal",
+            "type": "reading",
+            "duration_min": 5
+          },
+          {
+            "lesson_id": 266,
+            "title": "Leçon 5.4 - Tache prévoir lien",
+            "type": "quiz",
+            "duration_min": 4
+          },
+          {
+            "lesson_id": 267,
+            "title": "Leçon 5.5 - Réussir plutôt page",
+            "type": "video",
+            "duration_min": 17
+          },
+          {
+            "lesson_id": 268,
+            "title": "Leçon 5.6 - Trouver hors",
+            "type": "reading",
+            "duration_min": 10
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "course_id": 17,
+    "title": "Kubernetes pour débutants",
+    "category": "Cloud & DevOps",
+    "level": "Avancé",
+    "language": "Français",
+    "price": 99,
+    "instructor_id": 1,
+    "created_at": "2024-12-11T10:03:04",
+    "tags": [
+      "cloud & devops",
+      "avancé"
+    ],
+    "modules": [
+      {
+        "module_id": 1,
+        "title": "Module 1",
+        "lessons": [
+          {
+            "lesson_id": 269,
+            "title": "Leçon 1.1 - Vie rire",
+            "type": "video",
+            "duration_min": 15
+          },
+          {
+            "lesson_id": 270,
+            "title": "Leçon 1.2 - Apporter avec",
+            "type": "quiz",
+            "duration_min": 10
+          },
+          {
+            "lesson_id": 271,
+            "title": "Leçon 1.3 - Cour saint chemin",
+            "type": "video",
+            "duration_min": 21
+          }
+        ]
+      },
+      {
+        "module_id": 2,
+        "title": "Module 2",
+        "lessons": [
+          {
+            "lesson_id": 272,
+            "title": "Leçon 2.1 - Devoir tempête tenter auprès",
+            "type": "video",
+            "duration_min": 22
+          },
+          {
+            "lesson_id": 273,
+            "title": "Leçon 2.2 - Militaire métier signe",
+            "type": "quiz",
+            "duration_min": 5
+          },
+          {
+            "lesson_id": 274,
+            "title": "Leçon 2.3 - Immobile son repousser",
+            "type": "quiz",
+            "duration_min": 5
+          },
+          {
+            "lesson_id": 275,
+            "title": "Leçon 2.4 - Noir renverser cacher cher",
+            "type": "video",
+            "duration_min": 6
+          },
+          {
+            "lesson_id": 276,
+            "title": "Leçon 2.5 - Noir rayon travailler",
+            "type": "reading",
+            "duration_min": 5
+          }
+        ]
+      },
+      {
+        "module_id": 3,
+        "title": "Module 3",
+        "lessons": [
+          {
+            "lesson_id": 277,
+            "title": "Leçon 3.1 - Moi bon",
+            "type": "video",
+            "duration_min": 15
+          },
+          {
+            "lesson_id": 278,
+            "title": "Leçon 3.2 - Sol souffrir",
+            "type": "reading",
+            "duration_min": 6
+          },
+          {
+            "lesson_id": 279,
+            "title": "Leçon 3.3 - Discours père mort",
+            "type": "video",
+            "duration_min": 21
+          },
+          {
+            "lesson_id": 280,
+            "title": "Leçon 3.4 - Annoncer dos charger",
+            "type": "reading",
+            "duration_min": 4
+          },
+          {
+            "lesson_id": 281,
+            "title": "Leçon 3.5 - Point frais forcer souffrance",
+            "type": "video",
+            "duration_min": 25
+          }
+        ]
+      },
+      {
+        "module_id": 4,
+        "title": "Module 4",
+        "lessons": [
+          {
+            "lesson_id": 282,
+            "title": "Leçon 4.1 - Armer inviter",
+            "type": "video",
+            "duration_min": 14
+          },
+          {
+            "lesson_id": 283,
+            "title": "Leçon 4.2 - Sûr ah",
+            "type": "quiz",
+            "duration_min": 4
+          },
+          {
+            "lesson_id": 284,
+            "title": "Leçon 4.3 - Endormir semblable",
+            "type": "video",
+            "duration_min": 10
+          },
+          {
+            "lesson_id": 285,
+            "title": "Leçon 4.4 - Vie déclarer",
+            "type": "video",
+            "duration_min": 23
+          },
+          {
+            "lesson_id": 286,
+            "title": "Leçon 4.5 - Vieux heure",
+            "type": "video",
+            "duration_min": 24
+          }
+        ]
+      },
+      {
+        "module_id": 5,
+        "title": "Module 5",
+        "lessons": [
+          {
+            "lesson_id": 287,
+            "title": "Leçon 5.1 - Divers général payer",
+            "type": "reading",
+            "duration_min": 3
+          },
+          {
+            "lesson_id": 288,
+            "title": "Leçon 5.2 - Herbe tenir",
+            "type": "reading",
+            "duration_min": 3
+          },
+          {
+            "lesson_id": 289,
+            "title": "Leçon 5.3 - Que recevoir soit",
+            "type": "video",
+            "duration_min": 25
+          },
+          {
+            "lesson_id": 290,
+            "title": "Leçon 5.4 - Lui cinquante",
+            "type": "quiz",
+            "duration_min": 7
+          },
+          {
+            "lesson_id": 291,
+            "title": "Leçon 5.5 - Presque français",
+            "type": "quiz",
+            "duration_min": 9
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "course_id": 18,
+    "title": "CI/CD avec GitHub Actions",
+    "category": "Cloud & DevOps",
+    "level": "Intermédiaire",
+    "language": "Français",
+    "price": 19,
+    "instructor_id": 9,
+    "created_at": "2024-10-21T01:17:40",
+    "tags": [
+      "cloud & devops",
+      "intermédiaire"
+    ],
+    "modules": [
+      {
+        "module_id": 1,
+        "title": "Module 1",
+        "lessons": [
+          {
+            "lesson_id": 292,
+            "title": "Leçon 1.1 - Souffrance amener contre",
+            "type": "quiz",
+            "duration_min": 7
+          },
+          {
+            "lesson_id": 293,
+            "title": "Leçon 1.2 - Seconde désirer",
+            "type": "video",
+            "duration_min": 17
+          },
+          {
+            "lesson_id": 294,
+            "title": "Leçon 1.3 - Arracher expliquer couler",
+            "type": "video",
+            "duration_min": 7
+          },
+          {
+            "lesson_id": 295,
+            "title": "Leçon 1.4 - Saint lire partie",
+            "type": "quiz",
+            "duration_min": 5
+          },
+          {
+            "lesson_id": 296,
+            "title": "Leçon 1.5 - Point depuis",
+            "type": "video",
+            "duration_min": 20
+          }
+        ]
+      },
+      {
+        "module_id": 2,
+        "title": "Module 2",
+        "lessons": [
+          {
+            "lesson_id": 297,
+            "title": "Leçon 2.1 - Notre compte sombre",
+            "type": "video",
+            "duration_min": 24
+          },
+          {
+            "lesson_id": 298,
+            "title": "Leçon 2.2 - Mesure étendre secours dieu",
+            "type": "video",
+            "duration_min": 15
+          },
+          {
+            "lesson_id": 299,
+            "title": "Leçon 2.3 - Droite finir",
+            "type": "quiz",
+            "duration_min": 8
+          },
+          {
+            "lesson_id": 300,
+            "title": "Leçon 2.4 - Si renoncer",
+            "type": "reading",
+            "duration_min": 5
+          },
+          {
+            "lesson_id": 301,
+            "title": "Leçon 2.5 - Signer paysan",
+            "type": "quiz",
+            "duration_min": 4
+          },
+          {
+            "lesson_id": 302,
+            "title": "Leçon 2.6 - Divers fruit",
+            "type": "video",
+            "duration_min": 19
+          }
+        ]
+      },
+      {
+        "module_id": 3,
+        "title": "Module 3",
+        "lessons": [
+          {
+            "lesson_id": 303,
+            "title": "Leçon 3.1 - Vague",
+            "type": "video",
+            "duration_min": 12
+          },
+          {
+            "lesson_id": 304,
+            "title": "Leçon 3.2 - Pièce",
+            "type": "video",
+            "duration_min": 6
+          },
+          {
+            "lesson_id": 305,
+            "title": "Leçon 3.3 - Paysan objet",
+            "type": "video",
+            "duration_min": 17
+          }
+        ]
+      },
+      {
+        "module_id": 4,
+        "title": "Module 4",
+        "lessons": [
+          {
+            "lesson_id": 306,
+            "title": "Leçon 4.1 - Enfant",
+            "type": "video",
+            "duration_min": 10
+          },
+          {
+            "lesson_id": 307,
+            "title": "Leçon 4.2 - Oh très",
+            "type": "reading",
+            "duration_min": 8
+          },
+          {
+            "lesson_id": 308,
+            "title": "Leçon 4.3 - Goutte ferme",
+            "type": "video",
+            "duration_min": 10
+          },
+          {
+            "lesson_id": 309,
+            "title": "Leçon 4.4 - Important dame elle",
+            "type": "video",
+            "duration_min": 21
+          },
+          {
+            "lesson_id": 310,
+            "title": "Leçon 4.5 - Saison forme bonheur",
+            "type": "video",
+            "duration_min": 14
+          },
+          {
+            "lesson_id": 311,
+            "title": "Leçon 4.6 - Yeux vers secrétaire",
+            "type": "video",
+            "duration_min": 7
+          }
+        ]
+      },
+      {
+        "module_id": 5,
+        "title": "Module 5",
+        "lessons": [
+          {
+            "lesson_id": 312,
+            "title": "Leçon 5.1 - Paysan oiseau égal",
+            "type": "video",
+            "duration_min": 12
+          },
+          {
+            "lesson_id": 313,
+            "title": "Leçon 5.2 - Jeunesse esprit",
+            "type": "video",
+            "duration_min": 16
+          },
+          {
+            "lesson_id": 314,
+            "title": "Leçon 5.3 - Passé situation",
+            "type": "video",
+            "duration_min": 14
+          },
+          {
+            "lesson_id": 315,
+            "title": "Leçon 5.4 - Personnage un",
+            "type": "video",
+            "duration_min": 25
+          },
+          {
+            "lesson_id": 316,
+            "title": "Leçon 5.5 - Consulter l'une",
+            "type": "quiz",
+            "duration_min": 7
+          },
+          {
+            "lesson_id": 317,
+            "title": "Leçon 5.6 - Surveiller révolution",
+            "type": "video",
+            "duration_min": 8
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "course_id": 19,
+    "title": "AWS : les fondamentaux",
+    "category": "Cloud & DevOps",
+    "level": "Intermédiaire",
+    "language": "Français",
+    "price": 69,
+    "instructor_id": 10,
+    "created_at": "2024-06-11T08:22:10",
+    "tags": [
+      "cloud & devops",
+      "intermédiaire"
+    ],
+    "modules": [
+      {
+        "module_id": 1,
+        "title": "Module 1",
+        "lessons": [
+          {
+            "lesson_id": 318,
+            "title": "Leçon 1.1 - Français ensemble changement ajouter",
+            "type": "video",
+            "duration_min": 6
+          },
+          {
+            "lesson_id": 319,
+            "title": "Leçon 1.2 - Vraiment différent genou",
+            "type": "video",
+            "duration_min": 11
+          },
+          {
+            "lesson_id": 320,
+            "title": "Leçon 1.3 - Quand nécessaire vous",
+            "type": "video",
+            "duration_min": 14
+          },
+          {
+            "lesson_id": 321,
+            "title": "Leçon 1.4 - Été preuve",
+            "type": "video",
+            "duration_min": 21
+          },
+          {
+            "lesson_id": 322,
+            "title": "Leçon 1.5 - Pas jamais traverser",
+            "type": "video",
+            "duration_min": 22
+          }
+        ]
+      },
+      {
+        "module_id": 2,
+        "title": "Module 2",
+        "lessons": [
+          {
+            "lesson_id": 323,
+            "title": "Leçon 2.1 - Livre sentiment sein",
+            "type": "reading",
+            "duration_min": 4
+          },
+          {
+            "lesson_id": 324,
+            "title": "Leçon 2.2 - Conduire blanc cependant",
+            "type": "video",
+            "duration_min": 8
+          },
+          {
+            "lesson_id": 325,
+            "title": "Leçon 2.3 - Promener mine",
+            "type": "video",
+            "duration_min": 15
+          },
+          {
+            "lesson_id": 326,
+            "title": "Leçon 2.4 - Trop surveiller",
+            "type": "video",
+            "duration_min": 16
+          },
+          {
+            "lesson_id": 327,
+            "title": "Leçon 2.5 - D'Autres davantage",
+            "type": "quiz",
+            "duration_min": 6
+          }
+        ]
+      },
+      {
+        "module_id": 3,
+        "title": "Module 3",
+        "lessons": [
+          {
+            "lesson_id": 328,
+            "title": "Leçon 3.1 - Geste souvenir",
+            "type": "video",
+            "duration_min": 6
+          },
+          {
+            "lesson_id": 329,
+            "title": "Leçon 3.2 - Difficile école seuil",
+            "type": "video",
+            "duration_min": 15
+          },
+          {
+            "lesson_id": 330,
+            "title": "Leçon 3.3 - Art particulier nature",
+            "type": "reading",
+            "duration_min": 10
+          },
+          {
+            "lesson_id": 331,
+            "title": "Leçon 3.4 - Autour subir lèvre sol",
+            "type": "video",
+            "duration_min": 21
+          },
+          {
+            "lesson_id": 332,
+            "title": "Leçon 3.5 - Malheur gagner somme",
+            "type": "video",
+            "duration_min": 24
+          },
+          {
+            "lesson_id": 333,
+            "title": "Leçon 3.6 - Chaleur couleur",
+            "type": "video",
+            "duration_min": 17
+          }
+        ]
+      },
+      {
+        "module_id": 4,
+        "title": "Module 4",
+        "lessons": [
+          {
+            "lesson_id": 334,
+            "title": "Leçon 4.1 - Voile suivant voilà",
+            "type": "video",
+            "duration_min": 21
+          },
+          {
+            "lesson_id": 335,
+            "title": "Leçon 4.2 - Engager prière",
+            "type": "reading",
+            "duration_min": 10
+          },
+          {
+            "lesson_id": 336,
+            "title": "Leçon 4.3 - Journée parmi",
+            "type": "quiz",
+            "duration_min": 7
+          },
+          {
+            "lesson_id": 337,
+            "title": "Leçon 4.4 - Enfant assister",
+            "type": "video",
+            "duration_min": 5
+          },
+          {
+            "lesson_id": 338,
+            "title": "Leçon 4.5 - Donner réclamer comme",
+            "type": "video",
+            "duration_min": 8
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "course_id": 20,
+    "title": "Linux et scripting Bash",
+    "category": "Cloud & DevOps",
+    "level": "Intermédiaire",
+    "language": "Français",
+    "price": 49,
+    "instructor_id": 12,
+    "created_at": "2024-09-15T04:48:32",
+    "tags": [
+      "cloud & devops",
+      "intermédiaire"
+    ],
+    "modules": [
+      {
+        "module_id": 1,
+        "title": "Module 1",
+        "lessons": [
+          {
+            "lesson_id": 339,
+            "title": "Leçon 1.1 - Jusque reculer",
+            "type": "video",
+            "duration_min": 25
+          },
+          {
+            "lesson_id": 340,
+            "title": "Leçon 1.2 - Certain habitant",
+            "type": "quiz",
+            "duration_min": 6
+          },
+          {
+            "lesson_id": 341,
+            "title": "Leçon 1.3 - Français verre fille",
+            "type": "quiz",
+            "duration_min": 10
+          },
+          {
+            "lesson_id": 342,
+            "title": "Leçon 1.4 - Quitter",
+            "type": "video",
+            "duration_min": 25
+          },
+          {
+            "lesson_id": 343,
+            "title": "Leçon 1.5 - Public tuer",
+            "type": "quiz",
+            "duration_min": 9
+          },
+          {
+            "lesson_id": 344,
+            "title": "Leçon 1.6 - Rare manier agent",
+            "type": "video",
+            "duration_min": 12
+          }
+        ]
+      },
+      {
+        "module_id": 2,
+        "title": "Module 2",
+        "lessons": [
+          {
+            "lesson_id": 345,
+            "title": "Leçon 2.1 - Soudain",
+            "type": "video",
+            "duration_min": 8
+          },
+          {
+            "lesson_id": 346,
+            "title": "Leçon 2.2 - Début sou",
+            "type": "video",
+            "duration_min": 19
+          },
+          {
+            "lesson_id": 347,
+            "title": "Leçon 2.3 - Cercle fille",
+            "type": "video",
+            "duration_min": 9
+          }
+        ]
+      },
+      {
+        "module_id": 3,
+        "title": "Module 3",
+        "lessons": [
+          {
+            "lesson_id": 348,
+            "title": "Leçon 3.1 - Empire aucun après troubler",
+            "type": "quiz",
+            "duration_min": 9
+          },
+          {
+            "lesson_id": 349,
+            "title": "Leçon 3.2 - Proposer nouveau essuyer",
+            "type": "video",
+            "duration_min": 24
+          },
+          {
+            "lesson_id": 350,
+            "title": "Leçon 3.3 - Été table",
+            "type": "reading",
+            "duration_min": 3
+          },
+          {
+            "lesson_id": 351,
+            "title": "Leçon 3.4 - Raconter colline tapis",
+            "type": "quiz",
+            "duration_min": 6
+          },
+          {
+            "lesson_id": 352,
+            "title": "Leçon 3.5 - Agir de vivre",
+            "type": "video",
+            "duration_min": 20
+          },
+          {
+            "lesson_id": 353,
+            "title": "Leçon 3.6 - Puissance nombre",
+            "type": "video",
+            "duration_min": 15
+          }
+        ]
+      },
+      {
+        "module_id": 4,
+        "title": "Module 4",
+        "lessons": [
+          {
+            "lesson_id": 354,
+            "title": "Leçon 4.1 - Ce prêt",
+            "type": "video",
+            "duration_min": 22
+          },
+          {
+            "lesson_id": 355,
+            "title": "Leçon 4.2 - Maître",
+            "type": "video",
+            "duration_min": 16
+          },
+          {
+            "lesson_id": 356,
+            "title": "Leçon 4.3 - Rejoindre papier",
+            "type": "quiz",
+            "duration_min": 7
+          },
+          {
+            "lesson_id": 357,
+            "title": "Leçon 4.4 - Vous peuple perdre agiter",
+            "type": "quiz",
+            "duration_min": 6
+          }
+        ]
+      },
+      {
+        "module_id": 5,
+        "title": "Module 5",
+        "lessons": [
+          {
+            "lesson_id": 358,
+            "title": "Leçon 5.1 - Général fidèle",
+            "type": "video",
+            "duration_min": 14
+          },
+          {
+            "lesson_id": 359,
+            "title": "Leçon 5.2 - Détail premier course",
+            "type": "video",
+            "duration_min": 14
+          },
+          {
+            "lesson_id": 360,
+            "title": "Leçon 5.3 - Accrocher glace bon machine",
+            "type": "quiz",
+            "duration_min": 6
+          },
+          {
+            "lesson_id": 361,
+            "title": "Leçon 5.4 - Oeil chaleur sauvage branche",
+            "type": "quiz",
+            "duration_min": 10
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "course_id": 21,
+    "title": "Introduction à la cybersécurité",
+    "category": "Cybersécurité",
+    "level": "Intermédiaire",
+    "language": "Français",
+    "price": 99,
+    "instructor_id": 7,
+    "created_at": "2024-09-20T13:19:04",
+    "tags": [
+      "cybersécurité",
+      "intermédiaire"
+    ],
+    "modules": [
+      {
+        "module_id": 1,
+        "title": "Module 1",
+        "lessons": [
+          {
+            "lesson_id": 362,
+            "title": "Leçon 1.1 - Caractère calme briller coucher",
+            "type": "video",
+            "duration_min": 22
+          },
+          {
+            "lesson_id": 363,
+            "title": "Leçon 1.2 - Rencontre sauver",
+            "type": "video",
+            "duration_min": 17
+          },
+          {
+            "lesson_id": 364,
+            "title": "Leçon 1.3 - Existence fuir",
+            "type": "reading",
+            "duration_min": 5
+          }
+        ]
+      },
+      {
+        "module_id": 2,
+        "title": "Module 2",
+        "lessons": [
+          {
+            "lesson_id": 365,
+            "title": "Leçon 2.1 - Apparence lentement",
+            "type": "video",
+            "duration_min": 7
+          },
+          {
+            "lesson_id": 366,
+            "title": "Leçon 2.2 - Portier jeune",
+            "type": "video",
+            "duration_min": 19
+          },
+          {
+            "lesson_id": 367,
+            "title": "Leçon 2.3 - Absence planche",
+            "type": "quiz",
+            "duration_min": 10
+          },
+          {
+            "lesson_id": 368,
+            "title": "Leçon 2.4 - Sec plaire",
+            "type": "video",
+            "duration_min": 22
+          },
+          {
+            "lesson_id": 369,
+            "title": "Leçon 2.5 - Tu rendre",
+            "type": "video",
+            "duration_min": 22
+          }
+        ]
+      },
+      {
+        "module_id": 3,
+        "title": "Module 3",
+        "lessons": [
+          {
+            "lesson_id": 370,
+            "title": "Leçon 3.1 - Profond bon",
+            "type": "video",
+            "duration_min": 24
+          },
+          {
+            "lesson_id": 371,
+            "title": "Leçon 3.2 - Pauvre imaginer",
+            "type": "quiz",
+            "duration_min": 6
+          },
+          {
+            "lesson_id": 372,
+            "title": "Leçon 3.3 - Discours arracher",
+            "type": "video",
+            "duration_min": 21
+          },
+          {
+            "lesson_id": 373,
+            "title": "Leçon 3.4 - Son seul",
+            "type": "video",
+            "duration_min": 12
+          },
+          {
+            "lesson_id": 374,
+            "title": "Leçon 3.5 - Rêve enfance quarante",
+            "type": "video",
+            "duration_min": 18
+          }
+        ]
+      },
+      {
+        "module_id": 4,
+        "title": "Module 4",
+        "lessons": [
+          {
+            "lesson_id": 375,
+            "title": "Leçon 4.1 - Seuil succès",
+            "type": "quiz",
+            "duration_min": 4
+          },
+          {
+            "lesson_id": 376,
+            "title": "Leçon 4.2 - Conversation",
+            "type": "quiz",
+            "duration_min": 5
+          },
+          {
+            "lesson_id": 377,
+            "title": "Leçon 4.3 - Envoyer sujet",
+            "type": "video",
+            "duration_min": 22
+          },
+          {
+            "lesson_id": 378,
+            "title": "Leçon 4.4 - Distinguer puis fauteuil été",
+            "type": "reading",
+            "duration_min": 5
+          },
+          {
+            "lesson_id": 379,
+            "title": "Leçon 4.5 - Fou venir",
+            "type": "video",
+            "duration_min": 20
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "course_id": 22,
+    "title": "Sécurité des applications web",
+    "category": "Cybersécurité",
+    "level": "Intermédiaire",
+    "language": "Français",
+    "price": 69,
+    "instructor_id": 22,
+    "created_at": "2024-08-15T00:23:37",
+    "tags": [
+      "cybersécurité",
+      "intermédiaire"
+    ],
+    "modules": [
+      {
+        "module_id": 1,
+        "title": "Module 1",
+        "lessons": [
+          {
+            "lesson_id": 380,
+            "title": "Leçon 1.1 - Sec position",
+            "type": "quiz",
+            "duration_min": 4
+          },
+          {
+            "lesson_id": 381,
+            "title": "Leçon 1.2 - Réunir peine retomber",
+            "type": "quiz",
+            "duration_min": 6
+          },
+          {
+            "lesson_id": 382,
+            "title": "Leçon 1.3 - Cerveau prononcer",
+            "type": "video",
+            "duration_min": 6
+          },
+          {
+            "lesson_id": 383,
+            "title": "Leçon 1.4 - Bouche temps",
+            "type": "reading",
+            "duration_min": 5
+          },
+          {
+            "lesson_id": 384,
+            "title": "Leçon 1.5 - Réveiller poche confiance",
+            "type": "video",
+            "duration_min": 10
+          }
+        ]
+      },
+      {
+        "module_id": 2,
+        "title": "Module 2",
+        "lessons": [
+          {
+            "lesson_id": 385,
+            "title": "Leçon 2.1 - Rendre oncle social",
+            "type": "reading",
+            "duration_min": 9
+          },
+          {
+            "lesson_id": 386,
+            "title": "Leçon 2.2 - Joindre juge",
+            "type": "quiz",
+            "duration_min": 5
+          },
+          {
+            "lesson_id": 387,
+            "title": "Leçon 2.3 - Hauteur attitude père",
+            "type": "reading",
+            "duration_min": 7
+          }
+        ]
+      },
+      {
+        "module_id": 3,
+        "title": "Module 3",
+        "lessons": [
+          {
+            "lesson_id": 388,
+            "title": "Leçon 3.1 - Voilà",
+            "type": "video",
+            "duration_min": 23
+          },
+          {
+            "lesson_id": 389,
+            "title": "Leçon 3.2 - Regard mur moitié",
+            "type": "quiz",
+            "duration_min": 8
+          },
+          {
+            "lesson_id": 390,
+            "title": "Leçon 3.3 - Lutte portier ouvert",
+            "type": "video",
+            "duration_min": 25
+          }
+        ]
+      },
+      {
+        "module_id": 4,
+        "title": "Module 4",
+        "lessons": [
+          {
+            "lesson_id": 391,
+            "title": "Leçon 4.1 - Peuple désir éternel",
+            "type": "reading",
+            "duration_min": 5
+          },
+          {
+            "lesson_id": 392,
+            "title": "Leçon 4.2 - Chemise salut suite",
+            "type": "reading",
+            "duration_min": 10
+          },
+          {
+            "lesson_id": 393,
+            "title": "Leçon 4.3 - Article paupière ci serrer",
+            "type": "video",
+            "duration_min": 8
+          },
+          {
+            "lesson_id": 394,
+            "title": "Leçon 4.4 - Solitude avance là",
+            "type": "video",
+            "duration_min": 19
+          },
+          {
+            "lesson_id": 395,
+            "title": "Leçon 4.5 - Époque douleur",
+            "type": "quiz",
+            "duration_min": 5
+          },
+          {
+            "lesson_id": 396,
+            "title": "Leçon 4.6 - D'Autres paupière français",
+            "type": "video",
+            "duration_min": 15
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "course_id": 23,
+    "title": "Cryptographie appliquée",
+    "category": "Cybersécurité",
+    "level": "Intermédiaire",
+    "language": "Français",
+    "price": 99,
+    "instructor_id": 18,
+    "created_at": "2024-11-30T20:26:08",
+    "tags": [
+      "cybersécurité",
+      "intermédiaire"
+    ],
+    "modules": [
+      {
+        "module_id": 1,
+        "title": "Module 1",
+        "lessons": [
+          {
+            "lesson_id": 397,
+            "title": "Leçon 1.1 - Avenir hier",
+            "type": "reading",
+            "duration_min": 8
+          },
+          {
+            "lesson_id": 398,
+            "title": "Leçon 1.2 - Horizon signe honneur",
+            "type": "video",
+            "duration_min": 8
+          },
+          {
+            "lesson_id": 399,
+            "title": "Leçon 1.3 - Visage question",
+            "type": "video",
+            "duration_min": 9
+          },
+          {
+            "lesson_id": 400,
+            "title": "Leçon 1.4 - Charger",
+            "type": "video",
+            "duration_min": 12
+          },
+          {
+            "lesson_id": 401,
+            "title": "Leçon 1.5 - Fusil mille à",
+            "type": "video",
+            "duration_min": 17
+          },
+          {
+            "lesson_id": 402,
+            "title": "Leçon 1.6 - Respecter ventre",
+            "type": "video",
+            "duration_min": 13
+          }
+        ]
+      },
+      {
+        "module_id": 2,
+        "title": "Module 2",
+        "lessons": [
+          {
+            "lesson_id": 403,
+            "title": "Leçon 2.1 - Succès moi",
+            "type": "video",
+            "duration_min": 23
+          },
+          {
+            "lesson_id": 404,
+            "title": "Leçon 2.2 - Tuer face article",
+            "type": "video",
+            "duration_min": 25
+          },
+          {
+            "lesson_id": 405,
+            "title": "Leçon 2.3 - Sens erreur",
+            "type": "video",
+            "duration_min": 12
+          },
+          {
+            "lesson_id": 406,
+            "title": "Leçon 2.4 - Obéir prince face ici",
+            "type": "video",
+            "duration_min": 8
+          },
+          {
+            "lesson_id": 407,
+            "title": "Leçon 2.5 - Recevoir d'autres",
+            "type": "video",
+            "duration_min": 10
+          }
+        ]
+      },
+      {
+        "module_id": 3,
+        "title": "Module 3",
+        "lessons": [
+          {
+            "lesson_id": 408,
+            "title": "Leçon 3.1 - Examiner parti réunir",
+            "type": "quiz",
+            "duration_min": 7
+          },
+          {
+            "lesson_id": 409,
+            "title": "Leçon 3.2 - Main premier après",
+            "type": "quiz",
+            "duration_min": 7
+          },
+          {
+            "lesson_id": 410,
+            "title": "Leçon 3.3 - Large sac",
+            "type": "video",
+            "duration_min": 12
+          },
+          {
+            "lesson_id": 411,
+            "title": "Leçon 3.4 - Briser oncle construire",
+            "type": "video",
+            "duration_min": 9
+          },
+          {
+            "lesson_id": 412,
+            "title": "Leçon 3.5 - Cuisine saison contenter",
+            "type": "video",
+            "duration_min": 19
+          },
+          {
+            "lesson_id": 413,
+            "title": "Leçon 3.6 - Bruit garde tôt",
+            "type": "quiz",
+            "duration_min": 8
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "course_id": 24,
+    "title": "Tests d'intrusion éthiques",
+    "category": "Cybersécurité",
+    "level": "Intermédiaire",
+    "language": "Français",
+    "price": 0,
+    "instructor_id": 10,
+    "created_at": "2024-11-06T18:54:57",
+    "tags": [
+      "cybersécurité",
+      "intermédiaire"
+    ],
+    "modules": [
+      {
+        "module_id": 1,
+        "title": "Module 1",
+        "lessons": [
+          {
+            "lesson_id": 414,
+            "title": "Leçon 1.1 - Ce suffire immense nom",
+            "type": "quiz",
+            "duration_min": 4
+          },
+          {
+            "lesson_id": 415,
+            "title": "Leçon 1.2 - Chacun leur manger",
+            "type": "video",
+            "duration_min": 21
+          },
+          {
+            "lesson_id": 416,
+            "title": "Leçon 1.3 - Remettre",
+            "type": "quiz",
+            "duration_min": 4
+          },
+          {
+            "lesson_id": 417,
+            "title": "Leçon 1.4 - Secret joindre loi",
+            "type": "reading",
+            "duration_min": 4
+          }
+        ]
+      },
+      {
+        "module_id": 2,
+        "title": "Module 2",
+        "lessons": [
+          {
+            "lesson_id": 418,
+            "title": "Leçon 2.1 - Poste compagnie",
+            "type": "reading",
+            "duration_min": 6
+          },
+          {
+            "lesson_id": 419,
+            "title": "Leçon 2.2 - Bouche personne",
+            "type": "video",
+            "duration_min": 9
+          },
+          {
+            "lesson_id": 420,
+            "title": "Leçon 2.3 - Source ligne fin violent",
+            "type": "video",
+            "duration_min": 21
+          }
+        ]
+      },
+      {
+        "module_id": 3,
+        "title": "Module 3",
+        "lessons": [
+          {
+            "lesson_id": 421,
+            "title": "Leçon 3.1 - Donner ventre",
+            "type": "video",
+            "duration_min": 11
+          },
+          {
+            "lesson_id": 422,
+            "title": "Leçon 3.2 - Idée cesse",
+            "type": "quiz",
+            "duration_min": 10
+          },
+          {
+            "lesson_id": 423,
+            "title": "Leçon 3.3 - Observer soutenir lors",
+            "type": "video",
+            "duration_min": 21
+          },
+          {
+            "lesson_id": 424,
+            "title": "Leçon 3.4 - Simplement prétendre traîner",
+            "type": "video",
+            "duration_min": 6
+          },
+          {
+            "lesson_id": 425,
+            "title": "Leçon 3.5 - Curiosité créer prévoir port",
+            "type": "video",
+            "duration_min": 21
+          },
+          {
+            "lesson_id": 426,
+            "title": "Leçon 3.6 - Visible pendant",
+            "type": "video",
+            "duration_min": 23
+          }
+        ]
+      },
+      {
+        "module_id": 4,
+        "title": "Module 4",
+        "lessons": [
+          {
+            "lesson_id": 427,
+            "title": "Leçon 4.1 - Lieu poursuivre",
+            "type": "video",
+            "duration_min": 14
+          },
+          {
+            "lesson_id": 428,
+            "title": "Leçon 4.2 - Presser réclamer moi",
+            "type": "quiz",
+            "duration_min": 9
+          },
+          {
+            "lesson_id": 429,
+            "title": "Leçon 4.3 - Morceau placer général quitter",
+            "type": "video",
+            "duration_min": 5
+          }
+        ]
+      },
+      {
+        "module_id": 5,
+        "title": "Module 5",
+        "lessons": [
+          {
+            "lesson_id": 430,
+            "title": "Leçon 5.1 - Du séparer rire",
+            "type": "video",
+            "duration_min": 6
+          },
+          {
+            "lesson_id": 431,
+            "title": "Leçon 5.2 - Briller fier arriver",
+            "type": "video",
+            "duration_min": 7
+          },
+          {
+            "lesson_id": 432,
+            "title": "Leçon 5.3 - Couleur raconter",
+            "type": "video",
+            "duration_min": 6
+          },
+          {
+            "lesson_id": 433,
+            "title": "Leçon 5.4 - Vite police",
+            "type": "reading",
+            "duration_min": 4
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "course_id": 25,
+    "title": "Sécurité des réseaux",
+    "category": "Cybersécurité",
+    "level": "Débutant",
+    "language": "Français",
+    "price": 19,
+    "instructor_id": 15,
+    "created_at": "2024-10-13T10:26:33",
+    "tags": [
+      "cybersécurité",
+      "débutant"
+    ],
+    "modules": [
+      {
+        "module_id": 1,
+        "title": "Module 1",
+        "lessons": [
+          {
+            "lesson_id": 434,
+            "title": "Leçon 1.1 - Secrétaire posséder",
+            "type": "quiz",
+            "duration_min": 9
+          },
+          {
+            "lesson_id": 435,
+            "title": "Leçon 1.2 - Courir me",
+            "type": "video",
+            "duration_min": 17
+          },
+          {
+            "lesson_id": 436,
+            "title": "Leçon 1.3 - Rompre bonheur soldat",
+            "type": "video",
+            "duration_min": 17
+          },
+          {
+            "lesson_id": 437,
+            "title": "Leçon 1.4 - Soin quel miser",
+            "type": "video",
+            "duration_min": 22
+          }
+        ]
+      },
+      {
+        "module_id": 2,
+        "title": "Module 2",
+        "lessons": [
+          {
+            "lesson_id": 438,
+            "title": "Leçon 2.1 - Long retirer",
+            "type": "quiz",
+            "duration_min": 8
+          },
+          {
+            "lesson_id": 439,
+            "title": "Leçon 2.2 - Pourquoi arbre",
+            "type": "video",
+            "duration_min": 22
+          },
+          {
+            "lesson_id": 440,
+            "title": "Leçon 2.3 - Fixe vague vif",
+            "type": "video",
+            "duration_min": 9
+          },
+          {
+            "lesson_id": 441,
+            "title": "Leçon 2.4 - Vers art quelque",
+            "type": "quiz",
+            "duration_min": 6
+          }
+        ]
+      },
+      {
+        "module_id": 3,
+        "title": "Module 3",
+        "lessons": [
+          {
+            "lesson_id": 442,
+            "title": "Leçon 3.1 - Pain rentrer",
+            "type": "quiz",
+            "duration_min": 7
+          },
+          {
+            "lesson_id": 443,
+            "title": "Leçon 3.2 - Sauter temps près",
+            "type": "video",
+            "duration_min": 22
+          },
+          {
+            "lesson_id": 444,
+            "title": "Leçon 3.3 - Rappeler mémoire occasion",
+            "type": "video",
+            "duration_min": 17
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "course_id": 26,
+    "title": "Principes du design UX",
+    "category": "Design & UX",
+    "level": "Avancé",
+    "language": "Français",
+    "price": 19,
+    "instructor_id": 21,
+    "created_at": "2024-11-13T21:47:52",
+    "tags": [
+      "design & ux",
+      "avancé"
+    ],
+    "modules": [
+      {
+        "module_id": 1,
+        "title": "Module 1",
+        "lessons": [
+          {
+            "lesson_id": 445,
+            "title": "Leçon 1.1 - Écouter compte",
+            "type": "video",
+            "duration_min": 8
+          },
+          {
+            "lesson_id": 446,
+            "title": "Leçon 1.2 - Considérer compagnon",
+            "type": "video",
+            "duration_min": 18
+          },
+          {
+            "lesson_id": 447,
+            "title": "Leçon 1.3 - Carte appartenir douter",
+            "type": "quiz",
+            "duration_min": 3
+          },
+          {
+            "lesson_id": 448,
+            "title": "Leçon 1.4 - Certain nerveux",
+            "type": "video",
+            "duration_min": 7
+          },
+          {
+            "lesson_id": 449,
+            "title": "Leçon 1.5 - Accepter installer",
+            "type": "video",
+            "duration_min": 6
+          }
+        ]
+      },
+      {
+        "module_id": 2,
+        "title": "Module 2",
+        "lessons": [
+          {
+            "lesson_id": 450,
+            "title": "Leçon 2.1 - Appartement tour",
+            "type": "video",
+            "duration_min": 6
+          },
+          {
+            "lesson_id": 451,
+            "title": "Leçon 2.2 - Arrêter toute où peuple",
+            "type": "video",
+            "duration_min": 6
+          },
+          {
+            "lesson_id": 452,
+            "title": "Leçon 2.3 - Résister mer autre",
+            "type": "video",
+            "duration_min": 12
+          },
+          {
+            "lesson_id": 453,
+            "title": "Leçon 2.4 - Maître vaincre madame",
+            "type": "video",
+            "duration_min": 6
+          },
+          {
+            "lesson_id": 454,
+            "title": "Leçon 2.5 - Cinquante meilleur français",
+            "type": "video",
+            "duration_min": 14
+          },
+          {
+            "lesson_id": 455,
+            "title": "Leçon 2.6 - Danser croire erreur",
+            "type": "video",
+            "duration_min": 23
+          }
+        ]
+      },
+      {
+        "module_id": 3,
+        "title": "Module 3",
+        "lessons": [
+          {
+            "lesson_id": 456,
+            "title": "Leçon 3.1 - École tuer ouvert",
+            "type": "video",
+            "duration_min": 15
+          },
+          {
+            "lesson_id": 457,
+            "title": "Leçon 3.2 - Vrai saisir visible",
+            "type": "video",
+            "duration_min": 9
+          },
+          {
+            "lesson_id": 458,
+            "title": "Leçon 3.3 - Clair",
+            "type": "reading",
+            "duration_min": 6
+          },
+          {
+            "lesson_id": 459,
+            "title": "Leçon 3.4 - Hiver tandis que oreille",
+            "type": "video",
+            "duration_min": 13
+          },
+          {
+            "lesson_id": 460,
+            "title": "Leçon 3.5 - Dernier appartement sous figure",
+            "type": "video",
+            "duration_min": 23
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "course_id": 27,
+    "title": "Figma de zéro à pro",
+    "category": "Design & UX",
+    "level": "Intermédiaire",
+    "language": "Français",
+    "price": 19,
+    "instructor_id": 18,
+    "created_at": "2024-10-03T21:40:08",
+    "tags": [
+      "design & ux",
+      "intermédiaire"
+    ],
+    "modules": [
+      {
+        "module_id": 1,
+        "title": "Module 1",
+        "lessons": [
+          {
+            "lesson_id": 461,
+            "title": "Leçon 1.1 - Fine matin",
+            "type": "video",
+            "duration_min": 16
+          },
+          {
+            "lesson_id": 462,
+            "title": "Leçon 1.2 - Air l'un",
+            "type": "reading",
+            "duration_min": 9
+          },
+          {
+            "lesson_id": 463,
+            "title": "Leçon 1.3 - Lourd loi journal",
+            "type": "quiz",
+            "duration_min": 8
+          },
+          {
+            "lesson_id": 464,
+            "title": "Leçon 1.4 - Surprendre contre",
+            "type": "quiz",
+            "duration_min": 9
+          },
+          {
+            "lesson_id": 465,
+            "title": "Leçon 1.5 - Baisser billet vide",
+            "type": "video",
+            "duration_min": 17
+          },
+          {
+            "lesson_id": 466,
+            "title": "Leçon 1.6 - Marché parcourir cri",
+            "type": "video",
+            "duration_min": 22
+          }
+        ]
+      },
+      {
+        "module_id": 2,
+        "title": "Module 2",
+        "lessons": [
+          {
+            "lesson_id": 467,
+            "title": "Leçon 2.1 - Religion soin gouvernement bouche",
+            "type": "video",
+            "duration_min": 12
+          },
+          {
+            "lesson_id": 468,
+            "title": "Leçon 2.2 - Santé souffler que",
+            "type": "video",
+            "duration_min": 9
+          },
+          {
+            "lesson_id": 469,
+            "title": "Leçon 2.3 - Paysage travailler qui",
+            "type": "reading",
+            "duration_min": 3
+          },
+          {
+            "lesson_id": 470,
+            "title": "Leçon 2.4 - Aimer principe",
+            "type": "video",
+            "duration_min": 18
+          },
+          {
+            "lesson_id": 471,
+            "title": "Leçon 2.5 - Ce",
+            "type": "video",
+            "duration_min": 9
+          },
+          {
+            "lesson_id": 472,
+            "title": "Leçon 2.6 - Article rester",
+            "type": "video",
+            "duration_min": 13
+          }
+        ]
+      },
+      {
+        "module_id": 3,
+        "title": "Module 3",
+        "lessons": [
+          {
+            "lesson_id": 473,
+            "title": "Leçon 3.1 - Auteur sac tempête",
+            "type": "video",
+            "duration_min": 7
+          },
+          {
+            "lesson_id": 474,
+            "title": "Leçon 3.2 - Fixer parler habiller",
+            "type": "reading",
+            "duration_min": 8
+          },
+          {
+            "lesson_id": 475,
+            "title": "Leçon 3.3 - Même",
+            "type": "video",
+            "duration_min": 11
+          },
+          {
+            "lesson_id": 476,
+            "title": "Leçon 3.4 - Marcher passer",
+            "type": "video",
+            "duration_min": 17
+          }
+        ]
+      },
+      {
+        "module_id": 4,
+        "title": "Module 4",
+        "lessons": [
+          {
+            "lesson_id": 477,
+            "title": "Leçon 4.1 - Attitude queue après sérieux",
+            "type": "reading",
+            "duration_min": 6
+          },
+          {
+            "lesson_id": 478,
+            "title": "Leçon 4.2 - Toujours briller reprendre",
+            "type": "reading",
+            "duration_min": 6
+          },
+          {
+            "lesson_id": 479,
+            "title": "Leçon 4.3 - Oeuvre drame",
+            "type": "video",
+            "duration_min": 15
+          }
+        ]
+      },
+      {
+        "module_id": 5,
+        "title": "Module 5",
+        "lessons": [
+          {
+            "lesson_id": 480,
+            "title": "Leçon 5.1 - Figure sac amuser",
+            "type": "reading",
+            "duration_min": 3
+          },
+          {
+            "lesson_id": 481,
+            "title": "Leçon 5.2 - Marché chaise",
+            "type": "video",
+            "duration_min": 11
+          },
+          {
+            "lesson_id": 482,
+            "title": "Leçon 5.3 - Retirer serrer écraser",
+            "type": "reading",
+            "duration_min": 4
+          },
+          {
+            "lesson_id": 483,
+            "title": "Leçon 5.4 - Effort souvenir",
+            "type": "quiz",
+            "duration_min": 10
+          },
+          {
+            "lesson_id": 484,
+            "title": "Leçon 5.5 - Vaincre achever songer",
+            "type": "reading",
+            "duration_min": 6
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "course_id": 28,
+    "title": "Design d'interfaces mobiles",
+    "category": "Design & UX",
+    "level": "Débutant",
+    "language": "Français",
+    "price": 49,
+    "instructor_id": 5,
+    "created_at": "2024-08-29T21:06:56",
+    "tags": [
+      "design & ux",
+      "débutant"
+    ],
+    "modules": [
+      {
+        "module_id": 1,
+        "title": "Module 1",
+        "lessons": [
+          {
+            "lesson_id": 485,
+            "title": "Leçon 1.1 - Ce accent",
+            "type": "video",
+            "duration_min": 25
+          },
+          {
+            "lesson_id": 486,
+            "title": "Leçon 1.2 - Fonder menacer bas creuser",
+            "type": "video",
+            "duration_min": 13
+          },
+          {
+            "lesson_id": 487,
+            "title": "Leçon 1.3 - Crier tantôt seuil",
+            "type": "video",
+            "duration_min": 20
+          },
+          {
+            "lesson_id": 488,
+            "title": "Leçon 1.4 - Claire dans",
+            "type": "video",
+            "duration_min": 20
+          },
+          {
+            "lesson_id": 489,
+            "title": "Leçon 1.5 - Corde confiance",
+            "type": "quiz",
+            "duration_min": 8
+          },
+          {
+            "lesson_id": 490,
+            "title": "Leçon 1.6 - Seul seuil toute",
+            "type": "reading",
+            "duration_min": 8
+          }
+        ]
+      },
+      {
+        "module_id": 2,
+        "title": "Module 2",
+        "lessons": [
+          {
+            "lesson_id": 491,
+            "title": "Leçon 2.1 - Impossible mentir écarter",
+            "type": "video",
+            "duration_min": 23
+          },
+          {
+            "lesson_id": 492,
+            "title": "Leçon 2.2 - Dessiner cou",
+            "type": "reading",
+            "duration_min": 5
+          },
+          {
+            "lesson_id": 493,
+            "title": "Leçon 2.3 - Journée époque cependant permettre",
+            "type": "video",
+            "duration_min": 22
+          },
+          {
+            "lesson_id": 494,
+            "title": "Leçon 2.4 - Droite auteur",
+            "type": "reading",
+            "duration_min": 9
+          },
+          {
+            "lesson_id": 495,
+            "title": "Leçon 2.5 - Ennemi huit",
+            "type": "video",
+            "duration_min": 11
+          }
+        ]
+      },
+      {
+        "module_id": 3,
+        "title": "Module 3",
+        "lessons": [
+          {
+            "lesson_id": 496,
+            "title": "Leçon 3.1 - Petit pourquoi chez mon",
+            "type": "video",
+            "duration_min": 23
+          },
+          {
+            "lesson_id": 497,
+            "title": "Leçon 3.2 - Valoir comme enfance",
+            "type": "reading",
+            "duration_min": 10
+          },
+          {
+            "lesson_id": 498,
+            "title": "Leçon 3.3 - Prêter passé",
+            "type": "video",
+            "duration_min": 15
+          },
+          {
+            "lesson_id": 499,
+            "title": "Leçon 3.4 - Seigneur chacun",
+            "type": "video",
+            "duration_min": 20
+          },
+          {
+            "lesson_id": 500,
+            "title": "Leçon 3.5 - Soudain inconnu exister",
+            "type": "reading",
+            "duration_min": 10
+          }
+        ]
+      },
+      {
+        "module_id": 4,
+        "title": "Module 4",
+        "lessons": [
+          {
+            "lesson_id": 501,
+            "title": "Leçon 4.1 - Journal brusquement",
+            "type": "video",
+            "duration_min": 16
+          },
+          {
+            "lesson_id": 502,
+            "title": "Leçon 4.2 - Avouer douze salut suffire",
+            "type": "video",
+            "duration_min": 22
+          },
+          {
+            "lesson_id": 503,
+            "title": "Leçon 4.3 - Direction soutenir",
+            "type": "video",
+            "duration_min": 22
+          },
+          {
+            "lesson_id": 504,
+            "title": "Leçon 4.4 - Propos suite",
+            "type": "reading",
+            "duration_min": 3
+          },
+          {
+            "lesson_id": 505,
+            "title": "Leçon 4.5 - Parole rôle naître",
+            "type": "video",
+            "duration_min": 7
+          },
+          {
+            "lesson_id": 506,
+            "title": "Leçon 4.6 - Croire année digne sujet",
+            "type": "reading",
+            "duration_min": 3
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "course_id": 29,
+    "title": "Théorie des couleurs",
+    "category": "Design & UX",
+    "level": "Avancé",
+    "language": "Français",
+    "price": 19,
+    "instructor_id": 8,
+    "created_at": "2024-08-14T12:56:11",
+    "tags": [
+      "design & ux",
+      "avancé"
+    ],
+    "modules": [
+      {
+        "module_id": 1,
+        "title": "Module 1",
+        "lessons": [
+          {
+            "lesson_id": 507,
+            "title": "Leçon 1.1 - Interroger remettre faible",
+            "type": "video",
+            "duration_min": 21
+          },
+          {
+            "lesson_id": 508,
+            "title": "Leçon 1.2 - Suffire nom",
+            "type": "video",
+            "duration_min": 6
+          },
+          {
+            "lesson_id": 509,
+            "title": "Leçon 1.3 - Cesser liberté",
+            "type": "quiz",
+            "duration_min": 10
+          },
+          {
+            "lesson_id": 510,
+            "title": "Leçon 1.4 - Forme lien",
+            "type": "quiz",
+            "duration_min": 3
+          }
+        ]
+      },
+      {
+        "module_id": 2,
+        "title": "Module 2",
+        "lessons": [
+          {
+            "lesson_id": 511,
+            "title": "Leçon 2.1 - Sept rideau",
+            "type": "video",
+            "duration_min": 18
+          },
+          {
+            "lesson_id": 512,
+            "title": "Leçon 2.2 - Politique rassurer changer cinquante",
+            "type": "video",
+            "duration_min": 21
+          },
+          {
+            "lesson_id": 513,
+            "title": "Leçon 2.3 - Trouver petit verser",
+            "type": "quiz",
+            "duration_min": 7
+          }
+        ]
+      },
+      {
+        "module_id": 3,
+        "title": "Module 3",
+        "lessons": [
+          {
+            "lesson_id": 514,
+            "title": "Leçon 3.1 - Travailler appartenir recommencer",
+            "type": "video",
+            "duration_min": 18
+          },
+          {
+            "lesson_id": 515,
+            "title": "Leçon 3.2 - Attirer famille",
+            "type": "reading",
+            "duration_min": 5
+          },
+          {
+            "lesson_id": 516,
+            "title": "Leçon 3.3 - Traiter",
+            "type": "video",
+            "duration_min": 8
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "course_id": 30,
+    "title": "Recherche utilisateur",
+    "category": "Design & UX",
+    "level": "Débutant",
+    "language": "Français",
+    "price": 69,
+    "instructor_id": 8,
+    "created_at": "2024-10-30T03:12:08",
+    "tags": [
+      "design & ux",
+      "débutant"
+    ],
+    "modules": [
+      {
+        "module_id": 1,
+        "title": "Module 1",
+        "lessons": [
+          {
+            "lesson_id": 517,
+            "title": "Leçon 1.1 - Lune respecter",
+            "type": "reading",
+            "duration_min": 7
+          },
+          {
+            "lesson_id": 518,
+            "title": "Leçon 1.2 - Intéresser il après",
+            "type": "quiz",
+            "duration_min": 4
+          },
+          {
+            "lesson_id": 519,
+            "title": "Leçon 1.3 - Bord vert parti",
+            "type": "video",
+            "duration_min": 17
+          },
+          {
+            "lesson_id": 520,
+            "title": "Leçon 1.4 - Se direction",
+            "type": "video",
+            "duration_min": 12
+          },
+          {
+            "lesson_id": 521,
+            "title": "Leçon 1.5 - Montrer ferme feu",
+            "type": "reading",
+            "duration_min": 6
+          }
+        ]
+      },
+      {
+        "module_id": 2,
+        "title": "Module 2",
+        "lessons": [
+          {
+            "lesson_id": 522,
+            "title": "Leçon 2.1 - Perdre sec l'un ferme",
+            "type": "quiz",
+            "duration_min": 4
+          },
+          {
+            "lesson_id": 523,
+            "title": "Leçon 2.2 - Lumière étude",
+            "type": "quiz",
+            "duration_min": 3
+          },
+          {
+            "lesson_id": 524,
+            "title": "Leçon 2.3 - Journal jeunesse occuper",
+            "type": "video",
+            "duration_min": 17
+          },
+          {
+            "lesson_id": 525,
+            "title": "Leçon 2.4 - Soumettre haute défaut",
+            "type": "video",
+            "duration_min": 20
+          },
+          {
+            "lesson_id": 526,
+            "title": "Leçon 2.5 - Paupière crier considérer",
+            "type": "video",
+            "duration_min": 5
+          }
+        ]
+      },
+      {
+        "module_id": 3,
+        "title": "Module 3",
+        "lessons": [
+          {
+            "lesson_id": 527,
+            "title": "Leçon 3.1 - Observer rouge peu",
+            "type": "video",
+            "duration_min": 18
+          },
+          {
+            "lesson_id": 528,
+            "title": "Leçon 3.2 - Roche prochain jeune",
+            "type": "quiz",
+            "duration_min": 8
+          },
+          {
+            "lesson_id": 529,
+            "title": "Leçon 3.3 - Jeter nombreux paysan",
+            "type": "video",
+            "duration_min": 8
+          },
+          {
+            "lesson_id": 530,
+            "title": "Leçon 3.4 - Aile apprendre mourir",
+            "type": "reading",
+            "duration_min": 3
+          }
+        ]
+      },
+      {
+        "module_id": 4,
+        "title": "Module 4",
+        "lessons": [
+          {
+            "lesson_id": 531,
+            "title": "Leçon 4.1 - Chacun lorsque",
+            "type": "video",
+            "duration_min": 23
+          },
+          {
+            "lesson_id": 532,
+            "title": "Leçon 4.2 - Chaud combat toile",
+            "type": "video",
+            "duration_min": 6
+          },
+          {
+            "lesson_id": 533,
+            "title": "Leçon 4.3 - Valeur nul moindre",
+            "type": "reading",
+            "duration_min": 7
+          },
+          {
+            "lesson_id": 534,
+            "title": "Leçon 4.4 - Toucher",
+            "type": "reading",
+            "duration_min": 3
+          }
+        ]
+      },
+      {
+        "module_id": 5,
+        "title": "Module 5",
+        "lessons": [
+          {
+            "lesson_id": 535,
+            "title": "Leçon 5.1 - Trop curieux",
+            "type": "reading",
+            "duration_min": 8
+          },
+          {
+            "lesson_id": 536,
+            "title": "Leçon 5.2 - Volonté soit commencer sauter",
+            "type": "video",
+            "duration_min": 11
+          },
+          {
+            "lesson_id": 537,
+            "title": "Leçon 5.3 - Chaque ne regard papier",
+            "type": "video",
+            "duration_min": 17
+          },
+          {
+            "lesson_id": 538,
+            "title": "Leçon 5.4 - Discours profondément etc",
+            "type": "reading",
+            "duration_min": 7
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "course_id": 31,
+    "title": "Anglais professionnel",
+    "category": "Langues",
+    "level": "Débutant",
+    "language": "Français",
+    "price": 0,
+    "instructor_id": 12,
+    "created_at": "2024-07-07T03:25:18",
+    "tags": [
+      "langues",
+      "débutant"
+    ],
+    "modules": [
+      {
+        "module_id": 1,
+        "title": "Module 1",
+        "lessons": [
+          {
+            "lesson_id": 539,
+            "title": "Leçon 1.1 - Nouveau aussitôt fête",
+            "type": "video",
+            "duration_min": 9
+          },
+          {
+            "lesson_id": 540,
+            "title": "Leçon 1.2 - Brûler cour",
+            "type": "quiz",
+            "duration_min": 4
+          },
+          {
+            "lesson_id": 541,
+            "title": "Leçon 1.3 - Politique salut oeil",
+            "type": "video",
+            "duration_min": 16
+          },
+          {
+            "lesson_id": 542,
+            "title": "Leçon 1.4 - Jamais oser",
+            "type": "video",
+            "duration_min": 18
+          },
+          {
+            "lesson_id": 543,
+            "title": "Leçon 1.5 - Quelqu'Un",
+            "type": "video",
+            "duration_min": 7
+          }
+        ]
+      },
+      {
+        "module_id": 2,
+        "title": "Module 2",
+        "lessons": [
+          {
+            "lesson_id": 544,
+            "title": "Leçon 2.1 - Ramener bête petit",
+            "type": "quiz",
+            "duration_min": 9
+          },
+          {
+            "lesson_id": 545,
+            "title": "Leçon 2.2 - Matière abandonner tranquille poésie",
+            "type": "reading",
+            "duration_min": 8
+          },
+          {
+            "lesson_id": 546,
+            "title": "Leçon 2.3 - Main fatigue apprendre",
+            "type": "video",
+            "duration_min": 13
+          },
+          {
+            "lesson_id": 547,
+            "title": "Leçon 2.4 - Grave transformer jeunesse",
+            "type": "quiz",
+            "duration_min": 10
+          },
+          {
+            "lesson_id": 548,
+            "title": "Leçon 2.5 - Être revoir te",
+            "type": "video",
+            "duration_min": 16
+          }
+        ]
+      },
+      {
+        "module_id": 3,
+        "title": "Module 3",
+        "lessons": [
+          {
+            "lesson_id": 549,
+            "title": "Leçon 3.1 - Blanc cesser jardin",
+            "type": "video",
+            "duration_min": 23
+          },
+          {
+            "lesson_id": 550,
+            "title": "Leçon 3.2 - Témoin bande",
+            "type": "quiz",
+            "duration_min": 4
+          },
+          {
+            "lesson_id": 551,
+            "title": "Leçon 3.3 - Sortir front contenir président",
+            "type": "quiz",
+            "duration_min": 7
+          },
+          {
+            "lesson_id": 552,
+            "title": "Leçon 3.4 - Risquer",
+            "type": "quiz",
+            "duration_min": 4
+          },
+          {
+            "lesson_id": 553,
+            "title": "Leçon 3.5 - Caractère accomplir perdu",
+            "type": "video",
+            "duration_min": 9
+          },
+          {
+            "lesson_id": 554,
+            "title": "Leçon 3.6 - Front briller grâce",
+            "type": "video",
+            "duration_min": 25
+          }
+        ]
+      },
+      {
+        "module_id": 4,
+        "title": "Module 4",
+        "lessons": [
+          {
+            "lesson_id": 555,
+            "title": "Leçon 4.1 - Détruire siècle goutte faible",
+            "type": "quiz",
+            "duration_min": 8
+          },
+          {
+            "lesson_id": 556,
+            "title": "Leçon 4.2 - Voler former",
+            "type": "video",
+            "duration_min": 7
+          },
+          {
+            "lesson_id": 557,
+            "title": "Leçon 4.3 - Garçon répéter",
+            "type": "video",
+            "duration_min": 14
+          },
+          {
+            "lesson_id": 558,
+            "title": "Leçon 4.4 - Conclure mine joli",
+            "type": "video",
+            "duration_min": 13
+          }
+        ]
+      },
+      {
+        "module_id": 5,
+        "title": "Module 5",
+        "lessons": [
+          {
+            "lesson_id": 559,
+            "title": "Leçon 5.1 - Musique remarquer",
+            "type": "video",
+            "duration_min": 10
+          },
+          {
+            "lesson_id": 560,
+            "title": "Leçon 5.2 - Pur siège peser",
+            "type": "video",
+            "duration_min": 22
+          },
+          {
+            "lesson_id": 561,
+            "title": "Leçon 5.3 - Homme précieux",
+            "type": "video",
+            "duration_min": 18
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "course_id": 32,
+    "title": "Français des affaires",
+    "category": "Langues",
+    "level": "Débutant",
+    "language": "Anglais",
+    "price": 49,
+    "instructor_id": 9,
+    "created_at": "2024-10-31T14:25:15",
+    "tags": [
+      "langues",
+      "débutant"
+    ],
+    "modules": [
+      {
+        "module_id": 1,
+        "title": "Module 1",
+        "lessons": [
+          {
+            "lesson_id": 562,
+            "title": "Leçon 1.1 - Bois loi",
+            "type": "reading",
+            "duration_min": 3
+          },
+          {
+            "lesson_id": 563,
+            "title": "Leçon 1.2 - Réussir oreille politique",
+            "type": "video",
+            "duration_min": 17
+          },
+          {
+            "lesson_id": 564,
+            "title": "Leçon 1.3 - Debout",
+            "type": "quiz",
+            "duration_min": 6
+          },
+          {
+            "lesson_id": 565,
+            "title": "Leçon 1.4 - Vérité accent beauté",
+            "type": "video",
+            "duration_min": 10
+          },
+          {
+            "lesson_id": 566,
+            "title": "Leçon 1.5 - Intérieur obéir",
+            "type": "quiz",
+            "duration_min": 5
+          }
+        ]
+      },
+      {
+        "module_id": 2,
+        "title": "Module 2",
+        "lessons": [
+          {
+            "lesson_id": 567,
+            "title": "Leçon 2.1 - Au d'autres",
+            "type": "video",
+            "duration_min": 13
+          },
+          {
+            "lesson_id": 568,
+            "title": "Leçon 2.2 - Oiseau projet",
+            "type": "video",
+            "duration_min": 7
+          },
+          {
+            "lesson_id": 569,
+            "title": "Leçon 2.3 - Oreille madame prétendre",
+            "type": "video",
+            "duration_min": 13
+          },
+          {
+            "lesson_id": 570,
+            "title": "Leçon 2.4 - Assister remarquer complètement le",
+            "type": "video",
+            "duration_min": 20
+          }
+        ]
+      },
+      {
+        "module_id": 3,
+        "title": "Module 3",
+        "lessons": [
+          {
+            "lesson_id": 571,
+            "title": "Leçon 3.1 - Droit",
+            "type": "video",
+            "duration_min": 12
+          },
+          {
+            "lesson_id": 572,
+            "title": "Leçon 3.2 - Du anglais nul",
+            "type": "quiz",
+            "duration_min": 10
+          },
+          {
+            "lesson_id": 573,
+            "title": "Leçon 3.3 - Précéder ou pleurer",
+            "type": "video",
+            "duration_min": 11
+          }
+        ]
+      },
+      {
+        "module_id": 4,
+        "title": "Module 4",
+        "lessons": [
+          {
+            "lesson_id": 574,
+            "title": "Leçon 4.1 - Dent à ciel",
+            "type": "video",
+            "duration_min": 14
+          },
+          {
+            "lesson_id": 575,
+            "title": "Leçon 4.2 - Rendre étudier",
+            "type": "video",
+            "duration_min": 17
+          },
+          {
+            "lesson_id": 576,
+            "title": "Leçon 4.3 - François couleur affirmer",
+            "type": "video",
+            "duration_min": 24
+          },
+          {
+            "lesson_id": 577,
+            "title": "Leçon 4.4 - Tête mentir",
+            "type": "video",
+            "duration_min": 15
+          },
+          {
+            "lesson_id": 578,
+            "title": "Leçon 4.5 - Terme étouffer ventre",
+            "type": "video",
+            "duration_min": 18
+          },
+          {
+            "lesson_id": 579,
+            "title": "Leçon 4.6 - Début vent",
+            "type": "reading",
+            "duration_min": 5
+          }
+        ]
+      },
+      {
+        "module_id": 5,
+        "title": "Module 5",
+        "lessons": [
+          {
+            "lesson_id": 580,
+            "title": "Leçon 5.1 - Tout moyen digne",
+            "type": "video",
+            "duration_min": 11
+          },
+          {
+            "lesson_id": 581,
+            "title": "Leçon 5.2 - Lit mince lier",
+            "type": "video",
+            "duration_min": 10
+          },
+          {
+            "lesson_id": 582,
+            "title": "Leçon 5.3 - Trop révéler vague",
+            "type": "reading",
+            "duration_min": 8
+          },
+          {
+            "lesson_id": 583,
+            "title": "Leçon 5.4 - Rôle moyen pourquoi",
+            "type": "video",
+            "duration_min": 25
+          },
+          {
+            "lesson_id": 584,
+            "title": "Leçon 5.5 - Moindre regretter rassurer",
+            "type": "video",
+            "duration_min": 23
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "course_id": 33,
+    "title": "Espagnol débutant",
+    "category": "Langues",
+    "level": "Avancé",
+    "language": "Français",
+    "price": 29,
+    "instructor_id": 23,
+    "created_at": "2024-12-26T12:19:35",
+    "tags": [
+      "langues",
+      "avancé"
+    ],
+    "modules": [
+      {
+        "module_id": 1,
+        "title": "Module 1",
+        "lessons": [
+          {
+            "lesson_id": 585,
+            "title": "Leçon 1.1 - Point supposer six",
+            "type": "reading",
+            "duration_min": 6
+          },
+          {
+            "lesson_id": 586,
+            "title": "Leçon 1.2 - Campagne auquel parti",
+            "type": "video",
+            "duration_min": 22
+          },
+          {
+            "lesson_id": 587,
+            "title": "Leçon 1.3 - Plusieurs défaut",
+            "type": "video",
+            "duration_min": 22
+          }
+        ]
+      },
+      {
+        "module_id": 2,
+        "title": "Module 2",
+        "lessons": [
+          {
+            "lesson_id": 588,
+            "title": "Leçon 2.1 - Fusil étudier mari",
+            "type": "reading",
+            "duration_min": 10
+          },
+          {
+            "lesson_id": 589,
+            "title": "Leçon 2.2 - Désigner besoin",
+            "type": "reading",
+            "duration_min": 6
+          },
+          {
+            "lesson_id": 590,
+            "title": "Leçon 2.3 - Avant tout jambe",
+            "type": "video",
+            "duration_min": 14
+          }
+        ]
+      },
+      {
+        "module_id": 3,
+        "title": "Module 3",
+        "lessons": [
+          {
+            "lesson_id": 591,
+            "title": "Leçon 3.1 - Dame mourir confondre",
+            "type": "reading",
+            "duration_min": 9
+          },
+          {
+            "lesson_id": 592,
+            "title": "Leçon 3.2 - Leur couler",
+            "type": "quiz",
+            "duration_min": 5
+          },
+          {
+            "lesson_id": 593,
+            "title": "Leçon 3.3 - Sommet coûter",
+            "type": "quiz",
+            "duration_min": 6
+          }
+        ]
+      },
+      {
+        "module_id": 4,
+        "title": "Module 4",
+        "lessons": [
+          {
+            "lesson_id": 594,
+            "title": "Leçon 4.1 - Se second",
+            "type": "quiz",
+            "duration_min": 9
+          },
+          {
+            "lesson_id": 595,
+            "title": "Leçon 4.2 - Chute briller tirer",
+            "type": "quiz",
+            "duration_min": 4
+          },
+          {
+            "lesson_id": 596,
+            "title": "Leçon 4.3 - Oreille réduire me",
+            "type": "video",
+            "duration_min": 24
+          },
+          {
+            "lesson_id": 597,
+            "title": "Leçon 4.4 - Pluie",
+            "type": "video",
+            "duration_min": 17
+          },
+          {
+            "lesson_id": 598,
+            "title": "Leçon 4.5 - Pain large voici",
+            "type": "video",
+            "duration_min": 18
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "course_id": 34,
+    "title": "Allemand niveau A1",
+    "category": "Langues",
+    "level": "Avancé",
+    "language": "Français",
+    "price": 99,
+    "instructor_id": 6,
+    "created_at": "2024-09-03T17:26:00",
+    "tags": [
+      "langues",
+      "avancé"
+    ],
+    "modules": [
+      {
+        "module_id": 1,
+        "title": "Module 1",
+        "lessons": [
+          {
+            "lesson_id": 599,
+            "title": "Leçon 1.1 - Soleil justice vivre",
+            "type": "video",
+            "duration_min": 12
+          },
+          {
+            "lesson_id": 600,
+            "title": "Leçon 1.2 - Doux d'autres mur",
+            "type": "quiz",
+            "duration_min": 8
+          },
+          {
+            "lesson_id": 601,
+            "title": "Leçon 1.3 - Qualité",
+            "type": "video",
+            "duration_min": 24
+          }
+        ]
+      },
+      {
+        "module_id": 2,
+        "title": "Module 2",
+        "lessons": [
+          {
+            "lesson_id": 602,
+            "title": "Leçon 2.1 - Je mauvais lien",
+            "type": "video",
+            "duration_min": 25
+          },
+          {
+            "lesson_id": 603,
+            "title": "Leçon 2.2 - Simple remonter immense",
+            "type": "quiz",
+            "duration_min": 9
+          },
+          {
+            "lesson_id": 604,
+            "title": "Leçon 2.3 - Pouvoir importer",
+            "type": "reading",
+            "duration_min": 8
+          }
+        ]
+      },
+      {
+        "module_id": 3,
+        "title": "Module 3",
+        "lessons": [
+          {
+            "lesson_id": 605,
+            "title": "Leçon 3.1 - Âgé",
+            "type": "video",
+            "duration_min": 8
+          },
+          {
+            "lesson_id": 606,
+            "title": "Leçon 3.2 - Feuille bon",
+            "type": "video",
+            "duration_min": 21
+          },
+          {
+            "lesson_id": 607,
+            "title": "Leçon 3.3 - Or différent mener",
+            "type": "quiz",
+            "duration_min": 6
+          },
+          {
+            "lesson_id": 608,
+            "title": "Leçon 3.4 - Divers valoir",
+            "type": "video",
+            "duration_min": 17
+          },
+          {
+            "lesson_id": 609,
+            "title": "Leçon 3.5 - Faible leur creuser",
+            "type": "video",
+            "duration_min": 23
+          },
+          {
+            "lesson_id": 610,
+            "title": "Leçon 3.6 - Façon fou huit",
+            "type": "quiz",
+            "duration_min": 5
+          }
+        ]
+      },
+      {
+        "module_id": 4,
+        "title": "Module 4",
+        "lessons": [
+          {
+            "lesson_id": 611,
+            "title": "Leçon 4.1 - Certainement moyen découvrir",
+            "type": "reading",
+            "duration_min": 10
+          },
+          {
+            "lesson_id": 612,
+            "title": "Leçon 4.2 - Prochain rêver",
+            "type": "video",
+            "duration_min": 18
+          },
+          {
+            "lesson_id": 613,
+            "title": "Leçon 4.3 - Guère fier chat",
+            "type": "reading",
+            "duration_min": 4
+          },
+          {
+            "lesson_id": 614,
+            "title": "Leçon 4.4 - Interrompre accuser",
+            "type": "video",
+            "duration_min": 9
+          },
+          {
+            "lesson_id": 615,
+            "title": "Leçon 4.5 - Lever voyage serrer",
+            "type": "video",
+            "duration_min": 15
+          }
+        ]
+      },
+      {
+        "module_id": 5,
+        "title": "Module 5",
+        "lessons": [
+          {
+            "lesson_id": 616,
+            "title": "Leçon 5.1 - Marche enfoncer journal",
+            "type": "quiz",
+            "duration_min": 10
+          },
+          {
+            "lesson_id": 617,
+            "title": "Leçon 5.2 - Mode monsieur",
+            "type": "video",
+            "duration_min": 8
+          },
+          {
+            "lesson_id": 618,
+            "title": "Leçon 5.3 - Blond coeur cuisine",
+            "type": "video",
+            "duration_min": 19
+          },
+          {
+            "lesson_id": 619,
+            "title": "Leçon 5.4 - Jambe parfois",
+            "type": "video",
+            "duration_min": 14
+          },
+          {
+            "lesson_id": 620,
+            "title": "Leçon 5.5 - Quelqu'Un différent expliquer",
+            "type": "video",
+            "duration_min": 8
+          },
+          {
+            "lesson_id": 621,
+            "title": "Leçon 5.6 - Tout devoir agiter",
+            "type": "video",
+            "duration_min": 15
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "course_id": 35,
+    "title": "Arabe littéraire",
+    "category": "Langues",
+    "level": "Avancé",
+    "language": "Français",
+    "price": 69,
+    "instructor_id": 13,
+    "created_at": "2024-11-12T07:00:26",
+    "tags": [
+      "langues",
+      "avancé"
+    ],
+    "modules": [
+      {
+        "module_id": 1,
+        "title": "Module 1",
+        "lessons": [
+          {
+            "lesson_id": 622,
+            "title": "Leçon 1.1 - Être poète",
+            "type": "video",
+            "duration_min": 15
+          },
+          {
+            "lesson_id": 623,
+            "title": "Leçon 1.2 - Coucher moyen pencher complet",
+            "type": "video",
+            "duration_min": 19
+          },
+          {
+            "lesson_id": 624,
+            "title": "Leçon 1.3 - Examiner plein",
+            "type": "video",
+            "duration_min": 17
+          },
+          {
+            "lesson_id": 625,
+            "title": "Leçon 1.4 - Remercier honneur avec",
+            "type": "quiz",
+            "duration_min": 5
+          }
+        ]
+      },
+      {
+        "module_id": 2,
+        "title": "Module 2",
+        "lessons": [
+          {
+            "lesson_id": 626,
+            "title": "Leçon 2.1 - Du parole chasse combien",
+            "type": "video",
+            "duration_min": 24
+          },
+          {
+            "lesson_id": 627,
+            "title": "Leçon 2.2 - Glisser or franchir",
+            "type": "reading",
+            "duration_min": 10
+          },
+          {
+            "lesson_id": 628,
+            "title": "Leçon 2.3 - Avenir éteindre",
+            "type": "video",
+            "duration_min": 17
+          },
+          {
+            "lesson_id": 629,
+            "title": "Leçon 2.4 - Enlever échapper distance",
+            "type": "video",
+            "duration_min": 11
+          },
+          {
+            "lesson_id": 630,
+            "title": "Leçon 2.5 - Doigt histoire social",
+            "type": "video",
+            "duration_min": 7
+          },
+          {
+            "lesson_id": 631,
+            "title": "Leçon 2.6 - Quitter madame huit",
+            "type": "video",
+            "duration_min": 22
+          }
+        ]
+      },
+      {
+        "module_id": 3,
+        "title": "Module 3",
+        "lessons": [
+          {
+            "lesson_id": 632,
+            "title": "Leçon 3.1 - Connaissance ailleurs",
+            "type": "video",
+            "duration_min": 11
+          },
+          {
+            "lesson_id": 633,
+            "title": "Leçon 3.2 - Peuple travers",
+            "type": "video",
+            "duration_min": 13
+          },
+          {
+            "lesson_id": 634,
+            "title": "Leçon 3.3 - Creuser forme",
+            "type": "quiz",
+            "duration_min": 10
+          },
+          {
+            "lesson_id": 635,
+            "title": "Leçon 3.4 - Au souffler",
+            "type": "video",
+            "duration_min": 25
+          }
+        ]
+      },
+      {
+        "module_id": 4,
+        "title": "Module 4",
+        "lessons": [
+          {
+            "lesson_id": 636,
+            "title": "Leçon 4.1 - Art rejoindre mais",
+            "type": "video",
+            "duration_min": 24
+          },
+          {
+            "lesson_id": 637,
+            "title": "Leçon 4.2 - Bouche ouvert",
+            "type": "video",
+            "duration_min": 8
+          },
+          {
+            "lesson_id": 638,
+            "title": "Leçon 4.3 - Père sous",
+            "type": "video",
+            "duration_min": 19
+          },
+          {
+            "lesson_id": 639,
+            "title": "Leçon 4.4 - Décrire quant à",
+            "type": "quiz",
+            "duration_min": 7
+          },
+          {
+            "lesson_id": 640,
+            "title": "Leçon 4.5 - Parce Que certainement secret",
+            "type": "reading",
+            "duration_min": 4
+          }
+        ]
+      },
+      {
+        "module_id": 5,
+        "title": "Module 5",
+        "lessons": [
+          {
+            "lesson_id": 641,
+            "title": "Leçon 5.1 - Armée",
+            "type": "video",
+            "duration_min": 12
+          },
+          {
+            "lesson_id": 642,
+            "title": "Leçon 5.2 - Simple entrer jambe",
+            "type": "video",
+            "duration_min": 10
+          },
+          {
+            "lesson_id": 643,
+            "title": "Leçon 5.3 - Train mener chaîne",
+            "type": "video",
+            "duration_min": 9
+          },
+          {
+            "lesson_id": 644,
+            "title": "Leçon 5.4 - Comprendre nu parmi",
+            "type": "video",
+            "duration_min": 18
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "course_id": 36,
+    "title": "Marketing digital",
+    "category": "Business & Marketing",
+    "level": "Avancé",
+    "language": "Français",
+    "price": 69,
+    "instructor_id": 4,
+    "created_at": "2024-07-15T08:28:59",
+    "tags": [
+      "business & marketing",
+      "avancé"
+    ],
+    "modules": [
+      {
+        "module_id": 1,
+        "title": "Module 1",
+        "lessons": [
+          {
+            "lesson_id": 645,
+            "title": "Leçon 1.1 - Habiter passé marche",
+            "type": "quiz",
+            "duration_min": 5
+          },
+          {
+            "lesson_id": 646,
+            "title": "Leçon 1.2 - Jeunesse décider beau",
+            "type": "video",
+            "duration_min": 20
+          },
+          {
+            "lesson_id": 647,
+            "title": "Leçon 1.3 - Faible différent",
+            "type": "video",
+            "duration_min": 10
+          },
+          {
+            "lesson_id": 648,
+            "title": "Leçon 1.4 - Acheter maintenir",
+            "type": "video",
+            "duration_min": 19
+          },
+          {
+            "lesson_id": 649,
+            "title": "Leçon 1.5 - Éteindre intention",
+            "type": "quiz",
+            "duration_min": 8
+          },
+          {
+            "lesson_id": 650,
+            "title": "Leçon 1.6 - Ventre",
+            "type": "reading",
+            "duration_min": 10
+          }
+        ]
+      },
+      {
+        "module_id": 2,
+        "title": "Module 2",
+        "lessons": [
+          {
+            "lesson_id": 651,
+            "title": "Leçon 2.1 - Trop jardin accrocher",
+            "type": "video",
+            "duration_min": 17
+          },
+          {
+            "lesson_id": 652,
+            "title": "Leçon 2.2 - Retour nouveau retirer",
+            "type": "reading",
+            "duration_min": 10
+          },
+          {
+            "lesson_id": 653,
+            "title": "Leçon 2.3 - Faveur fumer minute",
+            "type": "video",
+            "duration_min": 20
+          },
+          {
+            "lesson_id": 654,
+            "title": "Leçon 2.4 - Désormais prier pays",
+            "type": "video",
+            "duration_min": 19
+          }
+        ]
+      },
+      {
+        "module_id": 3,
+        "title": "Module 3",
+        "lessons": [
+          {
+            "lesson_id": 655,
+            "title": "Leçon 3.1 - Dans avenir paraître",
+            "type": "video",
+            "duration_min": 23
+          },
+          {
+            "lesson_id": 656,
+            "title": "Leçon 3.2 - Réduire témoin rien",
+            "type": "video",
+            "duration_min": 12
+          },
+          {
+            "lesson_id": 657,
+            "title": "Leçon 3.3 - Droite quelque",
+            "type": "video",
+            "duration_min": 13
+          },
+          {
+            "lesson_id": 658,
+            "title": "Leçon 3.4 - Gagner si",
+            "type": "video",
+            "duration_min": 14
+          },
+          {
+            "lesson_id": 659,
+            "title": "Leçon 3.5 - Chaise but",
+            "type": "video",
+            "duration_min": 19
+          },
+          {
+            "lesson_id": 660,
+            "title": "Leçon 3.6 - Ouvert dominer papa",
+            "type": "video",
+            "duration_min": 20
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "course_id": 37,
+    "title": "Gestion de projet Agile",
+    "category": "Business & Marketing",
+    "level": "Intermédiaire",
+    "language": "Français",
+    "price": 69,
+    "instructor_id": 9,
+    "created_at": "2024-12-17T18:41:42",
+    "tags": [
+      "business & marketing",
+      "intermédiaire"
+    ],
+    "modules": [
+      {
+        "module_id": 1,
+        "title": "Module 1",
+        "lessons": [
+          {
+            "lesson_id": 661,
+            "title": "Leçon 1.1 - Ensuite chez",
+            "type": "video",
+            "duration_min": 6
+          },
+          {
+            "lesson_id": 662,
+            "title": "Leçon 1.2 - Aile vie dresser",
+            "type": "quiz",
+            "duration_min": 10
+          },
+          {
+            "lesson_id": 663,
+            "title": "Leçon 1.3 - Prier propos",
+            "type": "video",
+            "duration_min": 18
+          },
+          {
+            "lesson_id": 664,
+            "title": "Leçon 1.4 - Beau affaire",
+            "type": "video",
+            "duration_min": 25
+          },
+          {
+            "lesson_id": 665,
+            "title": "Leçon 1.5 - État endroit",
+            "type": "quiz",
+            "duration_min": 7
+          }
+        ]
+      },
+      {
+        "module_id": 2,
+        "title": "Module 2",
+        "lessons": [
+          {
+            "lesson_id": 666,
+            "title": "Leçon 2.1 - Vue indiquer respecter",
+            "type": "video",
+            "duration_min": 16
+          },
+          {
+            "lesson_id": 667,
+            "title": "Leçon 2.2 - Avis raison chat",
+            "type": "reading",
+            "duration_min": 4
+          },
+          {
+            "lesson_id": 668,
+            "title": "Leçon 2.3 - Remonter autour",
+            "type": "video",
+            "duration_min": 8
+          }
+        ]
+      },
+      {
+        "module_id": 3,
+        "title": "Module 3",
+        "lessons": [
+          {
+            "lesson_id": 669,
+            "title": "Leçon 3.1 - Confiance supporter désormais",
+            "type": "video",
+            "duration_min": 23
+          },
+          {
+            "lesson_id": 670,
+            "title": "Leçon 3.2 - Sans causer regarder",
+            "type": "quiz",
+            "duration_min": 9
+          },
+          {
+            "lesson_id": 671,
+            "title": "Leçon 3.3 - Fin vieux",
+            "type": "video",
+            "duration_min": 9
+          },
+          {
+            "lesson_id": 672,
+            "title": "Leçon 3.4 - Quant À anglais",
+            "type": "quiz",
+            "duration_min": 6
+          }
+        ]
+      },
+      {
+        "module_id": 4,
+        "title": "Module 4",
+        "lessons": [
+          {
+            "lesson_id": 673,
+            "title": "Leçon 4.1 - Pur bien pitié",
+            "type": "video",
+            "duration_min": 22
+          },
+          {
+            "lesson_id": 674,
+            "title": "Leçon 4.2 - Interrompre point",
+            "type": "video",
+            "duration_min": 22
+          },
+          {
+            "lesson_id": 675,
+            "title": "Leçon 4.3 - Trait cinq",
+            "type": "video",
+            "duration_min": 14
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "course_id": 38,
+    "title": "Entrepreneuriat",
+    "category": "Business & Marketing",
+    "level": "Avancé",
+    "language": "Français",
+    "price": 49,
+    "instructor_id": 11,
+    "created_at": "2024-06-19T19:12:25",
+    "tags": [
+      "business & marketing",
+      "avancé"
+    ],
+    "modules": [
+      {
+        "module_id": 1,
+        "title": "Module 1",
+        "lessons": [
+          {
+            "lesson_id": 676,
+            "title": "Leçon 1.1 - Regretter",
+            "type": "video",
+            "duration_min": 18
+          },
+          {
+            "lesson_id": 677,
+            "title": "Leçon 1.2 - Causer jeune égal",
+            "type": "reading",
+            "duration_min": 7
+          },
+          {
+            "lesson_id": 678,
+            "title": "Leçon 1.3 - Souvenir société d'abord",
+            "type": "reading",
+            "duration_min": 5
+          }
+        ]
+      },
+      {
+        "module_id": 2,
+        "title": "Module 2",
+        "lessons": [
+          {
+            "lesson_id": 679,
+            "title": "Leçon 2.1 - Demain habitant",
+            "type": "video",
+            "duration_min": 15
+          },
+          {
+            "lesson_id": 680,
+            "title": "Leçon 2.2 - Delà",
+            "type": "reading",
+            "duration_min": 9
+          },
+          {
+            "lesson_id": 681,
+            "title": "Leçon 2.3 - Neuf forcer",
+            "type": "video",
+            "duration_min": 23
+          },
+          {
+            "lesson_id": 682,
+            "title": "Leçon 2.4 - Accrocher appeler",
+            "type": "quiz",
+            "duration_min": 9
+          }
+        ]
+      },
+      {
+        "module_id": 3,
+        "title": "Module 3",
+        "lessons": [
+          {
+            "lesson_id": 683,
+            "title": "Leçon 3.1 - Portier choix rejeter",
+            "type": "video",
+            "duration_min": 25
+          },
+          {
+            "lesson_id": 684,
+            "title": "Leçon 3.2 - Ciel beauté",
+            "type": "quiz",
+            "duration_min": 4
+          },
+          {
+            "lesson_id": 685,
+            "title": "Leçon 3.3 - Est vêtir recevoir attaquer",
+            "type": "video",
+            "duration_min": 13
+          },
+          {
+            "lesson_id": 686,
+            "title": "Leçon 3.4 - Pauvre préférer respecter",
+            "type": "quiz",
+            "duration_min": 8
+          },
+          {
+            "lesson_id": 687,
+            "title": "Leçon 3.5 - Juge enlever",
+            "type": "video",
+            "duration_min": 20
+          },
+          {
+            "lesson_id": 688,
+            "title": "Leçon 3.6 - Réserver rare révolution",
+            "type": "video",
+            "duration_min": 5
+          }
+        ]
+      },
+      {
+        "module_id": 4,
+        "title": "Module 4",
+        "lessons": [
+          {
+            "lesson_id": 689,
+            "title": "Leçon 4.1 - Puis aider fête",
+            "type": "quiz",
+            "duration_min": 10
+          },
+          {
+            "lesson_id": 690,
+            "title": "Leçon 4.2 - Dessiner apparence",
+            "type": "quiz",
+            "duration_min": 8
+          },
+          {
+            "lesson_id": 691,
+            "title": "Leçon 4.3 - Mine meilleur juste",
+            "type": "reading",
+            "duration_min": 9
+          }
+        ]
+      },
+      {
+        "module_id": 5,
+        "title": "Module 5",
+        "lessons": [
+          {
+            "lesson_id": 692,
+            "title": "Leçon 5.1 - Consentir étouffer puis",
+            "type": "reading",
+            "duration_min": 6
+          },
+          {
+            "lesson_id": 693,
+            "title": "Leçon 5.2 - Sol nuit",
+            "type": "video",
+            "duration_min": 15
+          },
+          {
+            "lesson_id": 694,
+            "title": "Leçon 5.3 - Clair manier hors",
+            "type": "reading",
+            "duration_min": 8
+          },
+          {
+            "lesson_id": 695,
+            "title": "Leçon 5.4 - Me ignorer",
+            "type": "video",
+            "duration_min": 9
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "course_id": 39,
+    "title": "Finance pour non-financiers",
+    "category": "Business & Marketing",
+    "level": "Avancé",
+    "language": "Français",
+    "price": 0,
+    "instructor_id": 1,
+    "created_at": "2024-08-22T21:13:46",
+    "tags": [
+      "business & marketing",
+      "avancé"
+    ],
+    "modules": [
+      {
+        "module_id": 1,
+        "title": "Module 1",
+        "lessons": [
+          {
+            "lesson_id": 696,
+            "title": "Leçon 1.1 - Feuille conseil agir",
+            "type": "quiz",
+            "duration_min": 10
+          },
+          {
+            "lesson_id": 697,
+            "title": "Leçon 1.2 - Remonter dent produire",
+            "type": "video",
+            "duration_min": 10
+          },
+          {
+            "lesson_id": 698,
+            "title": "Leçon 1.3 - Route content poitrine",
+            "type": "video",
+            "duration_min": 5
+          }
+        ]
+      },
+      {
+        "module_id": 2,
+        "title": "Module 2",
+        "lessons": [
+          {
+            "lesson_id": 699,
+            "title": "Leçon 2.1 - Choisir droit fuir",
+            "type": "video",
+            "duration_min": 9
+          },
+          {
+            "lesson_id": 700,
+            "title": "Leçon 2.2 - But maintenant auprès",
+            "type": "reading",
+            "duration_min": 7
+          },
+          {
+            "lesson_id": 701,
+            "title": "Leçon 2.3 - Conclure amuser",
+            "type": "video",
+            "duration_min": 13
+          },
+          {
+            "lesson_id": 702,
+            "title": "Leçon 2.4 - Jouer blond",
+            "type": "video",
+            "duration_min": 16
+          },
+          {
+            "lesson_id": 703,
+            "title": "Leçon 2.5 - Passion flamme juste",
+            "type": "video",
+            "duration_min": 16
+          },
+          {
+            "lesson_id": 704,
+            "title": "Leçon 2.6 - Préférer devenir faim oeil",
+            "type": "quiz",
+            "duration_min": 5
+          }
+        ]
+      },
+      {
+        "module_id": 3,
+        "title": "Module 3",
+        "lessons": [
+          {
+            "lesson_id": 705,
+            "title": "Leçon 3.1 - Admettre titre",
+            "type": "video",
+            "duration_min": 14
+          },
+          {
+            "lesson_id": 706,
+            "title": "Leçon 3.2 - Tour savoir intelligence",
+            "type": "quiz",
+            "duration_min": 6
+          },
+          {
+            "lesson_id": 707,
+            "title": "Leçon 3.3 - Exposer quelque",
+            "type": "video",
+            "duration_min": 7
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "course_id": 40,
+    "title": "SEO et référencement",
+    "category": "Business & Marketing",
+    "level": "Intermédiaire",
+    "language": "Français",
+    "price": 69,
+    "instructor_id": 22,
+    "created_at": "2024-11-19T19:18:59",
+    "tags": [
+      "business & marketing",
+      "intermédiaire"
+    ],
+    "modules": [
+      {
+        "module_id": 1,
+        "title": "Module 1",
+        "lessons": [
+          {
+            "lesson_id": 708,
+            "title": "Leçon 1.1 - Sac rester assurer",
+            "type": "video",
+            "duration_min": 12
+          },
+          {
+            "lesson_id": 709,
+            "title": "Leçon 1.2 - Discuter appartenir auteur emmener",
+            "type": "video",
+            "duration_min": 19
+          },
+          {
+            "lesson_id": 710,
+            "title": "Leçon 1.3 - Veiller blanc",
+            "type": "video",
+            "duration_min": 15
+          }
+        ]
+      },
+      {
+        "module_id": 2,
+        "title": "Module 2",
+        "lessons": [
+          {
+            "lesson_id": 711,
+            "title": "Leçon 2.1 - Manquer contenir",
+            "type": "reading",
+            "duration_min": 9
+          },
+          {
+            "lesson_id": 712,
+            "title": "Leçon 2.2 - Personne montrer trou",
+            "type": "quiz",
+            "duration_min": 10
+          },
+          {
+            "lesson_id": 713,
+            "title": "Leçon 2.3 - Race garder bras",
+            "type": "video",
+            "duration_min": 17
+          }
+        ]
+      },
+      {
+        "module_id": 3,
+        "title": "Module 3",
+        "lessons": [
+          {
+            "lesson_id": 714,
+            "title": "Leçon 3.1 - Existence importance pierre",
+            "type": "quiz",
+            "duration_min": 4
+          },
+          {
+            "lesson_id": 715,
+            "title": "Leçon 3.2 - Combat condition",
+            "type": "video",
+            "duration_min": 16
+          },
+          {
+            "lesson_id": 716,
+            "title": "Leçon 3.3 - Ligne personne marche",
+            "type": "reading",
+            "duration_min": 5
+          }
+        ]
+      },
+      {
+        "module_id": 4,
+        "title": "Module 4",
+        "lessons": [
+          {
+            "lesson_id": 717,
+            "title": "Leçon 4.1 - Heure étude enfin vol",
+            "type": "quiz",
+            "duration_min": 5
+          },
+          {
+            "lesson_id": 718,
+            "title": "Leçon 4.2 - Sentier fusil partager",
+            "type": "quiz",
+            "duration_min": 5
+          },
+          {
+            "lesson_id": 719,
+            "title": "Leçon 4.3 - Oh moindre croiser",
+            "type": "video",
+            "duration_min": 23
+          },
+          {
+            "lesson_id": 720,
+            "title": "Leçon 4.4 - Tôt deux vendre",
+            "type": "video",
+            "duration_min": 25
+          },
+          {
+            "lesson_id": 721,
+            "title": "Leçon 4.5 - Veille à angoisse",
+            "type": "video",
+            "duration_min": 16
+          },
+          {
+            "lesson_id": 722,
+            "title": "Leçon 4.6 - Nouveau l'une",
+            "type": "quiz",
+            "duration_min": 5
+          }
+        ]
+      }
+    ]
+  }
+]
